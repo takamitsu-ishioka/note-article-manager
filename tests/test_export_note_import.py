@@ -35,6 +35,18 @@ class NoteImportExportTest(unittest.TestCase):
         self.assertIn("<p>\n    <strong>強調</strong><br>\n</p>", body)
         self.assertIn("<blockquote>引用 <strong>強調</strong></blockquote>", body)
 
+    def test_preserves_prepared_http_anchor_and_escapes_other_tags(self):
+        _, body = MODULE.markdown_to_html(
+            "# 題名\n\n"
+            '以前の<a href="https://note.com/x/n/n1?a=1&b=2" target="_blank">提言</a>と'
+            '<a href="https://example.com">無印</a>。\n\n'
+            '<a href="javascript:alert(1)">危険</a><script>x</script>\n',
+            None,
+        )
+        self.assertIn('以前の<a href="https://note.com/x/n/n1?a=1&amp;b=2" target="_blank">提言</a>と', body)
+        self.assertIn('<a href="https://example.com" target="_blank">無印</a>', body)
+        self.assertIn("&lt;a href=\"javascript:alert(1)\"&gt;危険&lt;/a&gt;&lt;script&gt;", body)
+
     def test_renders_a_linked_markdown_image_as_an_img_tag(self):
         _, body = MODULE.markdown_to_html(
             "# 題名\n\n[![写真](https://images.example/photo?id=1)](https://source.example/article)\n",

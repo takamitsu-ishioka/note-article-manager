@@ -23,6 +23,9 @@ DATE_RE = re.compile(r"^\s*\d+\. (\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}) — \[.*?
 TODO_IMAGE_RE = re.compile(r"^\s*TODO:\s*(.+\.(?:png|jpe?g|gif))\s*$", re.IGNORECASE)
 INLINE_RE = re.compile(r"(!?)\[([^\]]*)\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
 LINKED_IMAGE_RE = re.compile(r"\[!\[([^\]]*)\]\(([^)\s]+)\)\]\(([^)\s]+)\)")
+# An <a> after html.escape(quote=False): only http(s), no nested tags in the label.
+HTML_ANCHOR_RE = re.compile(
+    r'&lt;a href="(https?://[^"\s<>]+)"(?: target="_blank")?&gt;((?:(?!&lt;).)+?)&lt;/a&gt;')
 TITLE_MARKER_RE = re.compile(r"<!-- NOTE_TITLE_START -->(.*?)<!-- NOTE_TITLE_END -->", re.DOTALL)
 BODY_MARKER_RE = re.compile(r"<!-- NOTE_BODY_START -->(.*?)<!-- NOTE_BODY_END -->", re.DOTALL)
 IMAGE_SRC_RE = re.compile(r"<img\b[^>]*\bsrc\s*=\s*(['\"])(.*?)\1", re.IGNORECASE | re.DOTALL)
@@ -114,6 +117,10 @@ def inline_html(text: str, asset_base_url: str | None) -> str:
     # Preserve only that safe, structural markup after escaping the text.
     escaped = (escaped.replace("&lt;strong&gt;", "<strong>")
                       .replace("&lt;/strong&gt;", "</strong>"))
+    # instructions_to_ai_agent.md links mentions of published articles with an
+    # HTML <a> in article.md. Restore only an http(s) anchor of that exact shape.
+    escaped = HTML_ANCHOR_RE.sub(
+        lambda m: f'<a href="{m.group(1)}" target="_blank">{m.group(2)}</a>', escaped)
     escaped = re.sub(r"`([^`]+)`", r"<code>\1</code>", escaped)
     escaped = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", escaped)
     escaped = re.sub(r"(?<!\*)\*([^*]+)\*(?!\*)", r"<em>\1</em>", escaped)
