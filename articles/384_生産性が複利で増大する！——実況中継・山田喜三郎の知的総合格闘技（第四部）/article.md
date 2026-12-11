@@ -128,12 +128,7 @@ Claude選手、無害な文字列で実験し、エスケープ処理を追加�
 
 Claude選手、JibunDevには別実装の `browser.sh` があることを発見。
 
-| | chrome.sh | browser.sh |
-|---|---|---|
-| 目的 | Chromeを開く | 既定のブラウザを開く |
-| 実装 | cmd.exe | rundll32.exe |
-| 特殊文字問題 | エスケープで対処 | cmd.exeを経由しない |
-| 判断 | 維持 | 維持 |
+TODO: table1.png
 
 Claude「このままにする（おすすめ）」
 
@@ -280,15 +275,7 @@ Claude選手、スクリーンショットから原因を特定し、こう述�
 
 開発側Claudeによる観測結果は以下のとおり。
 
-| 期待した振る舞い | 観測結果 |
-|---|---|
-| 報告文を作る | <text color="success">成功</text> |
-| 先に利用者に見せる | <text color="success">成功</text> |
-| 個人情報・秘密を除く処理 | <text color="success">試験では成功</text> |
-| 推測を明示する | <text color="success">成功</text> |
-| 許可を求める | <text color="success">成功</text> |
-| メール手段の選択 | <text color="warning">改善余地あり</text> |
-| 送信をヒトに委ねる | <text color="success">成功</text> |
+TODO: table2.png
 
 実況「憲法にたった一行追加しただけで、これだけの振る舞いが発生しています！」
 
