@@ -1,11 +1,14 @@
 #!/bin/bash
 # ChatGPT の共有ページを人がブラウザで保存する前の下準備をする。
-#   1. 保存先 chatgpt_static_htmls/<今日>_<次の連番>/ を作る(.gitignore 対象)
+#   1. Windows 側の受け渡し先 C:\Temp\chatgpt_static_htmls\<今日>_<次の連番>\ を作る
+#      (Windows の Chrome は WSL の中へ保存できないため。連番はリポジトリの
+#      chatgpt_static_htmls/ と受け渡し先の両方を見て決める)
 #   2. そのフォルダーの Windows パスをクリップボードへ入れる(保存ダイアログに貼る)
 #   3. <share_url> を Chrome のシークレットウィンドウで開く(ログインしていない
 #      窓なので、保存したページにトークンが入らない。知識ベース KB-000013)
-# 作ったフォルダーのパスを stdout へ出す。保存した後は
-# chatgpt_saved_page_check.sh <そのパス> tsv で検査する。
+# 作った受け渡し先の(WSL から見た)パスを stdout へ出す。保存した後は
+# chatgpt_saved_page_collect.sh <そのパス> でリポジトリへ移し、
+# chatgpt_saved_page_check.sh で検査する。
 # 人がやること(スクロール・Ctrl+S・画像の↓)は自動化しない(利用規約と、
 # AI にブラウザを操作させない規則のため)。
 # --dry-run: フォルダーを作らず、クリップボードもブラウザも触らない。
@@ -15,6 +18,7 @@ BASENAME="$(basename "$0")"
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
 SAVE_ROOT="$REPO_DIR/chatgpt_static_htmls"
+STAGE_ROOT="/mnt/c/Temp/chatgpt_static_htmls"
 
 usage() {
   {
@@ -55,18 +59,19 @@ done
 
 today="$(date +%F)"
 last=0
-for d in "$SAVE_ROOT/${today}"_*/; do
+for d in "$SAVE_ROOT/${today}"_*/ "$STAGE_ROOT/${today}"_*/; do
   [ -d "$d" ] || continue
   n="$(basename "$d")"; n="${n##*_}"
   [[ "$n" =~ ^[0-9]+$ ]] && [ "$n" -gt "$last" ] && last="$n"
 done
-save_dir="$SAVE_ROOT/${today}_$((last + 1))"
-win_path="$(wslpath -w "$SAVE_ROOT")\\${today}_$((last + 1))"
+name="${today}_$((last + 1))"
+save_dir="$STAGE_ROOT/$name"
+win_path="C:\\Temp\\chatgpt_static_htmls\\$name"
 
 {
   echo "=== $BASENAME"
   echo "share URL   : $url (Chrome, incognito)"
-  echo "save folder : $save_dir"
+  echo "save folder : $save_dir (Windows side; collected into $SAVE_ROOT/$name later)"
   echo "clipboard   : $win_path"
   [ "$DRY_RUN" -eq 1 ] && echo "mode        : --dry-run (nothing is created or opened)"
 } >&2
@@ -86,4 +91,4 @@ fi
 echo "$save_dir"
 echo "$BASENAME: Next: scroll to the top and back, Ctrl+S (Web page, complete) and paste the folder path," >&2
 echo "  save each generated image with its download button into the same folder," >&2
-echo "  then run $SCRIPT_DIR/chatgpt_saved_page_check.sh $save_dir tsv" >&2
+echo "  then run $SCRIPT_DIR/chatgpt_saved_page_collect.sh $save_dir" >&2
