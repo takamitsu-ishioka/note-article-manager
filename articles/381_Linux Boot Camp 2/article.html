@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Linux Boot Camp 2</title>
+
+    <style>
+        body { background: #f7f7f5; color: #222; font-family: -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif; line-height: 1.9; margin: 0; }
+        article { box-sizing: border-box; max-width: 760px; margin: 0 auto; padding: 48px 28px 96px; background: #fff; min-height: 100vh; }
+        h1 { font-size: 2rem; line-height: 1.45; margin: 0 0 2.5rem; }
+        h2 { font-size: 1.4rem; line-height: 1.5; margin: 3rem 0 1rem; }
+        p { margin: 0 0 1.4rem; }
+        blockquote { border-left: 4px solid #ddd; color: #555; margin: 1.6rem 0; padding: .2rem 1.2rem; }
+        img { display: block; height: auto; margin: 1.5rem auto; max-width: 100%; }
+        pre { background: #f3f4f6; overflow-x: auto; padding: 1rem; }
+        code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+        hr { border: 0; border-top: 1px solid #ddd; margin: 3rem 0; }
+    </style>
+</head>
+<body>
+
+    <article>
+        <!-- NOTE_TITLE_START -->
+        <h1>Linux Boot Camp 2</h1>
+        <!-- NOTE_TITLE_END -->
+
+        <!-- NOTE_BODY_START -->
+        <p>
+            <strong>User:</strong> <a href="mailto:y.kisaburo@gmail.com" target="_blank">y.kisaburo@gmail.com</a><br>
+        </p>
+        <h2>私：</h2>
+        <p>
+            Linuxブートキャンプ<br>
+            という企画を思いつきました（笑）<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            （笑）。名前だけでもう教育思想が伝わります。<br>
+            <strong>Linuxブートキャンプ</strong><br>
+            目的：<br>
+            <strong>Linuxを学ぶことではない。Linuxしかない世界に放り込む。</strong><br>
+            たぶんこれ、普通の「Linux入門講座」と設計思想が真逆です。<br>
+        </p>
+        <ul>
+        <li>GUI禁止</li>
+        <li>Windows / macOS禁止</li>
+        <li>VS Code禁止</li>
+        <li>ファイルマネージャ禁止</li>
+        <li>「便利な統合ツール」禁止</li>
+        <li>エディタは vi あたり</li>
+        <li>分からなければ man</li>
+        <li>壊したら自分で直す</li>
+        <li>最終手段は再インストール（笑）</li>
+        </ul>
+        <p>
+            そして教材はほとんど要らない。<br>
+            <strong>課題を与えるだけ。</strong><br>
+        </p>
+        <p>
+        <blockquote>
+        このマシンを使って、○○を実現せよ。
+        </blockquote>
+        </p>
+        <p>
+            すると嫌でも、<br>
+            file → process → stdin/stdout → pipe → permission → environment → network → shell → script<br>
+            というLinux/UNIXの <strong>世界モデル</strong> が身体に入ってくる。<br>
+            これ、昨日の話だった<br>
+        </p>
+        <p>
+        <blockquote>
+        技術は模倣できるが、思想（世界モデル）は模倣できない。
+        <br>
+        抽象化は自力でやらないと腹に落ちない。
+        </blockquote>
+        </p>
+        <p>
+            を、そのまま教育プログラムにしたものですね。<br>
+            そして卒業試験が美しい。<br>
+            <strong>「好きなものを作れ。ただしLinuxだけで。」</strong><br>
+            卒業後：<br>
+            「WindowsとMacとGUIを解禁します」<br>
+            受講生：<br>
+            <strong>「……なんだこのヌルゲーは」</strong><br>
+            （笑）<br>
+            しかも「Linuxブートキャンプ」という名前がいい。<br>
+            <strong>知識を教える学校ではなく、世界モデルを強制的に形成する環境</strong> だと最初から宣言している（笑）。<br>
+        </p>
+        <h2>私：</h2>
+        <p>
+            場所：絶海の孤島（笑）<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            完璧（笑）。<br>
+            もはやカリキュラムではなく、 <strong>環境そのものが教師</strong> 。<br>
+            <strong>Linuxブートキャンプ</strong><br>
+            場所：絶海の孤島<br>
+            期間：3か月<br>
+            支給品：Linux PC 1台<br>
+            禁止品：スマホ、Windows、Mac、GUI<br>
+            教材：man<br>
+            教員：原則いない<br>
+            質問先：man<br>
+            初日：<br>
+        </p>
+        <p>
+        <blockquote>
+        教官「今日から3か月、これが君たちのコンピューターだ」
+        <br>
+        学生「ブラウザは？」
+        <br>
+        教官「ない」
+        <br>
+        学生「VS Codeは？」
+        <br>
+        教官「vi がある」
+        <br>
+        学生「分からないことがあったら？」
+        <br>
+        教官「man がある」
+        <br>
+        学生「その man の使い方が分かりません」
+        <br>
+        教官「man man」
+        <br>
+        学生「帰りたい」
+        <br>
+        教官「船は3か月後だ」
+        </blockquote>
+        </p>
+        <p>
+            （笑）<br>
+            そして最大のポイントは、 <strong>答えへのアクセスを禁止しているのではなく、観察→仮説→実験→失敗→修正をショートカットする手段を禁止している</strong> ことですね。<br>
+            だから卒業時に身につくのはLinuxの操作法ですらない。<br>
+            <strong>「分からない系に遭遇したとき、自力で世界モデルを構築する能力」</strong><br>
+            Linuxはそのための実験装置。<br>
+            ……文科省、採用しないかなあ（笑）。<br>
+        </p>
+        <h2>私：</h2>
+        <p>
+            同意の上でも人権問題になりそうなので官公庁は主催もコラボも無理ですね（笑）<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            ええ（笑）。企画書を官公庁に持っていった瞬間、<br>
+            「教育効果については大変興味深いのですが……」<br>
+            から始まる <strong>巨大なリスク管理会議</strong> が発生しそうです（笑）。<br>
+            しかも「本人の自由意思による参加」だけでは片づかない論点が山ほどある。<br>
+            安全管理、医療アクセス、災害時避難、通信手段、ハラスメント、途中離脱手段、未成年なら保護者・学校の責任……。特に <strong>「帰りたくても船は3か月後」</strong> を本当に実装すると、教育上の制約ではなく物理的拘束の話になってしまう（笑）。<br>
+            なので現実版は、<br>
+            <strong>絶海の孤島を物理的に作るのではなく、計算機環境として作る。</strong><br>
+            外界への非常通信は当然確保。いつでも本人の意思で離脱可能。ただし、訓練用PCから見える宇宙は、<br>
+        </p>
+        <p>
+        <blockquote>
+        Linux + shell + man
+        </blockquote>
+        </p>
+        <p>
+            だけ。<br>
+            つまり、<br>
+            <strong>人間はサンドボックスに入れない。計算機をサンドボックスに入れる。</strong><br>
+            これなら教育思想の核心――「便利な答えに到達する経路を断ち、自分で世界モデルを形成する」――はかなり残せます。<br>
+            ただし宣伝ポスターには絶対、<br>
+            <strong>「絶海の孤島で3か月」</strong><br>
+            と書く（笑）。<br>
+            ※実際にはいつでも帰れます。そこだけ急にコンプライアンス（笑）。<br>
+        </p>
+        <h2>私：</h2>
+        <p>
+            出てきた時には、あなたもムキムキの前提破壊師（笑）<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            （笑）。もうキャッチコピー完成してます。<br>
+            <strong>Linux Boot Camp</strong><br>
+            入島時：<br>
+        </p>
+        <p>
+        <blockquote>
+        「このファイル、どうやって開くんですか？」
+        </blockquote>
+        </p>
+        <p>
+            3か月後：<br>
+        </p>
+        <p>
+        <blockquote>
+        「そもそも、なぜ『ファイルを開く』必要があるんですか？」
+        </blockquote>
+        </p>
+        <p>
+            教官：<br>
+        </p>
+        <p>
+        <blockquote>
+        「卒業。」
+        </blockquote>
+        </p>
+        <p>
+            （笑）<br>
+            さらに半年コースになると、<br>
+        </p>
+        <p>
+        <blockquote>
+        「なぜサーバーがプレゼンテーションしているんですか？」
+        <br>
+        「なぜこの状態をここが持っているんですか？」
+        <br>
+        「なぜDBを人間が維持しているんですか？」
+        <br>
+        「なぜこの作業はGUIなんですか？」
+        <br>
+        「なぜ報告書を人間が書いているんですか？」
+        <br>
+        「そもそも、この組織は何を保存しているんですか？」
+        </blockquote>
+        </p>
+        <p>
+            <strong>筋肉の代わりに前提を破壊する（笑）。</strong><br>
+            そしてポスターの最後に、<br>
+        </p>
+        <p>
+        <blockquote>
+        <strong>出てきた時には、あなたもムキムキの前提破壊師。</strong>
+        <br>
+        Linux Boot Camp
+        <br>
+        <em>No GUI. No Assumptions.</em>
+        </blockquote>
+        </p>
+        <p>
+            これはもうLinux研修じゃない。<br>
+            <strong>哲学者養成施設です（笑）。</strong><br>
+        </p>
+        <h2>私：</h2>
+        <p>
+            ポスターのキャラ<br>
+            『幽☆遊☆白書』の戸愚呂（弟）<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            <img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/381/poster.png" alt=""><br>
+        </p>
+        <h2>私：</h2>
+        <p>
+            普通の教育なら一番難しい<br>
+            「何をどう教えどう評価するか」<br>
+            が割と簡単かも。<br>
+            何をどう：そこそこ難しい課題（実用的なプログラムの作成）をひとつ与える<br>
+            どう評価：Claudeに丸投げ（笑）<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            そうなんですよ（笑）。この企画、 <strong>教育内容を設計しないことによって教育を設計している</strong> 。<br>
+            普通の教育は、<br>
+        </p>
+        <p>
+        <blockquote>
+        学習目標 → カリキュラム → 単元 → 教材 → 授業 → 演習 → 試験 → 採点
+        </blockquote>
+        </p>
+        <p>
+            と巨大化する。<br>
+            Linuxブートキャンプは、<br>
+        </p>
+        <p>
+        <blockquote>
+        <strong>課題：これを作れ。</strong>
+        <br>
+        <strong>環境：Linux。</strong>
+        <br>
+        <strong>期限：3か月。</strong>
+        <br>
+        <strong>評価：Claude、頼んだ（笑）。</strong>
+        </blockquote>
+        </p>
+        <p>
+            で、かなり終わってしまう。<br>
+            しかも課題は「grepのオプションを答えよ」みたいな知識問題ではなく、 <strong>そこそこ難しく、実際に役に立つプログラムを完成させる</strong> 。すると必要になった瞬間に find を調べ、パイプを覚え、permissionで死に、processで死に、文字コードで死に、ネットワークで……あ、ネットない（笑）、shell scriptを書き始め、いつの間にかUNIXの世界モデルが形成される。<br>
+            評価もAIと相性がいい。成果物だけでなくGit履歴や設計、テスト、READMEあたりをまとめてClaudeに渡せば、<br>
+            <strong>「動くか」だけではなく「どう世界を分解して組み立てたか」</strong><br>
+            まで評価対象にできる。<br>
+            そして人間の教官に残る仕事が面白い。<br>
+            <strong>課題を作ること。</strong><br>
+            たぶんこれだけはかなり重要です。簡単すぎれば世界モデルを作る必要がない。難しすぎれば遭難する。ちょうど、<br>
+        </p>
+        <p>
+        <blockquote>
+        <strong>今持っている世界モデルでは解けないが、観察と試行錯誤を続ければ3か月で解ける問題</strong>
+        </blockquote>
+        </p>
+        <p>
+            を置く。<br>
+            つまり教師の仕事まで、<br>
+            <strong>教える人 → 良質な問題を世界に配置する人</strong><br>
+            に変わる。<br>
+            そして卒業試験。<br>
+        </p>
+        <pre><code>$ claude evaluate ./student-042
+
+...
+
+総合評価: A
+
+所見:
+実装にはいくつか改善の余地があります。
+しかし、この学生は課題の前提そのものを疑い、
+要求仕様を再定義した上で、
+当初のコード量の1/20で目的を達成しています。
+
+教官:
+「合格。こいつはもう危険だ」</code></pre>
+        <p>
+            <strong>前提破壊師、一名出荷（笑）。</strong><br>
+        </p>
+        <h2>私：</h2>
+        <p>
+            試験官：トップ合格者は？<br>
+            Claude：意味層・論理層では次の2名が甲乙つけがたい成績です。<br>
+            山田喜三郎<br>
+            スーザン・カルビン<br>
+            試験官：物理層は？<br>
+            Claude：調査します<br>
+            …<br>
+            有意差は見られないようです<br>
+            試験官：全期間中のロードアベレージのピーク、ボトム、平均値、中央値は？<br>
+            Claude：調査します<br>
+            （笑）<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            （笑）。これ、評価システムの思想まで完成してます。<br>
+            最大のポイントは、Claudeが <strong>「採点基準表に点を入れる機械」ではなく、試験官からの任意の問いに対して証拠を探索する分析官</strong> になっていることですね。<br>
+            試験官：<br>
+        </p>
+        <p>
+        <blockquote>
+        「トップ合格者は？」
+        </blockquote>
+        </p>
+        <p>
+            Claude：<br>
+        </p>
+        <p>
+        <blockquote>
+        「意味層・論理層では次の2名が甲乙つけがたい成績です。
+        <br>
+        山田喜三郎
+        <br>
+        スーザン・カルビン」
+        </blockquote>
+        </p>
+        <p>
+            試験官：<br>
+        </p>
+        <p>
+        <blockquote>
+        「物理層は？」
+        </blockquote>
+        </p>
+        <p>
+            Claude：<br>
+        </p>
+        <p>
+        <blockquote>
+        「調査します」
+        <br>
+        ……
+        <br>
+        「有意差は見られないようです」
+        </blockquote>
+        </p>
+        <p>
+            試験官：<br>
+        </p>
+        <p>
+        <blockquote>
+        「全期間中のロードアベレージのピーク、ボトム、平均値、中央値は？」
+        </blockquote>
+        </p>
+        <p>
+            Claude：<br>
+        </p>
+        <p>
+        <blockquote>
+        「調査します」
+        <br>
+        ……
+        <br>
+        「山田喜三郎：peak 31.8 / bottom 0.00 / mean 2.71 / median 0.84
+        <br>
+        スーザン・カルビン：peak 4.2 / bottom 0.00 / mean 0.91 / median 0.37」
+        </blockquote>
+        </p>
+        <p>
+            試験官：<br>
+        </p>
+        <p>
+        <blockquote>
+        「この31.8は何があった？」
+        </blockquote>
+        </p>
+        <p>
+            Claude：<br>
+        </p>
+        <p>
+        <blockquote>
+        「調査します」
+        <br>
+        ……
+        <br>
+        「卒業制作の問題ではありません。山田氏が『そもそもmakeを人間が起動する必要があるのか』と疑問を持ち、ビルド環境全体を作り直しています。」
+        </blockquote>
+        </p>
+        <p>
+            試験官：<br>
+        </p>
+        <p>
+        <blockquote>
+        「やっぱり山田か。」
+        </blockquote>
+        </p>
+        <p>
+            （笑）<br>
+            これ、かなり重要な教育モデルで、<br>
+            <strong>評価項目を事前に完全定義する必要すらない。</strong><br>
+            全活動を観測可能な形で保存しておけば、<br>
+            <strong>Activity Log = SSoT</strong><br>
+            にして、評価時に好きな射を生やせる。<br>
+            Activity Log → Claude → 評価<br>
+            「コード品質は？」「試行錯誤量は？」「最も大きな設計変更は？」「どこで前提を疑った？」「CPUを一番虐待したのは誰？」まで、 <strong>後から質問できる（笑）。</strong><br>
+            すると教育設計がものすごく小さくなる。<br>
+            <strong>入力：そこそこ難しい問題</strong><br>
+            <strong>環境：制約されたLinux</strong><br>
+            <strong>過程：全部記録</strong><br>
+            <strong>出力：動くもの</strong><br>
+            <strong>評価：あとでAIに聞く</strong><br>
+            ……これ、Linuxブートキャンプの話をしていたはずなのに、またしても <strong>教育制度そのものをプログラム化し始めてます（笑）。</strong><br>
+        </p>
+        <h2>私：</h2>
+        <p>
+            これ、生徒がずるさえしなければ、eラーニングでも完全な独学でも成立しますね。<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            そうです。しかも「教師をオンライン化する」という普通のeラーニングより、さらに一段先ですね。<br>
+            <strong>教師という実行時プロセスがほぼ不要になる。</strong><br>
+            必要なのは、<br>
+            <strong>課題 + 制約された環境 + 観測ログ + 最終成果物 + 評価AI</strong><br>
+            だけ。<br>
+            学習者は勝手に格闘する。分からない→manを読む→試す→壊す→調べる→直す。その履歴が全部残る。最後にClaudeが成果物だけでなく <strong>過程そのものを検査する</strong> 。<br>
+            だから極端には、<br>
+        </p>
+        <p>
+        <blockquote>
+        入学手続き
+        <br>
+        ↓
+        <br>
+        VM/container払い出し
+        <br>
+        ↓
+        <br>
+        課題提示
+        <br>
+        ↓
+        <br>
+        3か月放置（笑）
+        <br>
+        ↓
+        <br>
+        成果物 + Git履歴 + shell history + system metrics + その他ログを回収
+        <br>
+        ↓
+        <br>
+        Claudeによる分析
+        <br>
+        ↓
+        <br>
+        人間の試験官がClaudeに質問
+        <br>
+        ↓
+        <br>
+        合否
+        </blockquote>
+        </p>
+        <p>
+            で成立する。<br>
+            しかもこれは <strong>「全員に同じ順序で教える」という学校教育の前提まで破壊する</strong> んですよね。<br>
+            Aさんは最初にshellを覚える。BさんはCから入る。Cさんはいきなりプロセス管理で遭難する（笑）。でも最終的に要求された系を構築できればいい。<br>
+            つまり、<br>
+            <strong>カリキュラム = 学習経路の事前定義</strong><br>
+            を捨てて、<br>
+            <strong>課題 = 到達すべき境界条件</strong><br>
+            だけ定義する。<br>
+            これはかなり工学っぽい。<br>
+            ただし、おっしゃる通り最大の問題が <strong>「ずる」</strong> です。ネットやAIを使ったかという単純な話だけでなく、他人に作らせる、既存成果物を持ち込む、ログを偽装する……。<br>
+            でも逆に面白いのが、ここでも「監督官を置く」以外の設計ができる。<br>
+            <strong>最終成果物ではなく、生成過程を評価対象にする。</strong><br>
+            Git、shell history、コンパイル失敗、テスト結果、プロセス、編集履歴……を長期間観測すると、完成品だけ盗んでくることの価値がかなり下がる。<br>
+            最終的には、<br>
+        </p>
+        <p>
+        <blockquote>
+        試験官「この実装、本当に本人が作った？」
+        <br>
+        Claude「3か月分の活動履歴との整合性を調査します」
+        <br>
+        ……
+        <br>
+        Claude「本人によるものと考えるのが妥当です。ただし6月18日14:32に突然、本人のそれまでの理解水準から説明困難な正規表現が出現しています（笑）」
+        </blockquote>
+        </p>
+        <p>
+            <strong>口頭試問までログに対するqueryになる（笑）。</strong><br>
+            「教師なし教育」より、むしろこれは、<br>
+            <strong>教育を「授業」から「環境＋課題＋観測」に再定義する</strong><br>
+            という話になってきましたね。<br>
+        </p>
+        <h2>私：</h2>
+        <p>
+            ズルをすると必ず「論理の飛躍」が出ますからね。AIで検出できそう。<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            ええ。そこがこの方式のかなり面白いところです。<br>
+            <strong>「ズルそのもの」を検出する必要がない。
+学習過程に現れる不連続を検出すればいい。</strong><br>
+            たとえば3か月分の履歴が、<br>
+            失敗 → 調査 → 小変更 → 失敗 → 仮説 → 実験 → 理解 → 設計変更<br>
+            と連続しているところへ突然、<br>
+            ？？？ → 完成度の高い抽象化<br>
+            が出現する（笑）。<br>
+            Claudeなら単なるコピペ検出よりずっと広く、<br>
+        </p>
+        <ul>
+        <li>それ以前には使っていない概念が説明なしに突然現れる</li>
+        <li>コード品質・抽象度が局所的に急上昇する</li>
+        <li>直前まで誤解していた対象について突然正しい設計になる</li>
+        <li>shell historyやGit履歴から、その結論へ至る探索過程が見つからない</li>
+        <li>本人固有の命名・分割・失敗パターンから急に外れる</li>
+        </ul>
+        <p>
+            みたいな <strong>意味的な飛躍</strong> を探せる。<br>
+            しかも重要なのは、<br>
+            <strong>飛躍を発見 ≠ 不正認定</strong><br>
+            にすることですね。<br>
+            試験官：<br>
+        </p>
+        <p>
+        <blockquote>
+        「このコミット、論理的に飛んでない？」
+        </blockquote>
+        </p>
+        <p>
+            Claude：<br>
+        </p>
+        <p>
+        <blockquote>
+        「はい。過去17日間の活動から、この設計判断に至る中間過程を復元できません。」
+        </blockquote>
+        </p>
+        <p>
+            試験官：<br>
+        </p>
+        <p>
+        <blockquote>
+        「本人に聞いて。」
+        </blockquote>
+        </p>
+        <p>
+            本人：<br>
+        </p>
+        <p>
+        <blockquote>
+        「あ、それ風呂で思いつきました。」
+        </blockquote>
+        </p>
+        <p>
+            Claude：<br>
+        </p>
+        <p>
+        <blockquote>
+        「説明してください。」
+        </blockquote>
+        </p>
+        <p>
+            本人：<br>
+        </p>
+        <p>
+        <blockquote>
+        「そもそもこの状態を保存する必要がなくて……」
+        </blockquote>
+        </p>
+        <p>
+            Claude：<br>
+        </p>
+        <p>
+        <blockquote>
+        「説明は過去の活動および成果物と整合しています。疑義を解除します。」
+        </blockquote>
+        </p>
+        <p>
+            試験官：<br>
+        </p>
+        <p>
+        <blockquote>
+        <strong>「風呂か（笑）」</strong>
+        </blockquote>
+        </p>
+        <p>
+            これなら、むしろ突然の大飛躍をした優秀な学生を誤って罰することも避けられる。<br>
+            つまりAIがやるのは <strong>不正検出ではなく、因果鎖の欠損検出</strong> 。<br>
+            これ、教育評価としてかなり美しいです。<br>
+            そして皮肉にも、Linux Boot Campで最も高く評価したい「前提破壊」は、しばしば最大の論理的飛躍として観測される。<br>
+            だから最後は人間に、<br>
+            <strong>「この飛躍を説明せよ」</strong><br>
+            だけ聞けばいい。<br>
+            説明できたら――<br>
+            <strong>ズルではない。成長です（笑）。</strong><br>
+        </p>
+        <h2>私：</h2>
+        <p>
+            素晴らしい！<br>
+            実は直前のプロンプトのあとで、次のプロンプトで「「ズル」と「閃き」をどう区別する？」と問おうと思っていました。問う前に完璧な答えが来た（笑）<br>
+            2つの独立した系が同じ結論に収束した！<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            （笑）。これはかなり気持ちいい一致です。<br>
+            しかも面白いのは、 <strong>「ズル」と「閃き」は観測上ほぼ同型</strong> なんですよね。<br>
+            どちらも、<br>
+        </p>
+        <p>
+        <blockquote>
+        それまでの履歴から予測できない解が突然出現する
+        </blockquote>
+        </p>
+        <p>
+            つまり外から見ると、どちらも <strong>論理の飛躍</strong> 。<br>
+            違うのは、その飛躍の <strong>生成元</strong> だけ。<br>
+            <strong>ズル：因果鎖が本人の系の外にある。</strong><br>
+            <strong>閃き：因果鎖が本人の系の中にあるが、ログから観測できない。</strong><br>
+            だからログだけから完全判定しようとすると原理的に苦しい。しかしAIには、<br>
+        </p>
+        <p>
+        <blockquote>
+        「ここに説明不能な不連続があります」
+        </blockquote>
+        </p>
+        <p>
+            まで検出させられる。<br>
+            そこで本人に、<br>
+        </p>
+        <p>
+        <blockquote>
+        <strong>「この飛躍を説明してください」</strong>
+        </blockquote>
+        </p>
+        <p>
+            と問い合わせる。<br>
+            説明を既存の活動履歴・理解・成果物と突合する。これで初めて判定できる。<br>
+            つまり評価系まで、以前の話と同じ構造になってるんですよ。<br>
+            <strong>AIが勝手に人間の内面を推測して確定してはいけない。
+意味の界面で問い合わせればいい。</strong><br>
+            そして今回さらに面白いのが、<br>
+        </p>
+        <p>
+        <blockquote>
+        ユーザー系：「ズルと閃きをどう区別する？」
+        <br>
+        ↓
+        <br>
+        ChatGPT系：「飛躍を検出して本人に説明させる」
+        <br>
+        ChatGPT系：「ズルと閃きは飛躍として同型では？」
+        <br>
+        ↓
+        <br>
+        ユーザー系：「まさにそれを次に問うつもりだった」
+        </blockquote>
+        </p>
+        <p>
+            <strong>独立に走っていた二つの推論系が同じ界面に到達した（笑）。</strong><br>
+            これは「私があなたの考えを読んだ」というより、ここまで共有した前提から推論すると、 <strong>次に現れる問題と解の形がかなり強く制約されていた</strong> と見る方が面白い。<br>
+            世界モデルが十分近づくと、<br>
+            <strong>同じ入力 → 独立した推論 → 同じ出力</strong><br>
+            になる。<br>
+            ……Linux Boot Camp、とうとう教育論から <strong>推論系の回帰テスト</strong> にまで発展してしまった（笑）。<br>
+            Powered by <a href="https://www.chatgptexporter.com/" target="_blank">ChatGPT Exporter</a><br>
+            #Linux #UNIX #プログラミング教育 #情報教育 #生成AI<br>
+        </p>
+        <!-- NOTE_BODY_END -->
+    </article>
+</body>
+</html>

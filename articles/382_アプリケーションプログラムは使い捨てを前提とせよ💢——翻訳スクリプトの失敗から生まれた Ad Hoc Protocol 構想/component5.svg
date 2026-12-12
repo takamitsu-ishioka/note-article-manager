@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470">
+<rect width="960" height="470" fill="white"/>
+<text x="35" y="50" fill="#64748b" font-family="Noto Sans CJK JP" font-size="22" text-anchor="start" font-weight="normal">文脈（翻訳対象外）</text>
+<rect x="35" y="68" width="890" height="100" rx="12" fill="#f3f6f8" stroke="#cbd5e1" stroke-width="2"/>
+<text x="62" y="112" fill="#203047" font-family="Noto Sans CJK JP" font-size="24" text-anchor="start" font-weight="normal">Processing method / Advantages / Disadvantages</text>
+<text x="62" y="145" fill="#203047" font-family="Noto Sans CJK JP" font-size="24" text-anchor="start" font-weight="normal">Synchronous</text>
+<text x="35" y="220" fill="#64748b" font-family="Noto Sans CJK JP" font-size="22" text-anchor="start" font-weight="normal">翻訳対象</text>
+<rect x="35" y="238" width="890" height="72" rx="12" fill="white" stroke="#cbd5e1" stroke-width="2"/>
+<text x="62" y="282" fill="#203047" font-family="Noto Sans CJK JP" font-size="24" text-anchor="start" font-weight="normal">実装が簡単</text>
+<text x="35" y="348" fill="#64748b" font-family="Noto Sans CJK JP" font-size="22" text-anchor="start" font-weight="normal">出力</text>
+<rect x="35" y="366" width="890" height="72" rx="12" fill="white" stroke="#0d9488" stroke-width="2"/>
+<text x="62" y="410" fill="#203047" font-family="Noto Sans CJK JP" font-size="24" text-anchor="start" font-weight="normal">Easy to implement</text>
+</svg>

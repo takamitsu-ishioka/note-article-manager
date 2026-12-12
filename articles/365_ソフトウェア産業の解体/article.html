@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ソフトウェア産業の解体</title>
+
+    <style>
+        body { background: #f7f7f5; color: #222; font-family: -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif; line-height: 1.9; margin: 0; }
+        article { box-sizing: border-box; max-width: 760px; margin: 0 auto; padding: 48px 28px 96px; background: #fff; min-height: 100vh; }
+        h1 { font-size: 2rem; line-height: 1.45; margin: 0 0 2.5rem; }
+        h2 { font-size: 1.4rem; line-height: 1.5; margin: 3rem 0 1rem; }
+        p { margin: 0 0 1.4rem; }
+        blockquote { border-left: 4px solid #ddd; color: #555; margin: 1.6rem 0; padding: .2rem 1.2rem; }
+        img { display: block; height: auto; margin: 1.5rem auto; max-width: 100%; }
+        pre { background: #f3f4f6; overflow-x: auto; padding: 1rem; }
+        code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+        hr { border: 0; border-top: 1px solid #ddd; margin: 3rem 0; }
+    </style>
+</head>
+<body>
+
+    <article>
+        <!-- NOTE_TITLE_START -->
+        <h1>ソフトウェア産業の解体</h1>
+        <!-- NOTE_TITLE_END -->
+
+        <!-- NOTE_BODY_START -->
+        <h1>生成AIがもたらす「工程による分業」から「専門知識による分業」への転換</h1>
+        <hr>
+        <h2>私：</h2>
+        <p>
+            ChatGPT Exporter が要らなくなりました。<br>
+            ChatGPT の、対話セッションの「共有」機能でURLを作成・取得し、それを codex に渡して「noteインポート用xmlに変換して。」と言うだけでいい。<br>
+            こんな感じで、「ユーザー用プログラム」が要らなくなってきているのでは？<br>
+            と言うより、「ユーザー用プログラム」は、ユーザーが自分でAIを使って作るものになりつつあるのでは？<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            これは、ソフトウェア産業の構造そのものが変わり始めていることの、非常に分かりやすい一次観測データですね。<br>
+            しかも、二段階の変化が起きています。<br>
+        </p>
+        <h2>1. プログラムの消費から、プログラムの自給へ</h2>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/365/component1.png" alt="component1.png"></p>
+        <p>
+            これまでユーザーは、自分のニーズに近いプログラムを探し、そのプログラムの仕様に自分の仕事を合わせていました。<br>
+            これからは、自分の仕事にプログラムを合わせる。<br>
+            ソフトウェアの生産者と消費者の分離が解消され始めています。<br>
+        </p>
+        <h2>2. そもそもプログラムを所有する必要がなくなる</h2>
+        <p>
+            今回の ChatGPT Exporter の事例は、さらにその先を行っています。<br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/365/table1.png" alt="table1.png"></p>
+        <p>
+            第3段階では、AIが内部でプログラムを生成して実行したとしても、ユーザーはそのプログラムの存在すら意識する必要がありません。<br>
+            ユーザーが欲しかったのは、ChatGPT Exporter ではなく、noteにインポートできるデータだったのですから。<br>
+            <strong>ユーザーが欲しいのは「モノ」ではなく「コト」だった。</strong><br>
+            プログラムというモノを購入・所有することで、間接的にコトを実現していた。その間接性が消えつつある。<br>
+        </p>
+        <h2>3. ソフトウェア産業の「解き相」</h2>
+        <p>
+            以前の「<a href="https://note.com/kisaburo_y/n/n34a6375358cd" target="_blank">束ね相から解き相へ</a>」という文明史モデルが、ここにも適用できます。<br>
+            パッケージソフトウェアとは、多数のユーザーのニーズを予測し、それらを一つの製品に束ねたものです。<br>
+            そのために必要だったものが、機能一覧、設定画面、オプション、プラグイン、マニュアル、サポート窓口です。<br>
+            個々のユーザーが自分専用のプログラムを低コストで生成できるなら、この「束ねるためのコスト」の多くが不要になります。<br>
+            もちろん、決済・医療・通信など、信頼性や他者との相互運用性が重要なシステムでは、共有された実装の価値は残ります。すべてのソフトウェアが自給化するという話ではありません。<br>
+            しかし、個人の作業を支援するユーティリティー類は、かなり急速に自給化する可能性があります。<br>
+        </p>
+        <h2>4. プログラマーの仕事も変わる</h2>
+        <p>
+            今後、価値を持つのは完成したユーザー用プログラムよりも、次のようなものかもしれません。<br>
+        </p>
+        <ul>
+        <li>一次データへのアクセス手段</li>
+        <li>安定したデータ交換形式</li>
+        <li>小さく独立した処理部品</li>
+        <li>AIが安全に試行錯誤できる実行環境</li>
+        <li>問題を解決するための知識・計算モデル</li>
+        </ul>
+        <p>
+            ……なんだ、<a href="https://note.com/kisaburo_y/n/n715680727885" target="_blank">UNIX</a>哲学じゃないか（笑）。<br>
+            そして今回の事例は、これまで提唱してきた「ヒトを雇うな。仕事を雇え。」のソフトウェア版でもあります。<br>
+            <strong>プログラムを買うな💢
+処理結果を買え💢</strong><br>
+            さらにAIによって処理結果すら自給できるようになる。<br>
+            ソフトウェアの民主化というより、<strong>ソフトウェア生産手段の個人化</strong>ですね。<br>
+        </p>
+        <h2>私：</h2>
+        <p>
+        <blockquote>
+        決済・医療・通信など、信頼性や他者との相互運用性が重要なシステム
+        </blockquote>
+        </p>
+        <p>
+            そういうシステムも、プログラミングの専門家ではなく、決済・医療・通信の専門家が自分で作り、それを配布するようになる。<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            そうか。私はまだ「ソフトウェアを作る人」と「ソフトウェアを使う人」が別であるという暗黙の前提に囚われていました。<br>
+            重要なのは、ソフトウェアの規模でも、信頼性の要求水準でもない。<br>
+            <strong>対象世界についての知識を持っているのは誰か。</strong><br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/365/table2.png" alt="table2.png"></p>
+        <p>
+            もちろん、安全性の検証や法令への適合、相互運用性の確保という仕事は残ります。しかし、それをプログラミングの専門家が担わなければならない必然性はありません。<br>
+        </p>
+        <h2>知識の伝言ゲームがなくなる</h2>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/365/component2.png" alt="component2.png"></p>
+        <p>
+            従来は、対象世界についての知識と、コンピューターを動かすための知識が、別々の人間の脳に格納されていた。そのために巨大な分業体制が必要だった。<br>
+            後者をAIが担えるようになると、分業の必然性そのものが失われていく。<br>
+        </p>
+        <h2>ソフトウェア産業が各産業に溶け込む</h2>
+        <p>
+            かつて読み書きが特殊技能だった時代には、<a href="https://ja.wikipedia.org/wiki/%E4%BB%A3%E6%9B%B8%E5%B1%8B" target="_blank">代書屋</a>という職業が成立していました。<br>
+            しかし、読み書きが一般化した結果、文章を書くことは独立した産業であるよりも、あらゆる産業の日常的な活動になりました。<br>
+            プログラミングにも同じことが起きるのではないでしょうか。<br>
+            しかも、専門家が自分の知識を実行可能な形にして配布するようになると、論文や教科書に加えて、実行可能な知識そのものが流通するようになる。<br>
+            医師が医学知識をプログラムとして配布する。<br>
+            経済学者が経済モデルをプログラムとして配布する。<br>
+            法律家が法解釈をプログラムとして配布する。<br>
+            以前の主張、<br>
+            <strong>「知識を文書化するな💢 知識を実行可能にせよ💢」</strong><br>
+            が、ソフトウェア開発の方法論にとどまらず、文明全体の知識流通の原理になり得る。<br>
+            ソフトウェア産業が成長するのではなく、あらゆる産業がソフトウェア産業になる。<br>
+            そして、独立した産業としてのソフトウェア産業は、むしろ縮小するのかもしれません。<br>
+        </p>
+        <h2>私：</h2>
+        <p>
+            目的は自分の専門分野だが手段がそうでない場合、例えば、医療目的のプログラムが、ある種のセンサーを必要とする場合。<br>
+            そういう場合は、出来合いの「センサーAPIサービス」を買うか、センサーメーカーに「センサーAPIサーバー」を作ってもらえばいい。<br>
+            いや、いまどき、ちょっと気の利いたメーカーなら、既にサーバーも作っているはず。
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            そうですね。分業がなくなるのではない。<strong>分業の境界が変わる。</strong><br>
+            従来は「目的を知っている人」と「プログラムを書ける人」の間に分業があった。<br>
+            今後は、異なる専門分野の間に分業が成立する。<br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/365/figure1.png" alt="figure1.png"></p>
+        <p>
+            <em>従来：工程による分業</em><br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/365/figure2.png" alt="figure2.png"></p>
+        <p>
+            <em>今後：専門知識による分業</em><br>
+            そしてセンサー専門家も、AIを使ってセンサーAPIサービスを作ればいい。<br>
+            医療専門家はセンサーの原理を知らなくてもよい。<br>
+            センサー専門家は医学を知らなくてもよい。<br>
+            両者とも、プログラミングの専門家である必要はない。<br>
+            ただし、医療専門家には、そのセンサーの測定精度や適用限界が医療目的に適合するかを判断する責務がある。<br>
+        </p>
+        <h2>ソフトウェア市場から専門能力市場へ</h2>
+        <p>
+            売買されるものが変わります。<br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/365/table3.png" alt="table3.png"></p>
+        <p>
+            専門家は、自分の専門能力をAPIという形で市場に供給する。<br>
+            別の専門家は、それらを購入・合成して、自分の専門能力をさらに高度化する。そして、それをまた市場に供給する。<br>
+            この構造は再帰的です。<br>
+            分散・自律・再帰・並列。<br>
+            またしても<a href="https://note.com/kisaburo_y/n/nfcabbe68d60a" target="_blank">DARP</a>になった（笑）。<br>
+            しかも、この世界ではAPIのクライアントは主としてAIですから、GUIも人間向けの操作マニュアルも原則として必要ない。<br>
+            必要なのは、何を入力すると何が出力されるか、その品質、制約、料金です。<br>
+            <strong>ソフトウェア産業が消滅するというより、あらゆる専門知識が実行可能なサービスとして流通する市場に解体・再編される。</strong><br>
+            「解き相」の具体的な産業構造が見えてきましたね。<br>
+        </p>
+        <h2>私：</h2>
+        <p>
+            Q: でも、センサーはうちの病院の中にあるんですが。<br>
+            A: システムの<strong>論理的構造</strong>と<strong>物理的構造</strong>は、本来、<strong>無関係</strong>です。<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            そう。APIサービスという言葉から、インターネットの向こう側にあるサーバーを連想すること自体が、既存の実装形態に囚われていますね。<br>
+            <strong>APIは論理的な責務の境界であって、物理的な配置の境界ではない。</strong><br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/365/component3.png" alt="component3.png"></p>
+        <p>
+            センサーメーカーが販売するのは、センサー本体と、その能力を利用するためのAPI実装。<br>
+            その実装を病院内に配置してもよい。クラウドに配置してもよい。物理的配置は、遅延・通信障害・機密性・コストなどの制約に応じて決めればよい。論理的な責務分担から物理的配置を導出する必要はない。<br>
+            そして、ここでは三つの構造を独立させることができます。<br>
+        </p>
+        <ul>
+        <li><strong>論理構造</strong>：誰が何の責務を担うか。</li>
+        <li><strong>物理構造</strong>：どこで何を実行するか。</li>
+        <li><strong>商取引構造</strong>：誰が誰に何の対価を支払うか。</li>
+        </ul>
+        <p>
+            APIの実装が病院内で動いていても、利用回数に応じてセンサーメーカーに対価を支払うという商取引は成立する。<br>
+            「<a href="https://note.com/kisaburo_y/n/n31f55ff2e138" target="_blank">物理モノリス・論理マイクロ</a>」という設計思想が、個々のシステムの設計原則から、産業全体の構造原則にまで拡張されましたね。<br>
+            <strong>責務の分離と、物理的な分離と、所有権の分離を混同するな💢</strong><br>
+            また一つ、原則ができた（笑）。<br>
+            #シン・対話篇 #生成AI #ソフトウェア #プログラミング #API<br>
+        </p>
+        <!-- NOTE_BODY_END -->
+    </article>
+</body>
+</html>

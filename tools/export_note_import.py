@@ -122,9 +122,21 @@ def inline_html(text: str, asset_base_url: str | None) -> str:
     escaped = HTML_ANCHOR_RE.sub(
         lambda m: f'<a href="{m.group(1)}" target="_blank">{m.group(2)}</a>', escaped)
     escaped = re.sub(r"`([^`]+)`", r"<code>\1</code>", escaped)
-    escaped = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", escaped)
+    escaped = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", escaped, flags=re.DOTALL)
     escaped = re.sub(r"(?<!\*)\*([^*]+)\*(?!\*)", r"<em>\1</em>", escaped)
     return escaped.replace("\u200b", "")
+
+
+def inline_lines_html(lines: list[str], asset_base_url: str | None, breaks: list[str]) -> str:
+    """Keep source newlines inside strong; render other line breaks as requested."""
+    rendered_lines = inline_html("\n".join(lines), asset_base_url).split("\n")
+    result = rendered_lines[0]
+    strong_depth = 0
+    for index, rendered_line in enumerate(rendered_lines[:-1]):
+        strong_depth += rendered_line.count("<strong>") - rendered_line.count("</strong>")
+        result += "\n" if strong_depth > 0 else breaks[index]
+        result += rendered_lines[index + 1]
+    return result
 
 
 def markdown_to_html(markdown: str, asset_base_url: str | None) -> tuple[str, str]:
@@ -146,11 +158,8 @@ def markdown_to_html(markdown: str, asset_base_url: str | None) -> tuple[str, st
     def flush_paragraph() -> None:
         nonlocal paragraph
         if paragraph:
-            rendered = [inline_html(line, asset_base_url) for line in paragraph]
-            output.append("<p>\n" + "\n".join(
-                f"    {line}<br>"
-                for line in rendered
-            ) + "\n</p>")
+            rendered = inline_lines_html(paragraph, asset_base_url, ["<br>\n    "] * (len(paragraph) - 1))
+            output.append("<p>\n    " + rendered + "<br>\n</p>")
             paragraph = []
 
     def flush_list() -> None:
@@ -162,19 +171,21 @@ def markdown_to_html(markdown: str, asset_base_url: str | None) -> tuple[str, st
     def flush_quote() -> None:
         nonlocal quote_lines
         if quote_lines:
-            rendered: list[str] = []
+            content_lines: list[str] = []
+            breaks: list[str] = []
             empty_count = 0
             for quote_line in quote_lines:
                 if not quote_line.strip():
                     empty_count += 1
                     continue
-                if rendered:
+                if content_lines:
                     # Empty quote lines are intentional visual gaps. Adjacent
                     # non-empty quote lines retain one ordinary line break.
-                    rendered.extend(["<br>"] * (empty_count or 1))
-                rendered.append(inline_html(quote_line, asset_base_url))
+                    breaks.append("\n" + "\n".join(["<br>"] * (empty_count or 1)) + "\n")
+                content_lines.append(quote_line)
                 empty_count = 0
-            output.append("<p>\n<blockquote>\n" + "\n".join(rendered) + "\n</blockquote>\n</p>")
+            rendered = inline_lines_html(content_lines, asset_base_url, breaks) if content_lines else ""
+            output.append("<p>\n<blockquote>\n" + rendered + "\n</blockquote>\n</p>")
             quote_lines = []
 
     blank_lines = 0
@@ -295,6 +306,19 @@ def wxr_document(entries: list[str]) -> str:
 
 def html_preview(title: str, body: str) -> str:
     """Create a readable local review artifact; it is never imported directly."""
+    body_lines: list[str] = []
+    in_code = False
+    strong_depth = 0
+    for line in body.splitlines():
+        # Whitespace inside <pre><code> is visible in note. Keep the first
+        # content line and every following line at their original positions.
+        # The same applies to source newlines inside a multiline <strong>.
+        body_lines.append(line if in_code or strong_depth else f"        {line}" if line else "")
+        if "<pre><code>" in line and "</code></pre>" not in line:
+            in_code = True
+        if "</code></pre>" in line:
+            in_code = False
+        strong_depth += line.count("<strong>") - line.count("</strong>")
     return "\n".join((
         "<!DOCTYPE html>",
         '<html lang="ja">',
@@ -324,7 +348,7 @@ def html_preview(title: str, body: str) -> str:
         "        <!-- NOTE_TITLE_END -->",
         "",
         "        <!-- NOTE_BODY_START -->",
-        "\n".join(f"        {line}" if line else "" for line in body.splitlines()),
+        "\n".join(body_lines),
         "        <!-- NOTE_BODY_END -->",
         "    </article>",
         "</body>",

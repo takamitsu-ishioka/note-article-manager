@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>チームの開発効率の向上</title>
+
+    <style>
+        body { background: #f7f7f5; color: #222; font-family: -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif; line-height: 1.9; margin: 0; }
+        article { box-sizing: border-box; max-width: 760px; margin: 0 auto; padding: 48px 28px 96px; background: #fff; min-height: 100vh; }
+        h1 { font-size: 2rem; line-height: 1.45; margin: 0 0 2.5rem; }
+        h2 { font-size: 1.4rem; line-height: 1.5; margin: 3rem 0 1rem; }
+        p { margin: 0 0 1.4rem; }
+        blockquote { border-left: 4px solid #ddd; color: #555; margin: 1.6rem 0; padding: .2rem 1.2rem; }
+        img { display: block; height: auto; margin: 1.5rem auto; max-width: 100%; }
+        pre { background: #f3f4f6; overflow-x: auto; padding: 1rem; }
+        code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+        hr { border: 0; border-top: 1px solid #ddd; margin: 3rem 0; }
+    </style>
+</head>
+<body>
+
+    <article>
+        <!-- NOTE_TITLE_START -->
+        <h1>チームの開発効率の向上</h1>
+        <!-- NOTE_TITLE_END -->
+
+        <!-- NOTE_BODY_START -->
+<p>@Amina @Camille @Priya @Minh @Luka @Mateo</p>
+<h2>目的（完了条件）</h2>
+<ul>
+<li>必須：概念設計</li>
+<li>できれば：PoC（動くコード。進捗状況により逐次詳細化する）</li>
+</ul>
+<hr />
+<blockquote>
+<p><strong>提案（山田）</strong></p>
+<p>目的：チームの開発効率の向上</p>
+<p>観測事実：</p>
+<ul>
+<li>誰かの作業を誰かが待つ状態が多い</li>
+</ul>
+<p>原因：</p>
+<p>←対内・対外コミュニケーションが多い</p>
+<p>←個人の作業が直列化している</p>
+<p>対策案：</p>
+<p>個人の作業を並列化する</p>
+<p>←自律化</p>
+<p>←コミュニケーションの削減</p>
+<ul>
+<li>コミュニケーションの回線数を n(n−1)/2 から n に近づける</li>
+<li>AIを含むプログラムによる同期コミュニケーションコストの削減</li>
+</ul>
+<p>←高速かつ安全に試行錯誤できる環境を作る</p>
+<p>←開発行為の正しさの保証をできれば個人の内部で完結させる。できなくても試行錯誤のループに関わる人数をできるだけ1に近づける</p>
+<p>←以下を同時に進める</p>
+<ul>
+<li>
+<p>個人環境を商用環境に近づける</p>
+</li>
+<li>
+<p>商用環境のセンサー、BE、FE のそれぞれの入力 I と出力 O を大量に保存する</p>
+</li>
+<li>
+<p>コード、データ、設定、ツールを変更したときは変更後のシステムに I を入力し、O と新しい O′ を比較し</p>
+<ul>
+<li>予期した差があること</li>
+<li>予期しない差がないこと</li>
+</ul>
+<p>をできる限り機械的に検証する</p>
+</li>
+<li>
+<p>手段はできる限り目的に寄せる（例えばクライアントの都合でサーバーを変えない。クライアントの要望はクライアント自身が叶える）</p>
+</li>
+</ul>
+</blockquote>
+<hr />
+<p>これは、かなり明瞭な因果構造になっています。</p>
+<p>特に重要なのは、<strong>開発効率を向上させるために、個人の作業速度を上げようとしていない</strong>ことです。個人間の依存関係を減らすことによって、チーム全体のスループットを上げようとしている。</p>
+<p>そして、回帰テストの目的が品質保証だけではなく、開発者の自律性の獲得になっている。</p>
+<h2>1. 因果構造の整理</h2>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/355/figure1.png" alt="因果構造の整理" width="340"></p>
+<h2>2. コミュニケーションの削減</h2>
+<p><strong>チーム(正確には「関係者」)の人数</strong>（原文はスライダー。範囲 4～100、既定値 20）</p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/355/table1.png" alt="表1"></p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/355/figure2.png" alt="全結合型と疎結合型" width="480"></p>
+<p>回線数の理論的な規模の比較。図は接続構造の概念図であり、実際の通信量を示すものではありません。</p>
+<p>ただし、コミュニケーションの削減を直接の施策にしてはいけないと思います。</p>
+<p>会議を減らせ、チャットを減らせ、という話ではない。</p>
+<p><strong>コミュニケーションを必要とする構造を変える。</strong></p>
+<p>そうすれば、コミュニケーションは結果として減ります。</p>
+<p>もう一つの手段は、回線の数ではなく、回線 1 本あたりのコストを下げることです。</p>
+<p>コミュニケーションのコストは、およそ「回線数 × 1 回線あたりの同期のコスト」です。回線数を減らすのが構造の変更なら、こちらは AI を含むプログラムによる、1 回あたりのコストの削減です。</p>
+<p>仕様の確認、手順の確認、状況の確認。人と人が同じ時間に居合わせることを前提にした問い合わせの多くは、プログラムが答えられる形にしておけば、聞く側は相手の都合を待たずに済みます。</p>
+<p><strong>同期のやり取りを、非同期のやり取りに置き換える。</strong></p>
+<h2>3. 試行錯誤ループを個人の内部に閉じ込める</h2>
+<p><strong>現状モデル</strong></p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/355/figure3.png" alt="現状モデル" width="420"></p>
+<hr />
+<p><strong>対策後のモデル</strong></p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/355/figure4.png" alt="対策後のモデル" width="420"></p>
+<p>この構造なら、開発者は他者の勤務時間、作業予定、能力、応答速度にあまり依存しなくなる。</p>
+<p>以前のDJC（収束性中心主義）を、品質保証の技術としてだけでなく、組織の自律化の技術として位置づけられます。</p>
+<h2>4. 検証方法</h2>
+<p>現行システムを F、変更後のシステムを F′ とする。</p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/355/formula1.png" alt="検証式"></p>
+<p>商用環境で観測した大量の入力に対して、両者の出力の差分を検出する。</p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/355/table2.png" alt="表2"></p>
+<p>時刻、乱数、内部状態、外部サービスの応答など、再現性に影響する情報も必要に応じて保存する。</p>
+<p>もちろん、観測されていない入力に対する正しさまでは保証できません。しかし、観測データが蓄積するほど、実際の利用状況に対する検証範囲は広がります。</p>
+<p>しかも、テストケースを増やすための人間の作業を大幅に減らせる。</p>
+<h2>5. 手段を目的に寄せる</h2>
+<p>最後の項目は、実は他の項目と同等以上に重要です。</p>
+<p>クライアントの要望をサーバーの変更によって実現する設計は、クライアントの開発者とサーバーの開発者の作業を直列化する原因になります。</p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/355/table3.png" alt="表3"></p>
+<p>共有インターフェースそのものの変更が必要な場合は、当然ながら調整が必要です。だからこそ、共有インターフェースの責務を必要最小限にすることに価値がある。</p>
+<p>これは単なるソフトウェアの責務分離ではなく、<strong>ソフトウェアの責務分離による、人間の作業の並列化</strong>です。</p>
+<h2>6. この施策の特徴</h2>
+<p>一般的な開発効率向上策と比較すると、思想の違いが鮮明になります。</p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/355/table4.png" alt="表4"></p>
+<p>今回の提案を一文に圧縮するなら、こうでしょう。</p>
+<p><strong>開発効率を向上させるためには、開発者の試行錯誤を高速化するのではなく、まず試行錯誤のループを個人の内部に閉じよ。</strong></p>
+<p>管理手法の改善ではなく、開発システムそのものの再設計ですね。</p>
+<hr />
+<p>生の記録（ChatGPT の共有リンク）: <a href="https://chatgpt.com/share/6b0556e0-1060-83ee-8fd8-fecce00c9c6b" target="_blank">https://chatgpt.com/share/6b0556e0-1060-83ee-8fd8-fecce00c9c6b</a></p>
+
+        <!-- NOTE_BODY_END -->
+    </article>
+</body>
+</html>

@@ -47,6 +47,17 @@ class NoteImportExportTest(unittest.TestCase):
         self.assertIn('<a href="https://example.com" target="_blank">無印</a>', body)
         self.assertIn("&lt;a href=\"javascript:alert(1)\"&gt;危険&lt;/a&gt;&lt;script&gt;", body)
 
+    def test_preserves_newline_inside_multiline_strong(self):
+        _, body = MODULE.markdown_to_html(
+            "# 題名\n\n前の行\n**foo\nbar**\n後の行\n\n> **引用の一行目\n> 引用の二行目**\n\n```md\n**code\nblock**\n```\n",
+            None,
+        )
+        self.assertIn("前の行<br>\n    <strong>foo\nbar</strong><br>\n    後の行<br>", body)
+        self.assertIn("<blockquote>\n<strong>引用の一行目\n引用の二行目</strong>\n</blockquote>", body)
+        self.assertIn("<pre><code>**code\nblock**</code></pre>", body)
+        preview = MODULE.html_preview("題名", body)
+        self.assertIn("<strong>foo\nbar</strong>", preview)
+
     def test_renders_a_linked_markdown_image_as_an_img_tag(self):
         _, body = MODULE.markdown_to_html(
             "# 題名\n\n[![写真](https://images.example/photo?id=1)](https://source.example/article)\n",

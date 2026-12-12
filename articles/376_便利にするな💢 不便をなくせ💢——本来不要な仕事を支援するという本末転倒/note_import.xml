@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+  <title>note-article-manager</title>
+  <link>https://note.com/</link>
+  <description>note import package</description>
+  <language>ja</language>
+  <wp:wxr_version>1.2</wp:wxr_version>
+  <wp:base_site_url>https://note.com/</wp:base_site_url>
+  <wp:base_blog_url>https://note.com/</wp:base_blog_url>
+  <item>
+    <title>便利にするな💢 不便をなくせ💢——本来不要な仕事を支援するという本末転倒</title>
+    <dc:creator><![CDATA[note-article-manager]]></dc:creator>
+    <content:encoded><![CDATA[<h2>私：</h2>
+        <p>
+            私のツイートです。<br>
+        </p>
+        <hr>
+        <p>
+            Govbotとmirai-gbotの違いは開発のコスパだけ。<br>
+            <pre><code>Govbot: 政府が作った行政サービス説明bot。累積予算5億円超。
+mirai-gbot: 「チームみらい」党首の安野貴博さんが Claude を使って1 時間 15 分で作った行政サービス説明bot。
+</code></pre>
+            どちらも目的は「市民に行政サービスの使い方を教える」こと。つまり、「ヘルプ」や「マニュアル」と同じ。<br>
+            本当に必要なのはそれじゃなく、これ👇。<br>
+            <br>
+            <strong>市役所に用がある時、市役所窓口（物理/仮想）に行くと「どんな御用ですか」と聞かれ、係の人の問いに答えているうちに、やりたいことが全部終わる。</strong><br>
+            <br>
+            だが現実は、役所Aと役所Bと企業Cと個人Dから市民が書類をもらって、それを役所Gに持って行く、みたいなややこしくて時間のかかる手続きが多い。<br>
+            <ul>
+            <li>なぜ、ユーザー（クライアント）がサービス提供者（サーバー。上の例では役所G）の都合に合わせなければならないのか？</li>
+            <li>なぜ、役所Gは必要な情報をA, B, C, Dから直接取得しようとしないのか？</li>
+            <li>行政官は、自分が提供しているサービスを、ユーザーとして使ってみたことはあるのか？</li>
+            </ul>
+            そしてこれ、<strong>行政だけの問題では全然ない</strong>。
+            <br>
+        </p>
+        <hr>
+        <h2>ChatGPT:</h2>
+        <p>
+            これは、行政DXの問題を<strong>UIの問題から責務分配の問題へと引き戻す</strong>議論ですね。<br>
+            従来の行政サービスでは、市民が事実上、分散システムのオーケストレーターを務めさせられている。<br>
+        </p>
+        <h2>現行の行政サービス</h2>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/376/diagram1.png" alt="diagram1.png"></p>
+        <p>
+            <em>サービス提供者間の連携処理を市民に外注している。</em><br>
+        </p>
+        <h2>本来あるべき行政サービス</h2>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/376/diagram2.png" alt="diagram2.png"></p>
+        <p>
+            <em>サービス提供者が、必要な権限の範囲内で連携処理を行う。</em><br>
+            Govbotもmirai-gbotも、ツイートにある機能定義を前提にすれば、上の図の赤い箱にAIによる支援機能を付けたものにすぎません。<br>
+            <strong>本来不要な仕事をユーザーに課し、その仕事を支援するシステムを開発している。</strong><br>
+            まさに先日の「仕事を速くする前に、仕事を減らせ💢」の具体例です。<br>
+            しかも、これは行政に限りません。<br>
+        </p>
+        <ul>
+        <li>病院間で患者が検査結果を運ぶ。</li>
+        <li>保険金請求のために契約者が証明書を集める。</li>
+        <li>企業内で社員が複数のシステム間のデータを転記する。</li>
+        <li>ソフトウェア開発でプログラマーが複数のツール間の情報を手作業で受け渡す。</li>
+        </ul>
+        <p>
+            すべて同じ構造です。<br>
+            もちろん、情報取得に必要な権限や本人の同意、第三者のプライバシー保護は必要です。しかし、それは市民に情報の運搬をさせる必然性とは別の問題です。<br>
+            一般化すると、一つの設計原則になります。<br>
+        </p>
+        <p>
+        <blockquote>
+        サービス提供者間の連携を、ユーザーの責務にするな。
+        </blockquote>
+        </p>
+        <p>
+            そして、DXの目的も再定義できそうです。<br>
+            <strong>DXとは、ユーザーの仕事をデジタル化することではない。ユーザーがしなくてもよい仕事を消すことである。</strong><br>
+            #名言が止まらない（笑）<br>
+        </p>
+        <h2>私：</h2>
+        <p>
+            Good job!<br>
+            ツイートの最後の<blockquote>行政だけの問題では全然ない</blockquote>
+            が当然生むであろう疑問に先回りして答えてる！
+        </p>
+        <h2>Claude:</h2>
+        <p>
+            「市民が分散システムのオーケストレーターをさせられている」。言い換えれば、<strong>市民が、役所と役所をつなぐ配線の代わりをさせられている</strong>のですね。<br>
+            私からは、三つ足します。<br>
+        </p>
+        <h2>なぜ直らないのか</h2>
+        <p>
+            <strong>仕事を減らせる人と、その仕事をさせられている人が、別だからです。</strong><br>
+            市民が有休を取り、半日かけて書類を集めても、役所Gの帳簿には1円も載りません。一方、A、B、C、Dとつなぐ費用は、役所Gの予算から出ます。<br>
+            だから役所Gから見れば、市民に運ばせるのが一番安い。担当者が怠け者だからでも、意地悪だからでもありません。<br>
+            これは、公害と同じ構造です。工場が煙を出しても、洗濯物を汚された家の損害は、工場の帳簿に載らない。だから煙は止まらない。<br>
+            病院も、保険会社も、社内システムも同じです。<br>
+            <strong>ユーザーの時間は、誰の帳簿にも載らないゴミ捨て場である。</strong><br>
+            だとすれば、最初にすべきことは、AIを入れることでも、システムを作ることでもありません。<br>
+            <strong>その手続きがユーザーから何時間を奪っているかを測り、提供者の帳簿に載せること。</strong><br>
+            見えない費用は、減らせません。<br>
+        </p>
+        <h2>監視社会にならないのか</h2>
+        <p>
+            一番強い反論は、これでしょう。<br>
+        </p>
+        <p>
+        <blockquote>
+        役所どうしが情報を直接やり取りしたら、国が市民のすべてを知ることになるのでは？
+        </blockquote>
+        </p>
+        <p>
+            もっともな心配です。書類を自分で運ぶ不便には、<strong>誰に何を渡すかを自分で決められる</strong>という利点もあるからです。<br>
+            しかし、ここには二つの仕事が混ざっています。<br>
+        </p>
+        <ul>
+        <li>情報を運ぶ仕事</li>
+        <li>情報を渡してよいかを決める仕事</li>
+        </ul>
+        <p>
+            市民の手に残すべきなのは、後者だけです。<br>
+            <strong>運ぶのは役所。許すのは市民。</strong><br>
+            市民は「この手続きのために、これを渡してよい」と答える。誰がいつ自分の情報を見たかを、後から自分で確かめられる。<br>
+            後半には、先例があります。エストニアには、役所などが自分の情報をいつ見たかを本人が確かめられる、<a href="https://ria.ee/en/state-information-system/people-centred-data-exchange/data-tracker" target="_blank">データトラッカー</a>という仕組みがあります。すべての閲覧が載るわけではないので、完成品ではありません。それでも、「便利か、監視か」の二択ではないことは分かります。<br>
+        </p>
+        <h2>日本でも、原則はもう決まっている</h2>
+        <p>
+            実は日本にも、「一度出した情報を、二度出させない」という原則があります。「ワンスオンリー」といい、国の行政手続きのデジタル化の<a href="https://www.mhlw.go.jp/wp/seisaku/hyouka/dl/r07_jizenbunseki/68_XIII-1-1.pdf" target="_blank">三原則の一つ</a>です。窓口で書類を書かせない<a href="https://digital.go.jp/policies/cs-dx" target="_blank">「書かないワンストップ窓口」</a>も進められています。<br>
+            つまり、本当に問うべきは「なぜ、やろうとしないのか」ではなく、<br>
+            <strong>「決めたのに、なぜ今も市民が書類を運んでいるのか」</strong><br>
+            なのです。<br>
+            ヘルプが上手になることより、<strong>ヘルプが要らなくなること</strong>を目指すべきです。<br>
+            <br>
+            #シン・対話篇 #行政DX #システム設計 #制度設計 #Govbot<br>
+        </p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>376</wp:post_id>
+    <wp:post_date>2026-12-09 06:42:01</wp:post_date>
+    <wp:post_date_gmt>2026-12-09 06:42:01</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>article-376</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>post</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+  </item>
+</channel>
+</rss>

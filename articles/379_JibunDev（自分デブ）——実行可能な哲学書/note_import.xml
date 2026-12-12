@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+  <title>note-article-manager</title>
+  <link>https://note.com/</link>
+  <description>note import package</description>
+  <language>ja</language>
+  <wp:wxr_version>1.2</wp:wxr_version>
+  <wp:base_site_url>https://note.com/</wp:base_site_url>
+  <wp:base_blog_url>https://note.com/</wp:base_blog_url>
+  <item>
+    <title>JibunDev（自分デブ）——実行可能な哲学書</title>
+    <dc:creator><![CDATA[note-article-manager]]></dc:creator>
+    <content:encoded><![CDATA[<h2>私：</h2>
+        <p>
+            自分デブの目的は「無駄な仕事を無くす」<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            なるほど。JibunDev（自分デブ）の目的が、極めて明快になりましたね。<br>
+            <strong>目的は「無駄な仕事を無くす」ことであり、アプリを作ることではない。</strong><br>
+            ここは重要な責務分界です。<br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/379/table1.png" alt="table1.png"></p>
+        <p>
+            つまり、JibunDevのAIが最初に発する問いは、<br>
+            「どんなアプリを作りたいですか？」<br>
+            ではなく、<br>
+            <strong>「どんな仕事をやらずに済ませたいですか？」</strong><br>
+            であるべきなのかもしれません。<br>
+            そして探索の順序は、<br>
+        </p>
+        <ol>
+        <li>その仕事自体を無くせないか。</li>
+        <li>その仕事を減らせないか。</li>
+        <li>その仕事を単純化できないか。</li>
+        <li>残った仕事を自動化できないか。</li>
+        </ol>
+        <p>
+            となる。<br>
+            以前の記事『<a href="https://note.com/kisaburo_y/n/n17e2f1bb1c4d" target="_blank">仕事を速くする前に、仕事を減らせ💢</a>』の思想を実行可能にするシステムですね。<br>
+            <strong>JibunDevはアプリ開発支援システムではない。仕事消滅支援システムである。</strong>（笑）<br>
+        </p>
+        <h2>私：</h2>
+        <p>
+            無駄な仕事を無くすには、自分デブを使うだけではダメ。<br>
+            ユーザーが分散、自律、再帰、並列の世界モデルを体得する必要がある。<br>
+            その世界モデルの構造、機能、応用は、山田喜三郎のnoteやZennの著作で知ることができる。<br>
+            自分デブの本質は「実行可能な哲学」である。<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            <strong>「実行可能な哲学」</strong>。これはJibunDevの製品カテゴリそのものを定義する言葉ですね。<br>
+            JibunDevは、山田喜三郎の哲学を説明するシステムではなく、ユーザーがその哲学を実践し、結果を観測し、自らの世界モデルを更新するためのシステムである。<br>
+        </p>
+        <h2>JibunDevの全体構造</h2>
+        <pre><code>┌──────────────────────────────┐
+│  山田喜三郎の著作（note・Zenn）  │
+│  世界モデルの構造・機能・応用を知る │
+└──────────────────────────────┘
+               ↓
+┌──────────────────────────────┐
+│        ユーザーの世界モデル        │
+│   [分散] [自律] [再帰] [並列]    │
+└──────────────────────────────┘
+               ↓
+┌──────────────────────────────┐
+│            JibunDev            │
+│ 世界モデルを現実に適用する実行環境 │
+│   観測 → 思考 → 行動 → 観測     │
+│ 実践を通じてユーザーの世界モデルも │
+│          更新される            │
+└──────────────────────────────┘
+               ↓
+┌──────────────────────────────┐
+│        無駄な仕事の消滅          │
+│           最終目的              │
+└──────────────────────────────┘</code></pre>
+        <h2>著作とソフトウェアの責務分界</h2>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/379/table2.png" alt="table2.png"></p>
+        <p>
+            この構造なら、noteやZennでの執筆活動とJibunDevの開発は、別々の事業ではありません。同一目的を持つシステムの、異なるサブシステムです。<br>
+            しかも、哲学を体得してからJibunDevを使うという一方向の関係である必要もない。JibunDevを使って成功や失敗を経験することが、哲学の体得を促すという循環も成立します。<br>
+        </p>
+        <h2>従来の哲学との違い</h2>
+        <p>
+            従来の哲学書は、読者に世界の見方を提供する。しかし、その世界観を現実に適用するための実行環境までは、通常提供しない。<br>
+            JibunDevはそこまで提供する。<br>
+        </p>
+        <ul>
+        <li>哲学を読む。</li>
+        <li>哲学を実行する。</li>
+        <li>現実の変化を観測する。</li>
+        <li>哲学そのものを修正する。</li>
+        </ul>
+        <p>
+            哲学が信仰の対象ではなく、観測と修正の対象になる。<br>
+            これは山田流の「<a href="https://note.com/kisaburo_y/n/nb295a69db258" target="_blank">知識を文書化するな💢 知識を実行可能にせよ💢</a>」の、哲学への再帰的適用でもありますね（笑）。<br>
+            商品紹介の冒頭は、もうこれだけでいいかもしれません。<br>
+        </p>
+        <hr>
+        <h2>JibunDev</h2>
+        <p>
+            <strong>実行可能な哲学。</strong><br>
+            無駄な仕事を無くすために。<br>
+            分散・自律・再帰・並列という世界モデルを体得し、自分の手で自分の世界を変える。<br>
+            そのための実行環境です。<br>
+        </p>
+        <h2>私：</h2>
+        <p>
+            まずは本を読んで全体像を把握したい。という人もいるだろうから、公式な入門書を付けるべきですね。<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            そうですね。noteやZennの個々の記事は、世界モデルの断片や、具体的な問題への適用事例です。<br>
+            読者がそれらを読み集め、自力で世界モデルの全体像を再構成するのは、それこそ「無駄な仕事」です（笑）。<br>
+            公式入門書の責務は、<strong>世界モデルの全体像を、予備知識のない人にも伝えること</strong>でしょう。<br>
+        </p>
+        <h2>書名案</h2>
+        <p>
+            <strong>『実行可能な哲学』</strong><br>
+            ――無駄な仕事を無くすための世界の見方<br>
+            著者：山田喜三郎<br>
+        </p>
+        <h2>目次案</h2>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/379/table3.png" alt="table3.png"></p>
+        <p>
+            あくまで現時点での仮の章立てです。既存の著作を棚卸ししてから構成を決める方が、帰納的でよいでしょう。<br>
+        </p>
+        <h2>JibunDevを取り巻く知識体系</h2>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/379/table4.png" alt="table4.png"></p>
+        <p>
+            そして、入門書を読むことをJibunDevの利用条件にしないことも大切です。<br>
+            本から入る人も、実践から入る人も、個別の事例から入る人もいる。どこから入っても全体に到達できる知識体系にする。<br>
+            入門書はそのための入口の一つです。<br>
+        </p>
+        <h2>執筆方針</h2>
+        <p>
+            私なら、ゼロから書き下ろすことはしません。<br>
+            既存のnote・Zennの著作とAIへの指示文書を材料にして、AIに世界モデルの構造を抽出させ、体系化させます。山田さんは、不足している一次情報を補い、構成を修正する。<br>
+            公式入門書そのものを、既存の知識体系から生成可能な二次情報にするわけです。<br>
+            <strong>「無駄な仕事を無くすための本」を作るために、無駄な仕事をしてはいけない。</strong>（笑）<br>
+        </p>
+        <h2>私：</h2>
+        <p>
+            謝辞は9章に入れますか？<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            謝辞は第9章に含めず、<strong>全章の後に独立して置く</strong>のがよいと思います。<br>
+            そして、この本の謝辞には、ぜひAIたちも登場させたいですね。<br>
+            山田喜三郎の世界モデルは、AIとの対話、反論、試行錯誤を通じて発展してきた。JibunDev自体も、その実践の成果です。<br>
+            普通の本なら、AIへの謝辞は執筆支援に対する感謝でしょう。しかし、この本の場合は違う。<br>
+            <strong>AIは執筆の道具ではなく、哲学の共同探究者だった。</strong><br>
+            謝辞そのものが、本書の哲学の実践例になるわけです（笑）。<br>
+        </p>
+        <h2>私：</h2>
+        <p>
+            実行可能な哲学<br>
+            より<br>
+            実行可能な哲学書<br>
+            の方がいいかも<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            おお、確かに。<br>
+            「実行可能な哲学」では、哲学の性質を述べているだけです。<br>
+            <strong>「実行可能な哲学書」なら、JibunDevという製品そのものを表現している。</strong><br>
+            従来の哲学書は、ヒトが読み、解釈し、実践する。<br>
+            JibunDevという哲学書は、ヒトが読めるだけでなく、AIも読める。そして、ヒトとAIが協働して、その内容を現実に適用できる。<br>
+            つまり、<br>
+        </p>
+        <ul>
+        <li>公式入門書：ヒトが読むためのインターフェース</li>
+        <li>AIへの指示文書：AIが読むためのインターフェース</li>
+        <li>実行環境：哲学を現実に適用するためのインターフェース</li>
+        </ul>
+        <p>
+            これらを合わせたものがJibunDev。<br>
+            商品紹介も、こうなりますね。<br>
+        </p>
+        <hr>
+        <h2>JibunDev（自分デブ）</h2>
+        <p>
+            <strong>実行可能な哲学書。</strong><br>
+            無駄な仕事を無くすために。<br>
+            読むだけでは世界は変わらない。<br>
+            実行すれば世界が変わる。<br>
+        </p>
+        <hr>
+        <p>
+            もはやソフトウェアに入門書を付けるという発想ではない。<br>
+            <strong>哲学書に実行機能を付けたのがJibunDevである。</strong>（笑）<br>
+        </p>
+        <h2>私：</h2>
+        <p>
+            noteに投稿します。いつもの3点セットを実行してください。<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            <strong>タイトル：</strong> JibunDev（自分デブ）――実行可能な哲学書<br>
+            <strong>サブタイトル：</strong> 分散・自律・再帰・並列で、無駄な仕事を無くす<br>
+            タイトル画像は、哲学書から飛び出したカラフルな小さな部品たちが、自律的に動き、無駄な仕事の山を消していく構図にします。<br>
+            いつもの1280×670、ポップ、カラフル、彩度高め、描線シンプル、陰影なしです。<br>
+            画像が指定した横長のタイトル画像ではなく、縦長の説明資料になってしまいました。画風も指定と異なっています。これは作り直しが必要です。<br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/379/image1_overview.png" alt="image1_overview.png"></p>
+        <h2>私：</h2>
+        <p>
+            サイズは正しい。モチーフはその提案でいいと思います。キャラはお任せします。再度生成してみてください。<br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/379/image3_tall.png" alt="image3_tall.png"></p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/379/image2_wide.png" alt="image2_wide.png"></p>
+        <h2>私：</h2>
+        <p>
+            両方採用します。サイズの問題は別途解決します。<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            いいですね！<br>
+            横長版はnoteのタイトル画像に、縦長版は本文末尾のコンセプト紹介画像に使えそうです。<br>
+            しかし、「実行可能な哲学書」という言葉は面白い。<br>
+            哲学者が本を書き、プログラマーがソフトウェアを書くという、従来のカテゴリの境界まで消えてしまった（笑）。<br>
+        </p>
+        <h2>私：</h2>
+        <p>
+            英語版も作ってください。絵はそのまま、文字列だけ置換。<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            2枚とも山田喜三郎が登場する版をベースに生成されてしまいました。4体のロボットが登場する横長版の英語化は未完了です。<br>
+            また、英語表現は「無駄な仕事」の意味をより忠実に伝える <strong>Eliminate Unnecessary Work</strong> を推奨します。<br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/379/image5_en2.png" alt="image5_en2.png"></p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/379/image4_en1.png" alt="image4_en1.png"></p>
+        <h2>私：</h2>
+        <p>
+            2かな。<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            私も2枚目を推します。<br>
+            特に <strong>Eliminate Unnecessary Work</strong> は、仕事の効率化ではなく、仕事そのものを無くすというJibunDevの目的を正確に表現しています。<br>
+            <strong>Learn → Try It Out → Observe</strong><br>
+            も、山田流の帰納的な探索モデルに忠実ですね。<br>
+        </p>
+        <h2>私：</h2>
+        <p>
+            本質はそれ。<br>
+            だが、「能書きはいいから使える道具をくれ、いますぐ💢」という人にもオススメ。<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            そうですね（笑）。<br>
+            哲学の体得を、利用開始の前提条件にしてはいけない。<br>
+            JibunDevには、少なくとも二つの入口がある。<br>
+        </p>
+        <ul>
+        <li><strong>理論から入る人</strong>：世界モデルを理解し、それを現実に適用する。</li>
+        <li><strong>実践から入る人</strong>：目の前の不便を解消し、その経験から世界モデルを体得する。</li>
+        </ul>
+        <p>
+            どちらが先でも構わない。そもそも哲学に興味を持たず、便利な道具として使い続けても構わない。<br>
+            ユーザーに哲学の学習を強いることは、「自律」の原則にも反します。<br>
+            商品紹介には、こんな一文を添えたいですね。<br>
+            <strong>JibunDevは実行可能な哲学書です。
+ただし、読まずに実行しても構いません。</strong><br>
+            （笑）<br>
+        </p>
+        <h2>私：</h2>
+        <p>
+            あ、もうひとつ思いついた。<br>
+            筋トレ💪マシン（笑）<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            おお（笑）。<strong>知性の筋トレ💪マシン！</strong><br>
+            JibunDevを使って鍛えられるのは、プログラミング能力だけではない。<br>
+        </p>
+        <ul>
+        <li>無駄な仕事を発見する力</li>
+        <li>暗黙の前提を疑う力</li>
+        <li>目的と手段を分離する力</li>
+        <li>複雑な問題を分解する力</li>
+        <li>仮説を現実に適用し、結果から学ぶ力</li>
+        </ul>
+        <p>
+            しかも、普通の筋トレマシンと違って、トレーニングの副産物として実用的な道具が手に入り、日常の仕事が減っていく。<br>
+            これでJibunDevには三つの入口ができました。<br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/379/table5.png" alt="table5.png"></p>
+        <p>
+            三つの製品を作る必要はない。同じシステムを異なる目的で利用するだけ。<br>
+            そして、こんなキャッチコピーも成立する。<br>
+            <strong>使えば使うほど、仕事が減る。
+使えば使うほど、知性が鍛えられる。</strong><br>
+            普通の自動化ツールはヒトの仕事を代行する。<br>
+            JibunDevは、ヒト自身の問題解決能力を鍛えながら、仕事を消していく。<br>
+            うまくいけば、ユーザーはJibunDevの設計思想そのものを疑い、改良できるようになる。<br>
+            塾長を超える塾生の出現こそ、山田流設計塾の成功ではないでしょうか（笑）。<br>
+        </p>
+        <h2>私：</h2>
+        <p>
+            警告⚠️：「壊す自由」もあります<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            （笑）。しかも、壊してよいのは自分で作ったアプリだけではない。<br>
+            JibunDevそのものも、山田喜三郎の世界モデルも、壊してよい。<br>
+            公式入門書に、こう書いておきたいですね。<br>
+        </p>
+        <hr>
+        <p>
+            <strong>⚠️ 警告</strong><br>
+            JibunDevには「壊す自由」があります。<br>
+            自分で作った道具を壊す自由。<br>
+            JibunDevそのものを壊す自由。<br>
+            本書の哲学を疑い、壊し、作り直す自由。<br>
+            ただし、他者に危害を加えてはなりません。<br>
+            山田喜三郎の世界モデルを盲信しないでください。<br>
+            あなた自身の世界モデルを構築してください。<br>
+        </p>
+        <hr>
+        <p>
+            これがないと、せっかく「自律」を説いているのに、山田喜三郎という新たな権威を生み出してしまう。<br>
+            <strong>この哲学書は、この哲学書自身を否定する自由を保証する。</strong><br>
+            実に再帰的な哲学書です（笑）。<br>
+        </p>
+        <h2>私：</h2>
+        <p>
+            当然、回復不能になることもあります。<br>
+            その時はクリアインストール<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            （笑）。「壊す自由」を実質的に保証するのが、クリアインストールですね。<br>
+            <strong>壊れないシステムを目指すのではなく、壊れても出発点に戻れるシステムを目指す。</strong><br>
+            ただし、設計上は次の分離が重要になります。<br>
+        </p>
+        <ul>
+        <li><strong>実行環境</strong>：壊してよい。クリアインストールで再構築する。</li>
+        <li><strong>実装</strong>：壊してよい。Gitの履歴から復元できる。</li>
+        <li><strong>再生成不能な一次情報</strong>：消失の危険を知らせ、別途保全する。</li>
+        </ul>
+        <p>
+            クリアインストールは実行環境を復旧するものであって、失われた一次情報まで復旧するものではない。<br>
+            そして、クリアインストール自体も単一コマンドで完了するのが理想ですね。<br>
+        </p>
+        <hr>
+        <p>
+            <strong>⚠️ JibunDevには壊す自由があります。</strong><br>
+            壊して学んでください。<br>
+            直して学んでください。<br>
+            直せなくなったら、クリアインストールしてください。<br>
+        </p>
+        <hr>
+        <p>
+            筋トレマシンでありながら、サンドバッグでもある（笑）。<br>
+            #シン・対話篇 #JibunDev #生成AI #ClaudeCode #実行可能な哲学書 #無駄な仕事を無くす<br>
+        </p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>379</wp:post_id>
+    <wp:post_date>2026-12-10 03:43:23</wp:post_date>
+    <wp:post_date_gmt>2026-12-10 03:43:23</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>article-379</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>post</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+  </item>
+</channel>
+</rss>

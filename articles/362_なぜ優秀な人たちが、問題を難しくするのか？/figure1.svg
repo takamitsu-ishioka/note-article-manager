@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620">
+  <rect width="900" height="620" fill="white"/>
+  <g font-family="Noto Sans CJK JP, sans-serif" text-anchor="middle" fill="#172033">
+    <rect x="345" y="35" width="210" height="74" rx="12" fill="#e8f0fe" stroke="#506d9b" stroke-width="2"/>
+    <text x="450" y="83" font-size="31">国</text>
+    <rect x="600" y="427" width="230" height="74" rx="12" fill="#e8f0fe" stroke="#506d9b" stroke-width="2"/>
+    <text x="715" y="475" font-size="31">発注者</text>
+    <rect x="70" y="427" width="250" height="74" rx="12" fill="#e8f0fe" stroke="#506d9b" stroke-width="2"/>
+    <text x="195" y="475" font-size="30">免税事業者</text>
+  </g>
+  <g fill="none" stroke="#59708f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M515 115 Q690 205 710 407"/>
+    <path d="M585 465 H340"/>
+    <path d="M190 410 Q205 210 380 115"/>
+  </g>
+  <g fill="#59708f">
+    <path d="M710 410 l-10 -21 l21 8z"/>
+    <path d="M337 465 l20 -10 v20z"/>
+    <path d="M380 115 l-9 21 l-12 -17z"/>
+  </g>
+  <g font-family="Noto Sans CJK JP, sans-serif" font-size="24" text-anchor="middle" fill="#172033">
+    <text x="720" y="244">仕入税額控除を制限</text>
+    <text x="460" y="441">インボイス登録を要求</text>
+    <text x="180" y="245">課税事業者への転換</text>
+  </g>
+</svg>

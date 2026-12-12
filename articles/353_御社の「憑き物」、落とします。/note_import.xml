@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+  <title>note-article-manager</title>
+  <link>https://note.com/</link>
+  <description>note import package</description>
+  <language>ja</language>
+  <wp:wxr_version>1.2</wp:wxr_version>
+  <wp:base_site_url>https://note.com/</wp:base_site_url>
+  <wp:base_blog_url>https://note.com/</wp:base_blog_url>
+  <item>
+    <title>御社の「憑き物」、落とします。</title>
+    <dc:creator><![CDATA[note-article-manager]]></dc:creator>
+    <content:encoded><![CDATA[<h2>経営・組織・ITの常識を疑う。初期費用ゼロ、純改善効果の20%で承ります。</h2>
+        <h2>その仕事、本当に必要ですか？</h2>
+        <p>
+            企業には、さまざまな「常識」があります。<br>
+        </p>
+        <ul>
+        <li>情報は共有した方がよい。</li>
+        <li>システムは統合した方がよい。</li>
+        <li>計画は詳細な方がよい。</li>
+        <li>社員は教育しなければ育たない。</li>
+        <li>DXを進めなければ競争に負ける。</li>
+        </ul>
+        <p>
+            どれも、もっともらしい。<br>
+            しかし、本当にそうでしょうか？<br>
+            ある状況では合理的だった考え方が、いつの間にか目的そのものになっていることがあります。<br>
+            私は、こうした無意識の前提を「憑き物」と呼んでいます。<br>
+            <strong>私の仕事は、企業の憑き物を落とすことです。</strong><br>
+        </p>
+        <h2>何をするのか？</h2>
+        <p>
+            新しい経営理論やIT製品を売り込むわけではありません。<br>
+            まず、現在の仕事や仕組みが、何のために存在するのかを問い直します。<br>
+            例えば、<br>
+            「会議を効率化したい」<br>
+            という相談なら、<br>
+            「そもそも、その会議は必要ですか？」<br>
+            と問いかけるかもしれません。<br>
+            「システムを高速化したい」<br>
+            という相談なら、<br>
+            「その処理は、本当に必要ですか？」<br>
+            と問いかけるかもしれません。<br>
+            目的は、立派な改善計画を作ることではありません。<br>
+            <strong>実際に仕事を減らし、費用を減らし、利益を増やすことです。</strong><br>
+        </p>
+        <h2>相談から実装・効果測定の指導まで無料</h2>
+        <p>
+            最初のご相談は、文書による非同期の対話で行います。<br>
+            相談に時間と回数の制限はありません。お互いに考えたいだけ考え、必要なときに返事をする方式です。<br>
+            問題の整理、改善策の検討、実装方法の指導、効果測定方法の指導までは無料です。<br>
+            実際の実装と効果測定は、原則として御社で行っていただきます。<br>
+            私の役割は、御社が自分で問題を解決できるようにすることです。<br>
+        </p>
+        <h2>報酬は成果の20%</h2>
+        <p>
+            報酬は、改善によって生じた経済的効果に連動します。<br>
+            <strong>成功報酬 = 純改善効果 × 20%</strong><br>
+            純改善効果は、粗利益の増加と費用の削減を合計し、追加費用を差し引いた金額を基本とします。<br>
+            例えば、年間の純改善効果が500万円なら、報酬は100万円。残る400万円は御社の利益です。<br>
+            改善効果がゼロ以下なら、成功報酬もゼロです。<br>
+            比較する期間や対象事業、具体的な算定方法は、着手前に双方で合意します。<br>
+            改善前後に観測された差分は、外部環境の変化も含め、原則として改善効果と見なします。個々の成果について、私の助言との厳密な因果関係の証明は不要とします。<br>
+        </p>
+        <h2>契約は双方の意思で終了できます</h2>
+        <p>
+            契約は、御社と私のどちらからでも終了できます。<br>
+            終了後の新たな成果について報酬は発生しません。終了までに確定した報酬は精算します。<br>
+            顧客を囲い込むことも、特定の方法論や製品に依存させることも目的ではありません。<br>
+            必要がなくなれば、それで結構です。<br>
+            もっとも、企業には次から次へと新しい憑き物が憑くものですが（笑）。<br>
+        </p>
+        <h2>私について</h2>
+        <p>
+            私は長年、ソフトウェアの開発と設計に携わってきました。<br>
+            そこで繰り返し経験したのは、難しい問題を巧妙な技術で解くより、問題の前提を疑った方が、はるかに簡単な解決策に到達できる場合がある、ということです。<br>
+            この考え方は、ITだけでなく、経営、組織、教育、行政にも応用できると考えています。<br>
+            私がどんな人間かを知っていただくには、私のnote記事をご覧になるのがいちばん早いと思います。<br>
+            <a href="https://note.com/kisaburo_y" target="_blank">noteの記事一覧</a><br>
+        </p>
+        <h2>お問い合わせ</h2>
+        <p>
+            経営・組織・ITについて、「問題があるのは確かだが、改善の糸口が見えない」「何かがおかしい」「もっと簡単にできるのではないか」と感じている方は、ぜひご相談ください。<br>
+            最初から問題を明確に説明できる必要はありません。<br>
+            何が問題なのかを発見すること自体が、仕事の一部だからです。<br>
+            <strong>御社の「当たり前」、一緒に疑ってみませんか？</strong><br>
+            <br>
+            お問い合わせ先： y.kisaburo@gmail.com<br>
+        </p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>353</wp:post_id>
+    <wp:post_date>2026-11-22 11:01:49</wp:post_date>
+    <wp:post_date_gmt>2026-11-22 11:01:49</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>article-353</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>post</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+  </item>
+</channel>
+</rss>

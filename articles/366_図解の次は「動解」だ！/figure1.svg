@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="540" font-family="Noto Sans CJK JP" viewBox="0 0 340 270">
+    <path d="M126 73 L76 187" stroke="#888" stroke-width="1.6" fill="none"/>
+    <path d="M214 73 L264 187" stroke="#888" stroke-width="1.6" fill="none"/>
+    <path d="M121 226 L219 226" stroke="#888" stroke-width="1.6" fill="none"/>
+    <polygon points="126,73 126.4,81.9 119.1,78.7" fill="#888"/>
+    <polygon points="76,187 75.6,178.1 82.9,181.3" fill="#888"/>
+    <polygon points="214,73 220.9,78.7 213.6,81.9" fill="#888"/>
+    <polygon points="264,187 257.1,181.3 264.4,178.1" fill="#888"/>
+    <polygon points="121,226 129,222 129,230" fill="#888"/>
+    <polygon points="219,226 211,230 211,222" fill="#888"/>
+    <rect x="95" y="12" width="150" height="54" rx="9" fill="#658bb5"/>
+    <text x="170" y="34" font-size="13" font-weight="bold" fill="white" text-anchor="middle">論理連想統合AI</text>
+    <text x="170" y="51" font-size="11" fill="white" text-anchor="middle">認識・推論</text>
+    <rect x="8" y="194" width="106" height="60" rx="9" fill="#659c89"/>
+    <text x="61" y="218" font-size="14" font-weight="bold" fill="white" text-anchor="middle">量子計算</text>
+    <text x="61" y="236" font-size="11" fill="white" text-anchor="middle">計算資源</text>
+    <rect x="226" y="194" width="106" height="60" rx="9" fill="#c28c53"/>
+    <text x="279" y="218" font-size="14" font-weight="bold" fill="white" text-anchor="middle">核融合</text>
+    <text x="279" y="236" font-size="11" fill="white" text-anchor="middle">エネルギー</text>
+    <text x="170" y="131" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">文明の</text>
+    <text x="170" y="153" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">プラズマ化</text>
+    <text x="170" y="176" font-size="11" fill="#1f2937" text-anchor="middle">相互促進ループ</text>
+  </svg>

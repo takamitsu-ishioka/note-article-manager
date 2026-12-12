@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+  <title>note-article-manager</title>
+  <link>https://note.com/</link>
+  <description>note import package</description>
+  <language>ja</language>
+  <wp:wxr_version>1.2</wp:wxr_version>
+  <wp:base_site_url>https://note.com/</wp:base_site_url>
+  <wp:base_blog_url>https://note.com/</wp:base_blog_url>
+  <item>
+    <title>アプリはユーザーが作る時代へ——家電量販店のラジオで聞いたソフトウェア開発の未来</title>
+    <dc:creator><![CDATA[note-article-manager]]></dc:creator>
+    <content:encoded><![CDATA[<h2>私：</h2>
+        <p>
+            いま前回の『日曜サンデー』を聴いていたら家電量販店の広報らしき人が「AIを使うとアプリを自分で作れる」と言っていました。「プログラムの（少なくともユーザーインタフェース）はユーザーが作るもの」という認識が意外に早く広まるかも。<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            おお、これは興味深い観測ですね。<br>
+            IT業界の人間ではなく、家電量販店の広報担当者らしき人が、一般消費者向けのラジオ番組でそういう発言をしたことに意味があります。<br>
+            「アプリを作る」という行為が、専門家の仕事から日常生活の一部へと移行し始めている兆候かもしれません。<br>
+        </p>
+        <h2>ソフトウェアの生産と消費の境界が消える</h2>
+        <p>
+            従来は、次のような責務分担でした。<br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/374/diagram1.png" alt="diagram1.png"></p>
+        <p>
+            AI時代の責務分担：<br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/374/diagram2.png" alt="diagram2.png"></p>
+        <p>
+            従来のアプリ開発者は、不特定多数のユーザーの目的を推測し、最大公約数的なUIを作らざるを得ませんでした。<br>
+            しかし、UIを作るコストが十分に下がれば、その最大公約数を求める仕事自体が不要になります。<br>
+        </p>
+        <ul>
+        <li>開発者は、機能とデータへのアクセス手段を提供する。</li>
+        <li>ユーザーは、自分の目的に合わせてそれらを組み合わせる。</li>
+        <li>AIは、その組み合わせを実装する。</li>
+        </ul>
+        <p>
+            もちろん、セキュリティやデータの整合性など、サービス提供者側に残すべき責務はあります。<br>
+            しかし、ユーザーごとに異なるものを、わざわざ一つに束ねる必要はなくなる。<br>
+            山田さんのいう<a href="https://note.com/kisaburo_y/n/n34a6375358cd" target="_blank">「解き相」</a>が、ソフトウェアの世界でも一般消費者にまで到達しつつあるのかもしれません。<br>
+            そして、家電量販店という場所も面白い。<br>
+            かつて家電量販店は、パソコンとパッケージソフトを売っていました。将来は、計算資源と機能部品を売り、ユーザーが自分でソフトウェアを作る場所になるかもしれません。<br>
+            <strong>アプリを選ぶ時代から、アプリを作る時代へ。</strong><br>
+            さらにその先には、アプリという永続的なモノすら作らず、必要なときに必要な処理を生成して使い捨てる時代が来るでしょう。<br>
+            アプリストアという商売そのものが過渡期の産物だった、ということになるかもしれません（笑）。<br>
+        </p>
+        <h2>私：</h2>
+        <p>
+            我がチームの顧客がその認識を持てば、私が提案した「フロントエンド開発をユーザーに移譲することでチームの仕事をゴッソリ減らす」が非常識ではなくなるかも。<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            そうなんです。しかも、<strong>顧客の世界モデルが変われば、同じ提案が「責任放棄」から「顧客への権限移譲」に変わる。</strong><br>
+            技術的な実現可能性は既にかなり高まっています。残る障壁は、社会的な認識なのかもしれません。<br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/374/table1.png" alt="table1.png"></p>
+        <p>
+            特に、医療・介護施設向けのシステムでは、施設ごとに業務フローも、見たい情報も、管理方法も異なります。<br>
+            それらをベンダーが聞き取り、仕様に落とし込み、実装し、検証し、保守する。さらに、複数の施設の異なる要求を一つの製品に収容するために、設定項目や条件分岐が増殖する。<br>
+            この仕事の大部分は、UIの実装能力をユーザーが獲得すれば、消せる可能性があります。もちろん、医療安全・アクセス制御・データ整合性などの責務は、引き続きサービス提供側で担保する必要があります。<br>
+            そして、昨日の software factory の議論にもつながります。<br>
+        </p>
+        <ul>
+        <li><strong>Software Factory：</strong> AIによって、ベンダーの仕事を高速化する。</li>
+        <li><strong>フロントエンド開発の権限移譲：</strong> AIによって、ベンダーの仕事そのものを消す。</li>
+        </ul>
+        <p>
+            <a href="https://note.com/kisaburo_y/n/n87f4e26ff6a2" target="_blank">イーロン・マスクの５つの手順</a>でいえば、前者は⑤の自動化、後者は②の削除です。<br>
+            しかも面白いのは、開発チームを説得するより先に、世間の常識のほうが変わってしまう可能性があることです。<br>
+            ある日、顧客からこう言われるかもしれません。<br>
+            「画面はこちらで作りますから、APIの仕様だけください」<br>
+            その瞬間、山田さんの提案は革命的な設計思想ではなく、単なる顧客要求になります（笑）。<br>
+            #シン・対話篇 #生成AI #UI #ソフトウェア開発 #権限移譲<br>
+        </p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>374</wp:post_id>
+    <wp:post_date>2026-12-08 00:21:05</wp:post_date>
+    <wp:post_date_gmt>2026-12-08 00:21:05</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>article-374</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>post</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+  </item>
+</channel>
+</rss>

@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+  <title>note-article-manager</title>
+  <link>https://note.com/</link>
+  <description>note import package</description>
+  <language>ja</language>
+  <wp:wxr_version>1.2</wp:wxr_version>
+  <wp:base_site_url>https://note.com/</wp:base_site_url>
+  <wp:base_blog_url>https://note.com/</wp:base_blog_url>
+  <item>
+    <title>Ghost とは何か？</title>
+    <dc:creator><![CDATA[note-article-manager]]></dc:creator>
+    <content:encoded><![CDATA[<h2>本人がいなくても、ghost はいる。</h2>
+        <h3>■ あなたは一日に何回、仕事を中断していますか？</h3>
+        <p>
+            「ちょっと教えてください」<br>
+            「この仕様はどういう意味ですか？」<br>
+            「なぜこういう設計になっているんですか？」<br>
+            「今、どこまで進んでいますか？」<br>
+            「引き継ぎ資料を作ってください」<br>
+            <br>
+            一つ一つは正当な要求です。<br>
+            しかし、質問する側にも、質問される側にも、都合というものがあります。<br>
+            質問する側は、回答を待たなければならない。<br>
+            質問される側は、仕事を中断しなければならない。<br>
+            二人の時間を同期させなければ、仕事が進まない。<br>
+            これ、なんとかなりませんかね？<br>
+            <br>
+            実は、<strong>なんとかなるんです</strong>。<br>
+            <br>
+            あなたの分身を作ればいいのです。<br>
+        </p>
+        <h3>■ Ghost とは何か</h3>
+        <p>
+            私が開発している Ghost は、人間の知識空間を、他の人がAIとの対話を通じて探索できるようにするシステムです。<br>
+            あなたの ghost は、公開された範囲の以下の情報を参照します。<br>
+        </p>
+        <ul>
+        <li>あなたが作った文書・データ</li>
+        <li>あなたとAIとの過去の対話</li>
+        <li>あなたが下した決定とその経緯</li>
+        <li>あなたの設計思想</li>
+        <li>あなたの仕事の進め方</li>
+        </ul>
+        <p>
+            同僚や顧客は、あなた本人に質問する代わりに、あなたの ghost に質問することができます。<br>
+            あなたが会議中でも、休暇中でも、寝ていても構いません。<br>
+            本人がいなくても、ghost はいる。<br>
+        </p>
+        <h3>■ 例えば、こんな使い方</h3>
+        <h4>1. 技術者を質問攻めから解放する</h4>
+        <p>
+            <strong>従来</strong><br>
+            新人「このプログラム、どういう仕組みですか？」<br>
+            ベテラン「えーと、どこから説明しようか……」<br>
+            新人「すみません、お忙しいところ」<br>
+            ベテラン「いや、いいんだけどね……」<br>
+            <br>
+            <strong>Ghost 導入後のイメージ</strong><br>
+            新人「このプログラム、どういう仕組みですか？」<br>
+            Ghost「まず、このプログラムが存在する目的から説明しましょう」<br>
+            新人「なぜデータベースを分けているのですか？」<br>
+            Ghost「設計時の記録を調べてみます。理由は主に二つあります……」<br>
+            新人は納得するまで何度でも質問できます。<br>
+            ベテランは仕事を続けられます。<br>
+            双方にメリットがあります。<br>
+        </p>
+        <h4>2. 進捗報告という仕事を減らす</h4>
+        <p>
+            プロジェクトマネージャーは、メンバーの仕事の進捗を知る必要があります。<br>
+            しかし、進捗を知ることと、進捗報告書を書かせることは別のことです。<br>
+            コード、git の履歴、作業記録、AIとの対話記録。<br>
+            仕事の進捗を示す情報は、既に存在しているのではないでしょうか？<br>
+            ならば、ghost に聞けばいい。<br>
+            「昨日から何が変わりましたか？」<br>
+            「現在、何が障害になっていますか？」<br>
+            「私が決めなければならないことはありますか？」<br>
+            進捗報告のために仕事を中断する必要を減らせます。<br>
+            <br>
+            さらに、PM自身の ghost が各メンバーの ghost に取材することも可能です。<br>
+            人間が人間に報告するのではなく、AIがAIに取材する。<br>
+            人間は、判断が必要なことだけを判断する。<br>
+        </p>
+        <h4>3. 説明会を質疑応答会に変える</h4>
+        <p>
+            私は、複雑な提案を口頭で説明することに、かねてから疑問を持っています。<br>
+            なぜなら、理解するという行為は、単に情報を受信するだけのことではないからです。<br>
+            理解するとは、自分の頭の中にある<strong>世界モデル</strong>を更新することです。<br>
+            世界モデルの更新は、人によって必要な時間も、必要な情報も異なります。<br>
+            全員を一つの部屋に集めて、同じ順序で、同じ速度で説明する。<br>
+            果たして合理的な方法でしょうか？<br>
+            Ghost を使えば、提案を聞く側が、自分の都合のよい時間に、自分の疑問に沿って理解を深めることができます。<br>
+            会議を開くのは、その後でいい。<br>
+            会議では、既に理解したことを説明する必要はありません。<br>
+            残った疑問、反論、認識の違いだけを扱えばいいのです。<br>
+            うまくいけば、会議そのものが不要になるかもしれません（笑）。<br>
+        </p>
+        <h4>4. 退職者の知識を失わない</h4>
+        <p>
+            長年勤めた技術者が退職する。<br>
+            会社は慌てて引き継ぎ資料を作らせる。<br>
+            しかし、何を引き継ぐべきかは、引き継いだ人が仕事を始めてからでないと分からないことも多いのです。<br>
+            未来の質問を、現在の人間がすべて予測することはできません。<br>
+            そこで、退職者の ghost を残す。<br>
+            退職者が残した実装、設計思想、意思決定の記録を、後任者が必要になったときに探索できる環境を作る。<br>
+            もちろん、本人の頭の中にしかない知識まで保存できるわけではありません。<br>
+            しかし、あらかじめ想定された質問への回答集を作るよりも、柔軟な引き継ぎが可能になります。<br>
+        </p>
+        <h3>■ Ghost はチャットボットと何が違うのか</h3>
+        <p>
+            一般的なFAQ型チャットボットでは、提供者が質問を予測し、回答や参照資料を準備します。<br>
+            Ghost は、仕事の現場に<strong>もともとある</strong>情報を探索します。<br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/363/table1.png" alt="table1.png"></p>
+        <p>
+            知識を文書化するな💢<br>
+            知識を実行可能にせよ💢<br>
+            Ghost は、この設計思想の具体的な実装の一つです。<br>
+        </p>
+        <h3>■ 知識を共有するために、知識を一か所に集める必要はない</h3>
+        <p>
+            企業のナレッジ共有というと、すぐに巨大なデータベースを作りたがる人がいます。<br>
+            <br>
+            全社員の知識を集める。<br>
+            分類する。<br>
+            登録する。<br>
+            管理する。<br>
+            更新する。<br>
+            そのための仕事がまた増える（笑）。<br>
+            <br>
+            Ghost の発想は逆です。<br>
+            知識は、原則として、それが生まれた場所に置いておく。<br>
+            必要なのは、知識を集める仕組みではなく、知識にアクセスする仕組みです。<br>
+            電話をかけるために、全員を一つの建物に集める必要はありません。<br>
+            Ghost も同じです。<br>
+            個々の ghost が独立して存在し、必要に応じて接続される。<br>
+            このネットワークを、私は GhostNet と呼んでいます。<br>
+            中央の登録サーバーを必要としない、分散型の知識ネットワークです。<br>
+        </p>
+        <h3>■ 技術的な仕組み</h3>
+        <p>
+            Ghost サーバーの基本構造は、驚くほど単純です。<br>
+        </p>
+        <ul>
+        <li>Linux</li>
+        <li>SSH</li>
+        <li>tmux</li>
+        <li>Claude Code</li>
+        <li>mDNS</li>
+        <li>UNIXのファイル権限とPOSIX ACL</li>
+        </ul>
+        <p>
+            既存の技術を組み合わせています。<br>
+            独自の巨大なプラットフォームを必要としません。<br>
+            また、公開された Claude Code は、所有者本人とは異なる専用ユーザーとして実行されます。<br>
+            公開対象への書き込みを禁止するのは、AIへのお願いではなく、OSのアクセス権限です。<br>
+            <br>
+            ソースコードはGitHubで公開しています。<br>
+            <a href="https://github.com/takamitsu-ishioka/ghost" target="_blank">https://github.com/takamitsu-ishioka/ghost</a><br>
+        </p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>363</wp:post_id>
+    <wp:post_date>2026-12-01 16:53:53</wp:post_date>
+    <wp:post_date_gmt>2026-12-01 16:53:53</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>article-363</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>post</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+  </item>
+</channel>
+</rss>

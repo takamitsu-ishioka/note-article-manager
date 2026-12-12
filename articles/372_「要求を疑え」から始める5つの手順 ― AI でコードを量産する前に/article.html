@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>「要求を疑え」から始める5つの手順 ― AI でコードを量産する前に</title>
+
+    <style>
+        body { background: #f7f7f5; color: #222; font-family: -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif; line-height: 1.9; margin: 0; }
+        article { box-sizing: border-box; max-width: 760px; margin: 0 auto; padding: 48px 28px 96px; background: #fff; min-height: 100vh; }
+        h1 { font-size: 2rem; line-height: 1.45; margin: 0 0 2.5rem; }
+        h2 { font-size: 1.4rem; line-height: 1.5; margin: 3rem 0 1rem; }
+        p { margin: 0 0 1.4rem; }
+        blockquote { border-left: 4px solid #ddd; color: #555; margin: 1.6rem 0; padding: .2rem 1.2rem; }
+        img { display: block; height: auto; margin: 1.5rem auto; max-width: 100%; }
+        pre { background: #f3f4f6; overflow-x: auto; padding: 1rem; }
+        code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+        hr { border: 0; border-top: 1px solid #ddd; margin: 3rem 0; }
+    </style>
+</head>
+<body>
+
+    <article>
+        <!-- NOTE_TITLE_START -->
+        <h1>「要求を疑え」から始める5つの手順 ― AI でコードを量産する前に</h1>
+        <!-- NOTE_TITLE_END -->
+
+        <!-- NOTE_BODY_START -->
+        <p>イーロン・マスクは、ものづくりの手順を5つにまとめ、「この順番で」と繰り返し語っています。</p>
+        <ol>
+        <li>要求を疑う</li>
+        <li>削る</li>
+        <li>単純にする</li>
+        <li>速くする</li>
+        <li>自動化する</li>
+        </ol>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/372/_fig1_overview.png" alt="5つの手順は、この順番で" /></p>
+        <p>大事なのは順番です。<br />
+        本人も、逆の順番で失敗したと振り返っています。<br />
+        要らない工程を自動化し、速くし、そのあとで削った、と。</p>
+        <p>いまは AI エージェントのおかげで、⑤の「自動化」がとても安くなりました。<br />
+        だからこそ、いきなり⑤から始めたくなります。<br />
+        この記事では、ソフトウェア開発の例で、5つの手順を順に見ていきます。</p>
+        <h2>① 要求を疑う</h2>
+        <p>要求は、目的ではありません。<br />
+        要求を疑うとは、要求の背後にある目的を突き止めることです。</p>
+        <p>ユーザーは、自分のニーズを知りません。<br />
+        知っているのは、いまの手段で感じている不便だけです。<br />
+        Web が広まるまで、誰も Web を必要としていませんでした。<br />
+        生成 AI が広まるまで、誰も生成 AI を必要としていませんでした。</p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/372/_fig2_question.png" alt="要求の「なぜ」を辿ると、目的が出てくる" /></p>
+        <p><strong>例</strong></p>
+        <ul>
+        <li>「AI エージェントに、大量のコードを書かせたい」
+        <ul>
+        <li>なぜ大量に書きたいのか。開発が遅いからです。</li>
+        <li>では、なぜ遅いのか。書く量が足りないのか、正しいと確かめるのに時間がかかっているのか。</li>
+        <li>後者なら、書く量を増やすほど、確かめる量も増えて、かえって遅くなります。</li>
+        </ul>
+        </li>
+        <li>「毎週、進捗レポートを PDF で出してほしい」
+        <ul>
+        <li>そのレポートを、誰が、何を決めるために読んでいるのか。</li>
+        <li>読む人の名前が挙がらないなら、その要求は誰のものでもありません。</li>
+        </ul>
+        </li>
+        <li>「設定画面に、項目をもう1つ足してほしい」
+        <ul>
+        <li>その設定を変えたい場面は、本当にあるのか。</li>
+        <li>毎回同じ値を選ぶなら、それは設定ではなく、決めるべき仕様です。</li>
+        </ul>
+        </li>
+        <li>「よそでうまくいったやり方を、うちでも採り入れよう」
+        <ul>
+        <li>よそとうちで、前提は同じか。</li>
+        <li>作る物の種類、人数、要求の多さ、使える予算が違えば、同じやり方が同じ結果を生むとは限りません。</li>
+        </ul>
+        </li>
+        </ul>
+        <p>賢い人、偉い人、そして自分が出した要求ほど、疑ってください。<br />
+        疑われにくいからです。</p>
+        <h2>② 削る</h2>
+        <p>目的が分かったら、それに役立たない工程や部品を削ります。<br />
+        目安は「削りすぎて、あとで1割を戻すくらい」です。<br />
+        1割も戻さないなら、削り足りていません。</p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/372/_fig3_delete.png" alt="削りすぎて、1割を戻すくらいがちょうどいい" /></p>
+        <p><strong>例</strong></p>
+        <ul>
+        <li>誰も見ていないダッシュボード、誰も読んでいない定例レポート。</li>
+        <li>使っていない鍵、アカウント、権限。
+        <ul>
+        <li>使っていないのに、漏れるときは漏れます。</li>
+        </ul>
+        </li>
+        <li>古い仕様書や、実装を言い訳するだけのコメント。
+        <ul>
+        <li>人間も AI も、古い文書を「今も正しい」と信じて間違えます。</li>
+        <li>正本は実装にして、文書は必要な分だけにします。</li>
+        </ul>
+        </li>
+        <li>新しく作ろうとしている「枠」や「仕組み」の名前。
+        <ul>
+        <li>名前を付けた枠を作ると、「枠の中か外か」という新しい境界が生まれ、その管理が新しい仕事になります。</li>
+        <li>中身が1つずつ採り入れられるなら、枠は要りません。</li>
+        </ul>
+        </li>
+        <li>「いつか使うかもしれない」と残しているデータや機能。
+        <ul>
+        <li>残しているだけで、毎日少しずつ管理の手間がかかります。</li>
+        </ul>
+        </li>
+        </ul>
+        <h2>③ 単純にする</h2>
+        <p>残ったものを、単純にします。<br />
+        ここで気をつけたいのは、複雑さを抑えるために、別の複雑さを足してしまうことです。</p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/372/_fig4_simplify.png" alt="複雑さに、規則の層を足すのではなく" /></p>
+        <p><strong>例</strong></p>
+        <ul>
+        <li>コードが複雑で、AI が悪い書き方を真似して増やしてしまう。
+        <ul>
+        <li>チェックの規則を足すと、規則の例外が生まれ、例外を管理する仕組みが要ります。</li>
+        <li>その前に、コードそのものを単純にできないかを考えます。</li>
+        </ul>
+        </li>
+        <li>条件分岐や種類分けが増えて、境目でバグが出る。
+        <ul>
+        <li>バグは、種類と種類の境目に出ます。</li>
+        <li>種類を減らせば、境目も減ります。</li>
+        </ul>
+        </li>
+        <li>「推奨パターン」を決めて、全員と AI に守らせる。
+        <ul>
+        <li>そのパターン自体が間違っていたら、守るほど間違いが広がります。</li>
+        <li>パターンにも「この理由で、いつまで」を書いておき、結果を見て見直します。</li>
+        </ul>
+        </li>
+        </ul>
+        <h2>④ 速くする</h2>
+        <p>単純になったら、速くします。<br />
+        速くするのは、作業そのものより、試行錯誤のループです。</p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/372/_fig5_speed.png" alt="試行錯誤のループを短くする" /></p>
+        <p><strong>例</strong></p>
+        <ul>
+        <li>書いたコードを、共有の環境でしか試せない。
+        <ul>
+        <li>リポジトリを取ってきて、ビルドして、手元で動かせるようにします。</li>
+        <li>試すたびに順番待ちをしなくて済みます。</li>
+        </ul>
+        </li>
+        <li>レビューで、コード全体を読んで正しさを判断している。
+        <ul>
+        <li>同じ目的のものを、別々のやり方で2つ作り、結果を比べます。</li>
+        <li>結果が一致すれば、ひとまず採用します。人が見るのは、食い違った所だけです。</li>
+        </ul>
+        </li>
+        <li>設計の意図を聞くのに、設計者の空き時間を待っている。
+        <ul>
+        <li>意図を文書に書いておけば、AI に聞いて、その場で答えを得られます。</li>
+        <li>AI が「書いていない」と答えた所が、文書に足りない所です。</li>
+        </ul>
+        </li>
+        </ul>
+        <h2>⑤ 自動化する</h2>
+        <p>最後に、自動化します。<br />
+        自動化は増幅器です。<br />
+        入れたものを、そのまま大量にします。</p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/372/_fig6_automate.png" alt="自動化は「増幅器」：入れたものを、そのまま大量にする" /></p>
+        <p><strong>例</strong></p>
+        <ul>
+        <li>手順が固まっていない作業を、自動化する。
+        <ul>
+        <li>固まっていない手順は毎回変わるので、自動化したものを毎回直すことになります。</li>
+        <li>何度か手でやって、手順が固まってから、小さなスクリプトにします。</li>
+        </ul>
+        </li>
+        <li>品質チェックを自動化する。
+        <ul>
+        <li>チェックの規則が正しければ、正しさが大量に守られます。</li>
+        <li>規則が間違っていれば、間違いが「チェックを通った」顔をして大量に通ります。</li>
+        </ul>
+        </li>
+        <li>AI エージェントにコードを量産させる。
+        <ul>
+        <li>①〜④を済ませたあとなら、良いコードが速く大量にできます。</li>
+        <li>済ませる前なら、要らないコードが速く大量にできます。</li>
+        </ul>
+        </li>
+        </ul>
+        <h2>まとめ</h2>
+        <ul>
+        <li>最悪の間違いは、そもそも要らないものを最適化することです。</li>
+        <li>AI で自動化が安くなった今こそ、①「要求を疑う」から始める価値が上がっています。</li>
+        <li>自動化は最後です。増幅する前に、何を増幅するのかを確かめましょう。</li>
+        </ul>
+        <!-- NOTE_BODY_END -->
+    </article>
+</body>
+</html>

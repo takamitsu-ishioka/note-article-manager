@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 168" width="680" height="336" font-family="Noto Sans CJK JP">
+    <rect x="100" y="5" width="140" height="30" rx="5" fill="#eceef1" stroke="#888"/>
+    <text x="170" y="24" font-size="12" text-anchor="middle" fill="#1f2937">会社（費用給付）</text>
+    
+      <path d="M 170 35 L 170 47 L 55 47 L 55 61" fill="none" stroke="#888" stroke-width="1.5"/>
+      <rect x="9" y="61" width="92" height="39" rx="5" fill="#eff9f2" stroke="#568c70"/>
+      <text x="55" y="77" font-size="11" text-anchor="middle" fill="#1f2937">個別AI契約</text>
+      <rect x="22" y="84" width="66" height="7" rx="2" fill="#eaedf1"/>
+      <rect x="22" y="84" width="8" height="7" rx="2" fill="#568c70"/>
+      <path d="M 55 100 L 55 115" stroke="#888"/>
+      <text x="55" y="129" font-size="12" text-anchor="middle" fill="#1f2937">社員A</text>
+    
+      <path d="M 170 35 L 170 47 L 170 47 L 170 61" fill="none" stroke="#888" stroke-width="1.5"/>
+      <rect x="124" y="61" width="92" height="39" rx="5" fill="#eff9f2" stroke="#568c70"/>
+      <text x="170" y="77" font-size="11" text-anchor="middle" fill="#1f2937">個別AI契約</text>
+      <rect x="137" y="84" width="66" height="7" rx="2" fill="#eaedf1"/>
+      <rect x="137" y="84" width="52" height="7" rx="2" fill="#568c70"/>
+      <path d="M 170 100 L 170 115" stroke="#888"/>
+      <text x="170" y="129" font-size="12" text-anchor="middle" fill="#1f2937">社員B</text>
+    
+      <path d="M 170 35 L 170 47 L 285 47 L 285 61" fill="none" stroke="#888" stroke-width="1.5"/>
+      <rect x="239" y="61" width="92" height="39" rx="5" fill="#eff9f2" stroke="#568c70"/>
+      <text x="285" y="77" font-size="11" text-anchor="middle" fill="#1f2937">個別AI契約</text>
+      <rect x="252" y="84" width="66" height="7" rx="2" fill="#eaedf1"/>
+      <rect x="252" y="84" width="35" height="7" rx="2" fill="#568c70"/>
+      <path d="M 285 100 L 285 115" stroke="#888"/>
+      <text x="285" y="129" font-size="12" text-anchor="middle" fill="#1f2937">社員C</text>
+    
+    <text x="170" y="159" font-size="12" text-anchor="middle" fill="#1f2937">各自が独立して費用対効果を最適化</text>
+  </svg>

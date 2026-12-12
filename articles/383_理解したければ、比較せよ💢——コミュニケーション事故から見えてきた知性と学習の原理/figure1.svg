@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="670" font-family="Noto Sans CJK JP" viewBox="0 0 640 335">
+    <rect width="640" height="335" rx="5" fill="#fff5dc"/>
+    <text x="320" y="49" font-size="34" font-weight="bold" fill="#27364c" text-anchor="middle">理解したければ、比較せよ💢</text>
+    <text x="320" y="79" font-size="14" font-weight="bold" fill="#27364c" text-anchor="middle">コミュニケーション事故から見えてきた知性と学習の原理</text>
+    <rect x="22" y="105" width="280" height="204" rx="14" fill="#e0e7ee"/>
+    <rect x="338" y="105" width="280" height="204" rx="14" fill="#d8efdf"/>
+    <g stroke="#27364c" stroke-width="2.5" stroke-linejoin="round">
+      <circle cx="94" cy="190" r="24" fill="#ffd2a0"/>
+      <path d="M63 273 L66 228 Q94 209 122 228 L125 273Z" fill="#5e8cc8"/>
+      <circle cx="229" cy="190" r="24" fill="#ffd2a0"/>
+      <path d="M198 273 L201 228 Q229 209 257 228 L260 273Z" fill="#dc8267"/>
+      <path d="M79 183 l10 4 M109 183 l-10 4 M216 183 l10 4 M244 183 l-10 4" fill="none"/>
+      <path d="M86 202 Q94 195 102 202 M221 202 Q229 195 237 202" fill="none"/>
+      <path d="M43 122 H145 V158 H109 L100 168 L95 158 H43Z" fill="white"/>
+      <path d="M177 122 H281 V158 H236 L229 168 L222 158 H177Z" fill="white"/>
+      <circle cx="426" cy="213" r="22" fill="#ffd2a0"/>
+      <circle cx="534" cy="213" r="22" fill="#ffd2a0"/>
+      <path d="M397 280 L400 247 Q426 230 452 247 L455 280Z" fill="#5e8cc8"/>
+      <path d="M505 280 L508 247 Q534 230 560 247 L563 280Z" fill="#dc8267"/>
+      <path d="M420 220 Q426 227 432 220 M528 220 Q534 227 540 220" fill="none"/>
+      <circle cx="455" cy="153" r="33" fill="#75b9ec" fill-opacity="0.65"/>
+      <circle cx="497" cy="153" r="33" fill="#f4b65f" fill-opacity="0.65"/>
+    </g>
+    <g fill="#27364c" text-anchor="middle" font-weight="bold">
+      <text x="94" y="145" font-size="15">あいつが悪い！</text>
+      <text x="229" y="145" font-size="15">普通はこうだ！</text>
+      <text x="162" y="295" font-size="17">裁く</text>
+      <text x="478" y="295" font-size="17">比べる</text>
+      <text x="476" y="157" font-size="12">共通</text>
+    </g>
+    <path d="M306 201 H322 V190 L337 207 L322 224 V213 H306Z" fill="#27364c"/>
+  </svg>

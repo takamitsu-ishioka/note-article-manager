@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="660" viewBox="0 0 1000 660">
+  <rect width="1000" height="660" fill="white"/>
+  <g font-family="Noto Sans CJK JP, sans-serif" text-anchor="middle" fill="#172033">
+    <rect x="310" y="25" width="380" height="90" rx="14" fill="#e8f0fe" stroke="#506d9b" stroke-width="2"/>
+    <text x="500" y="82" font-size="31">演繹一辺倒の大人</text>
+    <rect x="605" y="263" width="365" height="115" rx="14" fill="#e8f0fe" stroke="#506d9b" stroke-width="2"/>
+    <text x="787" y="312" font-size="28">前提を与える教育</text><text x="787" y="352" font-size="26">正解による評価</text>
+    <rect x="310" y="538" width="380" height="90" rx="14" fill="#e8f0fe" stroke="#506d9b" stroke-width="2"/>
+    <text x="500" y="594" font-size="31">演繹一辺倒の子供</text>
+    <rect x="30" y="263" width="350" height="115" rx="14" fill="#e8f0fe" stroke="#506d9b" stroke-width="2"/>
+    <text x="205" y="332" font-size="28">選抜・社会的成功</text>
+    <text x="500" y="340" font-size="27" fill="#59708f">自己再生産</text>
+  </g>
+  <g fill="none" stroke="#59708f" stroke-width="4" stroke-linecap="round">
+    <path d="M690 70 Q850 90 800 248"/><path d="M800 395 Q860 535 710 575"/>
+    <path d="M290 582 Q135 550 190 393"/><path d="M190 250 Q140 100 290 70"/>
+  </g>
+  <g fill="#59708f"><path d="M800 250 l-13 -21 l24 6z"/><path d="M707 576 l16 -19 l7 24z"/><path d="M190 391 l-8 24 l-15 -16z"/><path d="M293 69 l-21 -12 l3 24z"/></g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620">
+<rect width="960" height="620" fill="white"/>
+<line x1="85" y1="495" x2="900" y2="495" stroke="#64748b" stroke-width="3"/>
+<path d="M890 487 L900 495 L890 503" fill="none" stroke="#64748b" stroke-width="3"/>
+<line x1="85" y1="495" x2="85" y2="50" stroke="#64748b" stroke-width="3"/>
+<path d="M77 40 L85 50 L93 40" fill="none" stroke="#64748b" stroke-width="3"/>
+<text x="15" y="28" fill="#203047" font-family="Noto Sans CJK JP" font-size="22" text-anchor="start" font-weight="normal">コスト</text>
+<text x="480" y="548" fill="#203047" font-family="Noto Sans CJK JP" font-size="23" text-anchor="start" font-weight="normal">AIに渡す翻訳単位</text>
+<text x="100" y="530" fill="#203047" font-family="Noto Sans CJK JP" font-size="18" text-anchor="start" font-weight="normal">小さい</text>
+<text x="860" y="530" fill="#203047" font-family="Noto Sans CJK JP" font-size="18" text-anchor="start" font-weight="normal">大きい</text>
+<path d="M95 95 C300 390 550 455 885 470" fill="none" stroke="#3b82f6" stroke-width="6"/>
+<path d="M95 475 C400 470 660 360 885 95" fill="none" stroke="#ea580c" stroke-width="6"/>
+<path d="M95 100 C285 385 470 417 565 388 S760 290 885 75" fill="none" stroke="#0d9488" stroke-width="7"/>
+<line x1="460" y1="406" x2="460" y2="495" stroke="#64748b" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="460" cy="406" r="8" fill="#0d9488"/>
+<text x="478" y="375" fill="#203047" font-family="Noto Sans CJK JP" font-size="21" text-anchor="start" font-weight="normal">最適点候補</text>
+<rect x="45" y="562" width="18" height="18" rx="9" fill="#3b82f6" stroke="#3b82f6" stroke-width="0"/>
+<text x="75" y="580" fill="#203047" font-family="Noto Sans CJK JP" font-size="19" text-anchor="start" font-weight="normal">呼び出し固定費</text>
+<rect x="330" y="562" width="18" height="18" rx="9" fill="#ea580c" stroke="#ea580c" stroke-width="0"/>
+<text x="360" y="580" fill="#203047" font-family="Noto Sans CJK JP" font-size="19" text-anchor="start" font-weight="normal">構造破損・修復費</text>
+<rect x="715" y="562" width="18" height="18" rx="9" fill="#0d9488" stroke="#0d9488" stroke-width="0"/>
+<text x="745" y="580" fill="#203047" font-family="Noto Sans CJK JP" font-size="19" text-anchor="start" font-weight="normal">合計</text>
+<text x="480" y="608" fill="#64748b" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" font-weight="normal">概念図。曲線の形状や最適点は仮説であり、実測値ではありません。</text>
+</svg>

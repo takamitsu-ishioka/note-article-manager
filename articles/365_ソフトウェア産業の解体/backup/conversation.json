@@ -1,0 +1,3012 @@
+{
+ "title": "ユーザー用プログラムの変化",
+ "create_time": 1796322640.205134,
+ "update_time": 1796322640.971256,
+ "moderation_results": [],
+ "conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+ "is_archived": false,
+ "safe_urls": [
+  "https://www.openai.com"
+ ],
+ "blocked_urls": [],
+ "default_model_slug": "gpt-6-2-instant",
+ "disabled_tool_ids": [],
+ "is_temporary_chat": false,
+ "is_do_not_remember": false,
+ "memory_scope": "global_enabled",
+ "context_scopes": [
+  "GLOBAL"
+ ],
+ "sugar_item_visible": false,
+ "is_study_mode": false,
+ "mapping": {
+  "527c993e-d102-4b44-a13e-36bc977eb2d2": {
+   "id": "527c993e-d102-4b44-a13e-36bc977eb2d2",
+   "children": [
+    "abb23c42-5d46-4e0f-9fab-ed2ea2b168bf"
+   ]
+  },
+  "abb23c42-5d46-4e0f-9fab-ed2ea2b168bf": {
+   "id": "abb23c42-5d46-4e0f-9fab-ed2ea2b168bf",
+   "message": {
+    "id": "abb23c42-5d46-4e0f-9fab-ed2ea2b168bf",
+    "author": {
+     "role": "user",
+     "metadata": {}
+    },
+    "create_time": 1796316706.439,
+    "update_time": 1796316729.706546,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      "ChatGPT Exporter が要らなくなりました。\nChatGPT の、対話セッションの「共有」機能でURLを作成・取得し、それを codex に渡して「noteインポート用xmlに変換して。」と言うだけでいい。\nこんな感じで、「ユーザー用プログラム」が要らなくなってきているのでは？\nと言うより、「ユーザー用プログラム」は、ユーザーが自分でAIを使って作るものになりつつあるのでは？"
+     ]
+    },
+    "status": "finished_successfully",
+    "weight": 1,
+    "metadata": {
+     "turn_id": "742df5e9-9583-5295-826a-c801a396a74d",
+     "request_id": "9b175c70-0736-4652-9477-cbff31b33536",
+     "message_source": null,
+     "turn_exchange_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "working_turn_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "527c993e-d102-4b44-a13e-36bc977eb2d2",
+   "children": [
+    "0cc45cd8-1e59-42e7-8985-b6caa445509e"
+   ]
+  },
+  "0cc45cd8-1e59-42e7-8985-b6caa445509e": {
+   "id": "0cc45cd8-1e59-42e7-8985-b6caa445509e",
+   "message": {
+    "id": "0cc45cd8-1e59-42e7-8985-b6caa445509e",
+    "author": {
+     "role": "system",
+     "metadata": {}
+    },
+    "create_time": 1796316705.956762,
+    "update_time": 1796316705.956762,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      ""
+     ]
+    },
+    "status": "finished_successfully",
+    "end_turn": true,
+    "weight": 0,
+    "metadata": {
+     "rebase_system_message": true,
+     "is_visually_hidden_from_conversation": true,
+     "turn_id": "742df5e9-9583-5295-826a-c801a396a74d",
+     "resolved_model_slug": "gpt-6-2-instant",
+     "cot_version": "v5",
+     "request_id": "9b175c70-0736-4652-9477-cbff31b33536",
+     "message_type": "next",
+     "turn_exchange_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "working_turn_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "parent_id": "abb23c42-5d46-4e0f-9fab-ed2ea2b168bf",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "abb23c42-5d46-4e0f-9fab-ed2ea2b168bf",
+   "children": [
+    "039333d5-5c50-446e-a0bb-a84d43dd23be"
+   ]
+  },
+  "039333d5-5c50-446e-a0bb-a84d43dd23be": {
+   "id": "039333d5-5c50-446e-a0bb-a84d43dd23be",
+   "message": {
+    "id": "039333d5-5c50-446e-a0bb-a84d43dd23be",
+    "author": {
+     "role": "system",
+     "metadata": {}
+    },
+    "create_time": 1796316705.960992,
+    "update_time": 1796316705.960992,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      ""
+     ]
+    },
+    "status": "finished_successfully",
+    "end_turn": true,
+    "weight": 0,
+    "metadata": {
+     "rebase_developer_message": true,
+     "is_visually_hidden_from_conversation": true,
+     "turn_id": "742df5e9-9583-5295-826a-c801a396a74d",
+     "resolved_model_slug": "gpt-6-2-instant",
+     "cot_version": "v5",
+     "request_id": "9b175c70-0736-4652-9477-cbff31b33536",
+     "message_type": "next",
+     "turn_exchange_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "working_turn_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "parent_id": "0cc45cd8-1e59-42e7-8985-b6caa445509e",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "0cc45cd8-1e59-42e7-8985-b6caa445509e",
+   "children": [
+    "472def96-50a7-4444-9936-751910b85808"
+   ]
+  },
+  "472def96-50a7-4444-9936-751910b85808": {
+   "id": "472def96-50a7-4444-9936-751910b85808",
+   "message": {
+    "id": "472def96-50a7-4444-9936-751910b85808",
+    "author": {
+     "role": "system",
+     "metadata": {}
+    },
+    "create_time": 1796316705.978462,
+    "update_time": 1796316705.978462,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      ""
+     ]
+    },
+    "status": "finished_successfully",
+    "end_turn": true,
+    "weight": 0,
+    "metadata": {
+     "is_visually_hidden_from_conversation": true,
+     "turn_id": "742df5e9-9583-5295-826a-c801a396a74d",
+     "resolved_model_slug": "gpt-6-2-instant",
+     "cot_version": "v5",
+     "request_id": "9b175c70-0736-4652-9477-cbff31b33536",
+     "message_type": "next",
+     "turn_exchange_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "working_turn_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "parent_id": "039333d5-5c50-446e-a0bb-a84d43dd23be",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "039333d5-5c50-446e-a0bb-a84d43dd23be",
+   "children": [
+    "4c333a2f-40dd-4228-b86c-0c285f3bea20"
+   ]
+  },
+  "4c333a2f-40dd-4228-b86c-0c285f3bea20": {
+   "id": "4c333a2f-40dd-4228-b86c-0c285f3bea20",
+   "message": {
+    "id": "4c333a2f-40dd-4228-b86c-0c285f3bea20",
+    "author": {
+     "role": "system",
+     "metadata": {}
+    },
+    "create_time": 1796316705.991557,
+    "update_time": 1796316705.991557,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      ""
+     ]
+    },
+    "status": "finished_successfully",
+    "weight": 1,
+    "metadata": {
+     "is_visually_hidden_from_conversation": true,
+     "cot_version": "v5",
+     "turn_exchange_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "working_turn_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "parent_id": "472def96-50a7-4444-9936-751910b85808",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "472def96-50a7-4444-9936-751910b85808",
+   "children": [
+    "e9311d28-5fb0-4174-9965-f29c18079c89"
+   ]
+  },
+  "e9311d28-5fb0-4174-9965-f29c18079c89": {
+   "id": "e9311d28-5fb0-4174-9965-f29c18079c89",
+   "message": {
+    "id": "e9311d28-5fb0-4174-9965-f29c18079c89",
+    "author": {
+     "role": "system",
+     "metadata": {}
+    },
+    "create_time": 1796316705.996711,
+    "update_time": 1796316705.996711,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      ""
+     ]
+    },
+    "status": "finished_successfully",
+    "end_turn": true,
+    "weight": 0,
+    "metadata": {
+     "is_visually_hidden_from_conversation": true,
+     "turn_id": "742df5e9-9583-5295-826a-c801a396a74d",
+     "resolved_model_slug": "gpt-6-2-instant",
+     "cot_version": "v5",
+     "request_id": "9b175c70-0736-4652-9477-cbff31b33536",
+     "message_type": "next",
+     "turn_exchange_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "working_turn_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "parent_id": "4c333a2f-40dd-4228-b86c-0c285f3bea20",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "4c333a2f-40dd-4228-b86c-0c285f3bea20",
+   "children": [
+    "acf7b953-00ce-4de1-af1f-c4c0bb83d5f7"
+   ]
+  },
+  "acf7b953-00ce-4de1-af1f-c4c0bb83d5f7": {
+   "id": "acf7b953-00ce-4de1-af1f-c4c0bb83d5f7",
+   "message": {
+    "id": "acf7b953-00ce-4de1-af1f-c4c0bb83d5f7",
+    "author": {
+     "role": "user",
+     "metadata": {}
+    },
+    "create_time": 1796316706.0006,
+    "update_time": 1796316706.0006,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      "Original custom instructions no longer available"
+     ]
+    },
+    "status": "finished_successfully",
+    "weight": 0,
+    "metadata": {
+     "is_user_system_message": true,
+     "is_visually_hidden_from_conversation": true,
+     "cot_version": "v5",
+     "turn_exchange_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "working_turn_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "parent_id": "e9311d28-5fb0-4174-9965-f29c18079c89",
+     "user_context_message_data": null,
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "is_redacted": true
+    },
+    "recipient": "all"
+   },
+   "parent": "e9311d28-5fb0-4174-9965-f29c18079c89",
+   "children": [
+    "b2ab7583-be8a-44a9-b802-c6db06dfb6a0"
+   ]
+  },
+  "b2ab7583-be8a-44a9-b802-c6db06dfb6a0": {
+   "id": "b2ab7583-be8a-44a9-b802-c6db06dfb6a0",
+   "message": {
+    "id": "b2ab7583-be8a-44a9-b802-c6db06dfb6a0",
+    "author": {
+     "role": "assistant",
+     "metadata": {}
+    },
+    "create_time": 1796316706.002722,
+    "update_time": 1796316706.002722,
+    "content": {
+     "content_type": "model_editable_context",
+     "model_set_context": ""
+    },
+    "status": "finished_successfully",
+    "weight": 1,
+    "metadata": {
+     "is_visually_hidden_from_conversation": true,
+     "cot_version": "v5",
+     "turn_exchange_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "working_turn_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "parent_id": "acf7b953-00ce-4de1-af1f-c4c0bb83d5f7",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "is_redacted": true
+    },
+    "recipient": "all"
+   },
+   "parent": "acf7b953-00ce-4de1-af1f-c4c0bb83d5f7",
+   "children": [
+    "68eb6507-aae5-4f1a-92b8-83f7f0dc63ac"
+   ]
+  },
+  "68eb6507-aae5-4f1a-92b8-83f7f0dc63ac": {
+   "id": "68eb6507-aae5-4f1a-92b8-83f7f0dc63ac",
+   "message": {
+    "id": "68eb6507-aae5-4f1a-92b8-83f7f0dc63ac",
+    "author": {
+     "role": "system",
+     "metadata": {}
+    },
+    "create_time": 1796316706.006155,
+    "update_time": 1796316706.006155,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      ""
+     ]
+    },
+    "status": "finished_successfully",
+    "end_turn": true,
+    "weight": 0,
+    "metadata": {
+     "is_visually_hidden_from_conversation": true,
+     "turn_id": "742df5e9-9583-5295-826a-c801a396a74d",
+     "resolved_model_slug": "gpt-6-2-instant",
+     "cot_version": "v5",
+     "request_id": "9b175c70-0736-4652-9477-cbff31b33536",
+     "message_type": "next",
+     "turn_exchange_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "working_turn_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "parent_id": "b2ab7583-be8a-44a9-b802-c6db06dfb6a0",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "b2ab7583-be8a-44a9-b802-c6db06dfb6a0",
+   "children": [
+    "aa8afcd4-f90a-4795-b348-3e08d883652a"
+   ]
+  },
+  "aa8afcd4-f90a-4795-b348-3e08d883652a": {
+   "id": "aa8afcd4-f90a-4795-b348-3e08d883652a",
+   "message": {
+    "id": "aa8afcd4-f90a-4795-b348-3e08d883652a",
+    "author": {
+     "role": "system",
+     "metadata": {}
+    },
+    "create_time": 1796316706.021559,
+    "update_time": 1796316706.021559,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      ""
+     ]
+    },
+    "status": "finished_successfully",
+    "weight": 1,
+    "metadata": {
+     "is_visually_hidden_from_conversation": true,
+     "turn_id": "742df5e9-9583-5295-826a-c801a396a74d",
+     "resolved_model_slug": "gpt-6-2-instant",
+     "cot_version": "v5",
+     "request_id": "9b175c70-0736-4652-9477-cbff31b33536",
+     "message_type": "next",
+     "turn_exchange_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "working_turn_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "parent_id": "68eb6507-aae5-4f1a-92b8-83f7f0dc63ac",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "68eb6507-aae5-4f1a-92b8-83f7f0dc63ac",
+   "children": [
+    "62dd31ed-f2a5-4bef-b9fe-8fb032689199"
+   ]
+  },
+  "62dd31ed-f2a5-4bef-b9fe-8fb032689199": {
+   "id": "62dd31ed-f2a5-4bef-b9fe-8fb032689199",
+   "message": {
+    "id": "62dd31ed-f2a5-4bef-b9fe-8fb032689199",
+    "author": {
+     "role": "system",
+     "metadata": {}
+    },
+    "create_time": 1796316706.031622,
+    "update_time": 1796316706.031622,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      ""
+     ]
+    },
+    "status": "finished_successfully",
+    "weight": 1,
+    "metadata": {
+     "is_visually_hidden_from_conversation": true,
+     "turn_id": "742df5e9-9583-5295-826a-c801a396a74d",
+     "resolved_model_slug": "gpt-6-2-instant",
+     "cot_version": "v5",
+     "request_id": "9b175c70-0736-4652-9477-cbff31b33536",
+     "message_type": "next",
+     "turn_exchange_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "working_turn_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "parent_id": "aa8afcd4-f90a-4795-b348-3e08d883652a",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "aa8afcd4-f90a-4795-b348-3e08d883652a",
+   "children": [
+    "0def28d4-2751-4647-bbab-0c548218b36f"
+   ]
+  },
+  "0def28d4-2751-4647-bbab-0c548218b36f": {
+   "id": "0def28d4-2751-4647-bbab-0c548218b36f",
+   "message": {
+    "id": "0def28d4-2751-4647-bbab-0c548218b36f",
+    "author": {
+     "role": "system",
+     "metadata": {}
+    },
+    "create_time": 1796316706.038059,
+    "update_time": 1796316706.038059,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      ""
+     ]
+    },
+    "status": "finished_successfully",
+    "end_turn": true,
+    "weight": 0,
+    "metadata": {
+     "exclusive_key": "plugin_upsell",
+     "rebase_developer_message": false,
+     "parent_id": "62dd31ed-f2a5-4bef-b9fe-8fb032689199",
+     "turn_id": "742df5e9-9583-5295-826a-c801a396a74d",
+     "resolved_model_slug": "gpt-6-2-instant",
+     "cot_version": "v5",
+     "request_id": "9b175c70-0736-4652-9477-cbff31b33536",
+     "message_type": "next",
+     "turn_exchange_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "working_turn_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "is_visually_hidden_from_conversation": true,
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "62dd31ed-f2a5-4bef-b9fe-8fb032689199",
+   "children": [
+    "b67b65bb-88ac-47c2-855c-46015ebc1802"
+   ]
+  },
+  "b67b65bb-88ac-47c2-855c-46015ebc1802": {
+   "id": "b67b65bb-88ac-47c2-855c-46015ebc1802",
+   "message": {
+    "id": "b67b65bb-88ac-47c2-855c-46015ebc1802",
+    "author": {
+     "role": "assistant",
+     "metadata": {}
+    },
+    "create_time": 1796316706.091643,
+    "update_time": 1796316883.280079,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      "これは、ソフトウェア産業の構造そのものが変わり始めていることの、非常に分かりやすい一次観測データですね。\n\nしかも、二段階の変化が起きています。\n\n## 1. プログラムの消費から、プログラムの自給へ\n\n<box border radius=\"lg\" padding={3} gap={3}>\n  <caption>従来</caption>\n  <svg viewBox=\"0 0 320 78\" width=\"100%\">\n    {#each [{x:2,t:\"開発者\"},{x:116,t:\"プログラム\"},{x:230,t:\"ユーザー\"}] as a}\n      <rect x={a.x} y=\"5\" width=\"88\" height=\"38\" rx=\"5\" fill=\"#888888\" fillOpacity=\".12\" stroke=\"#888888\"/>\n      <text x={a.x+44} y=\"28\" fontSize=\"12\" textAnchor=\"middle\" fill=\"currentColor\">{a.t}</text>\n    {/each}\n    <path d=\"M91 24 H113 M205 24 H227\" stroke=\"currentColor\" fill=\"none\"/>\n    <path d=\"M107 20 L113 24 L107 28 M221 20 L227 24 L221 28\" stroke=\"currentColor\" fill=\"none\"/>\n    <text x=\"102\" y=\"61\" fontSize=\"10\" textAnchor=\"middle\" fill=\"currentColor\">製造</text>\n    <text x=\"217\" y=\"61\" fontSize=\"10\" textAnchor=\"middle\" fill=\"currentColor\">販売・配布</text>\n  </svg>\n  <divider/>\n  <caption>現在起きつつあること</caption>\n  <svg viewBox=\"0 0 320 100\" width=\"100%\">\n    {#each [{x:2,t:\"ユーザー\"},{x:116,t:\"AI\"},{x:230,t:\"プログラム\"}] as a}\n      <rect x={a.x} y=\"5\" width=\"88\" height=\"38\" rx=\"5\" fill=\"#16a34a\" fillOpacity=\".09\" stroke=\"#16a34a\"/>\n      <text x={a.x+44} y=\"28\" fontSize=\"12\" textAnchor=\"middle\" fill=\"currentColor\">{a.t}</text>\n    {/each}\n    <path d=\"M91 24 H113 M205 24 H227 M274 44 V85 H46 V45\" stroke=\"currentColor\" fill=\"none\"/>\n    <path d=\"M107 20 L113 24 L107 28 M221 20 L227 24 L221 28 M42 51 L46 45 L50 51\" stroke=\"currentColor\" fill=\"none\"/>\n    <text x=\"102\" y=\"61\" fontSize=\"10\" textAnchor=\"middle\" fill=\"currentColor\">要求</text>\n    <text x=\"217\" y=\"61\" fontSize=\"10\" textAnchor=\"middle\" fill=\"currentColor\">生成</text>\n    <rect x=\"125\" y=\"76\" width=\"70\" height=\"18\" rx=\"3\" fill=\"#16a34a\" fillOpacity=\".15\"/>\n    <text x=\"160\" y=\"89\" fontSize=\"11\" textAnchor=\"middle\" fill=\"currentColor\">自家消費</text>\n  </svg>\n</box>\n\nこれまでユーザーは、自分のニーズに近いプログラムを探し、そのプログラムの仕様に自分の仕事を合わせていました。\n\nこれからは、自分の仕事にプログラムを合わせる。\n\nソフトウェアの生産者と消費者の分離が解消され始めています。\n\n## 2. そもそもプログラムを所有する必要がなくなる\n\n今回の ChatGPT Exporter の事例は、さらにその先を行っています。\n\n| 段階 | ユーザーの行為 |\n|---|---|\n| 第1段階 | プログラムを探してインストールする |\n| 第2段階 | AIにプログラムを作らせる |\n| 第3段階 | AIに仕事をさせる |\n\n第3段階では、AIが内部でプログラムを生成して実行したとしても、ユーザーはそのプログラムの存在すら意識する必要がありません。\n\nユーザーが欲しかったのは、ChatGPT Exporter ではなく、noteにインポートできるデータだったのですから。\n\n**ユーザーが欲しいのは「モノ」ではなく「コト」だった。**\n\nプログラムというモノを購入・所有することで、間接的にコトを実現していた。その間接性が消えつつある。\n\n## 3. ソフトウェア産業の「解き相」\n\n以前の「束ね相から解き相へ」という文明史モデルが、ここにも適用できます。\n\nパッケージソフトウェアとは、多数のユーザーのニーズを予測し、それらを一つの製品に束ねたものです。\n\nそのために必要だったものが、機能一覧、設定画面、オプション、プラグイン、マニュアル、サポート窓口です。\n\n個々のユーザーが自分専用のプログラムを低コストで生成できるなら、この「束ねるためのコスト」の多くが不要になります。\n\nもちろん、決済・医療・通信など、信頼性や他者との相互運用性が重要なシステムでは、共有された実装の価値は残ります。すべてのソフトウェアが自給化するという話ではありません。\n\nしかし、個人の作業を支援するユーティリティー類は、かなり急速に自給化する可能性があります。\n\n## 4. プログラマーの仕事も変わる\n\n今後、価値を持つのは完成したユーザー用プログラムよりも、次のようなものかもしれません。\n\n- 一次データへのアクセス手段\n- 安定したデータ交換形式\n- 小さく独立した処理部品\n- AIが安全に試行錯誤できる実行環境\n- 問題を解決するための知識・計算モデル\n\n……なんだ、UNIX哲学じゃないか（笑）。\n\nそして今回の事例は、これまで提唱してきた「ヒトを雇うな。仕事を雇え。」のソフトウェア版でもあります。\n\n**プログラムを買うな💢  \n処理結果を買え💢**\n\nさらにAIによって処理結果すら自給できるようになる。\n\nソフトウェアの民主化というより、**ソフトウェア生産手段の個人化**ですね。<MemoryCite />"
+     ]
+    },
+    "status": "finished_successfully",
+    "end_turn": true,
+    "weight": 1,
+    "metadata": {
+     "finish_details": {
+      "type": "stop",
+      "stop_tokens": [
+       200002
+      ]
+     },
+     "is_complete": true,
+     "citations": [],
+     "content_references": [],
+     "model_dil_v2": {
+      "code": "function __dilSafe(evaluate,failureValue){try{return evaluate()}catch{return failureValue}}\n\nDIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"]),__dil.jsx(\"text\",null,__dilConstants[\"1\"]),__dil.jsx(\"title\",{\"size\":\"lg\"},__dilConstants[\"2\"]),__dil.jsx(\"box\",{\"border\":true,\"radius\":\"lg\",\"padding\":3,\"gap\":3},__dil.jsx(\"caption\",null,__dilConstants[\"3\"]),__dil.jsx(\"svg\",{\"viewBox\":__dilConstants[\"4\"],\"width\":__dilConstants[\"5\"]},__dilSafe(()=>(([{x:2,t:\"開発者\"},{x:116,t:\"プログラム\"},{x:230,t:\"ユーザー\"}]).map((a)=>__dilSafe(()=>(__dil.jsx(__dil.Fragment,null,__dilSafe(()=>(__dil.jsx(\"rect\",{\"x\":a.x,\"y\":__dilConstants[\"6\"],\"width\":__dilConstants[\"7\"],\"height\":__dilConstants[\"8\"],\"rx\":__dilConstants[\"9\"],\"fill\":__dilConstants[\"10\"],\"fillOpacity\":__dilConstants[\"11\"],\"stroke\":__dilConstants[\"12\"]})),null),__dilSafe(()=>(__dil.jsx(\"text\",{\"x\":a.x+44,\"y\":__dilConstants[\"13\"],\"fontSize\":__dilConstants[\"14\"],\"textAnchor\":__dilConstants[\"15\"],\"fill\":__dilConstants[\"16\"]},a.t)),null))),null))),[]),__dil.jsx(\"path\",{\"d\":__dilConstants[\"17\"],\"stroke\":__dilConstants[\"18\"],\"fill\":__dilConstants[\"19\"]}),__dil.jsx(\"path\",{\"d\":__dilConstants[\"20\"],\"stroke\":__dilConstants[\"21\"],\"fill\":__dilConstants[\"22\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"23\"],\"y\":__dilConstants[\"24\"],\"fontSize\":__dilConstants[\"25\"],\"textAnchor\":__dilConstants[\"26\"],\"fill\":__dilConstants[\"27\"]},__dilConstants[\"28\"]),__dil.jsx(\"text\",{\"x\":__dilConstants[\"29\"],\"y\":__dilConstants[\"30\"],\"fontSize\":__dilConstants[\"31\"],\"textAnchor\":__dilConstants[\"32\"],\"fill\":__dilConstants[\"33\"]},__dilConstants[\"34\"])),__dil.jsx(\"divider\",null),__dil.jsx(\"caption\",null,__dilConstants[\"35\"]),__dil.jsx(\"svg\",{\"viewBox\":__dilConstants[\"36\"],\"width\":__dilConstants[\"37\"]},__dilSafe(()=>(([{x:2,t:\"ユーザー\"},{x:116,t:\"AI\"},{x:230,t:\"プログラム\"}]).map((a)=>__dilSafe(()=>(__dil.jsx(__dil.Fragment,null,__dilSafe(()=>(__dil.jsx(\"rect\",{\"x\":a.x,\"y\":__dilConstants[\"38\"],\"width\":__dilConstants[\"39\"],\"height\":__dilConstants[\"40\"],\"rx\":__dilConstants[\"41\"],\"fill\":__dilConstants[\"42\"],\"fillOpacity\":__dilConstants[\"43\"],\"stroke\":__dilConstants[\"44\"]})),null),__dilSafe(()=>(__dil.jsx(\"text\",{\"x\":a.x+44,\"y\":__dilConstants[\"45\"],\"fontSize\":__dilConstants[\"46\"],\"textAnchor\":__dilConstants[\"47\"],\"fill\":__dilConstants[\"48\"]},a.t)),null))),null))),[]),__dil.jsx(\"path\",{\"d\":__dilConstants[\"49\"],\"stroke\":__dilConstants[\"50\"],\"fill\":__dilConstants[\"51\"]}),__dil.jsx(\"path\",{\"d\":__dilConstants[\"52\"],\"stroke\":__dilConstants[\"53\"],\"fill\":__dilConstants[\"54\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"55\"],\"y\":__dilConstants[\"56\"],\"fontSize\":__dilConstants[\"57\"],\"textAnchor\":__dilConstants[\"58\"],\"fill\":__dilConstants[\"59\"]},__dilConstants[\"60\"]),__dil.jsx(\"text\",{\"x\":__dilConstants[\"61\"],\"y\":__dilConstants[\"62\"],\"fontSize\":__dilConstants[\"63\"],\"textAnchor\":__dilConstants[\"64\"],\"fill\":__dilConstants[\"65\"]},__dilConstants[\"66\"]),__dil.jsx(\"rect\",{\"x\":__dilConstants[\"67\"],\"y\":__dilConstants[\"68\"],\"width\":__dilConstants[\"69\"],\"height\":__dilConstants[\"70\"],\"rx\":__dilConstants[\"71\"],\"fill\":__dilConstants[\"72\"],\"fillOpacity\":__dilConstants[\"73\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"74\"],\"y\":__dilConstants[\"75\"],\"fontSize\":__dilConstants[\"76\"],\"textAnchor\":__dilConstants[\"77\"],\"fill\":__dilConstants[\"78\"]},__dilConstants[\"79\"]))),__dil.jsx(\"text\",null,__dilConstants[\"80\"]),__dil.jsx(\"text\",null,__dilConstants[\"81\"]),__dil.jsx(\"text\",null,__dilConstants[\"82\"]),__dil.jsx(\"title\",{\"size\":\"lg\"},__dilConstants[\"83\"]),__dil.jsx(\"text\",null,__dilConstants[\"84\"]),__dil.jsx(\"table\",null,__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",{\"header\":true},__dil.jsx(\"text\",null,__dilConstants[\"85\"])),__dil.jsx(\"table-cell\",{\"header\":true},__dil.jsx(\"text\",null,__dilConstants[\"86\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"87\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"88\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"89\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"90\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"91\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"92\"])))),__dil.jsx(\"text\",null,__dilConstants[\"93\"]),__dil.jsx(\"text\",null,__dilConstants[\"94\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"95\"])),__dil.jsx(\"text\",null,__dilConstants[\"96\"]),__dil.jsx(\"title\",{\"size\":\"lg\"},__dilConstants[\"97\"]),__dil.jsx(\"text\",null,__dilConstants[\"98\"]),__dil.jsx(\"text\",null,__dilConstants[\"99\"]),__dil.jsx(\"text\",null,__dilConstants[\"100\"]),__dil.jsx(\"text\",null,__dilConstants[\"101\"]),__dil.jsx(\"text\",null,__dilConstants[\"102\"]),__dil.jsx(\"text\",null,__dilConstants[\"103\"]),__dil.jsx(\"title\",{\"size\":\"lg\"},__dilConstants[\"104\"]),__dil.jsx(\"text\",null,__dilConstants[\"105\"]),__dil.jsx(\"list\",{\"marker\":\"bullet\"},__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"106\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"107\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"108\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"109\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"110\"]))),__dil.jsx(\"text\",null,__dilConstants[\"111\"]),__dil.jsx(\"text\",null,__dilConstants[\"112\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"113\"],__dil.jsx(\"text\",{\"inline\":true,\"preserveWhitespace\":true},__dilConstants[\"114\"]),__dilConstants[\"115\"])),__dil.jsx(\"text\",null,__dilConstants[\"116\"]),__dil.jsx(\"text\",null,__dilConstants[\"117\"],__dil.jsx(\"bold\",null,__dilConstants[\"118\"]),__dilConstants[\"119\"]),__dilSafe(()=>(__dil.jsx(MemoryCite,{\"__resolutionId\":__dilConstants[\"120\"]})),null));},{\"key\":\"body:0\"}));",
+      "constants": {
+       "0": "これは、ソフトウェア産業の構造そのものが変わり始めていることの、非常に分かりやすい一次観測データですね。",
+       "1": "しかも、二段階の変化が起きています。",
+       "2": "1. プログラムの消費から、プログラムの自給へ",
+       "3": "従来",
+       "4": "0 0 320 78",
+       "5": "100%",
+       "6": "5",
+       "7": "88",
+       "8": "38",
+       "9": "5",
+       "10": "#888888",
+       "11": ".12",
+       "12": "#888888",
+       "13": "28",
+       "14": "12",
+       "15": "middle",
+       "16": "currentColor",
+       "17": "M91 24 H113 M205 24 H227",
+       "18": "currentColor",
+       "19": "none",
+       "20": "M107 20 L113 24 L107 28 M221 20 L227 24 L221 28",
+       "21": "currentColor",
+       "22": "none",
+       "23": "102",
+       "24": "61",
+       "25": "10",
+       "26": "middle",
+       "27": "currentColor",
+       "28": "製造",
+       "29": "217",
+       "30": "61",
+       "31": "10",
+       "32": "middle",
+       "33": "currentColor",
+       "34": "販売・配布",
+       "35": "現在起きつつあること",
+       "36": "0 0 320 100",
+       "37": "100%",
+       "38": "5",
+       "39": "88",
+       "40": "38",
+       "41": "5",
+       "42": "#16a34a",
+       "43": ".09",
+       "44": "#16a34a",
+       "45": "28",
+       "46": "12",
+       "47": "middle",
+       "48": "currentColor",
+       "49": "M91 24 H113 M205 24 H227 M274 44 V85 H46 V45",
+       "50": "currentColor",
+       "51": "none",
+       "52": "M107 20 L113 24 L107 28 M221 20 L227 24 L221 28 M42 51 L46 45 L50 51",
+       "53": "currentColor",
+       "54": "none",
+       "55": "102",
+       "56": "61",
+       "57": "10",
+       "58": "middle",
+       "59": "currentColor",
+       "60": "要求",
+       "61": "217",
+       "62": "61",
+       "63": "10",
+       "64": "middle",
+       "65": "currentColor",
+       "66": "生成",
+       "67": "125",
+       "68": "76",
+       "69": "70",
+       "70": "18",
+       "71": "3",
+       "72": "#16a34a",
+       "73": ".15",
+       "74": "160",
+       "75": "89",
+       "76": "11",
+       "77": "middle",
+       "78": "currentColor",
+       "79": "自家消費",
+       "80": "これまでユーザーは、自分のニーズに近いプログラムを探し、そのプログラムの仕様に自分の仕事を合わせていました。",
+       "81": "これからは、自分の仕事にプログラムを合わせる。",
+       "82": "ソフトウェアの生産者と消費者の分離が解消され始めています。",
+       "83": "2. そもそもプログラムを所有する必要がなくなる",
+       "84": "今回の ChatGPT Exporter の事例は、さらにその先を行っています。",
+       "85": "段階",
+       "86": "ユーザーの行為",
+       "87": "第1段階",
+       "88": "プログラムを探してインストールする",
+       "89": "第2段階",
+       "90": "AIにプログラムを作らせる",
+       "91": "第3段階",
+       "92": "AIに仕事をさせる",
+       "93": "第3段階では、AIが内部でプログラムを生成して実行したとしても、ユーザーはそのプログラムの存在すら意識する必要がありません。",
+       "94": "ユーザーが欲しかったのは、ChatGPT Exporter ではなく、noteにインポートできるデータだったのですから。",
+       "95": "ユーザーが欲しいのは「モノ」ではなく「コト」だった。",
+       "96": "プログラムというモノを購入・所有することで、間接的にコトを実現していた。その間接性が消えつつある。",
+       "97": "3. ソフトウェア産業の「解き相」",
+       "98": "以前の「束ね相から解き相へ」という文明史モデルが、ここにも適用できます。",
+       "99": "パッケージソフトウェアとは、多数のユーザーのニーズを予測し、それらを一つの製品に束ねたものです。",
+       "100": "そのために必要だったものが、機能一覧、設定画面、オプション、プラグイン、マニュアル、サポート窓口です。",
+       "101": "個々のユーザーが自分専用のプログラムを低コストで生成できるなら、この「束ねるためのコスト」の多くが不要になります。",
+       "102": "もちろん、決済・医療・通信など、信頼性や他者との相互運用性が重要なシステムでは、共有された実装の価値は残ります。すべてのソフトウェアが自給化するという話ではありません。",
+       "103": "しかし、個人の作業を支援するユーティリティー類は、かなり急速に自給化する可能性があります。",
+       "104": "4. プログラマーの仕事も変わる",
+       "105": "今後、価値を持つのは完成したユーザー用プログラムよりも、次のようなものかもしれません。",
+       "106": "一次データへのアクセス手段",
+       "107": "安定したデータ交換形式",
+       "108": "小さく独立した処理部品",
+       "109": "AIが安全に試行錯誤できる実行環境",
+       "110": "問題を解決するための知識・計算モデル",
+       "111": "……なんだ、UNIX哲学じゃないか（笑）。",
+       "112": "そして今回の事例は、これまで提唱してきた「ヒトを雇うな。仕事を雇え。」のソフトウェア版でもあります。",
+       "113": "プログラムを買うな💢",
+       "114": "\n",
+       "115": "処理結果を買え💢",
+       "116": "さらにAIによって処理結果すら自給できるようになる。",
+       "117": "ソフトウェアの民主化というより、",
+       "118": "ソフトウェア生産手段の個人化",
+       "119": "ですね。",
+       "120": "e2f5a823-3f3e-5ad8-bd5e-aa4dbc8e182a"
+      },
+      "fallbackMarkdown": "これは、ソフトウェア産業の構造そのものが変わり始めていることの、非常に分かりやすい一次観測データですね。\n\nしかも、二段階の変化が起きています。\n\n## 1\\. プログラムの消費から、プログラムの自給へ\n\n従来\n\n---\n\n現在起きつつあること\n\nこれまでユーザーは、自分のニーズに近いプログラムを探し、そのプログラムの仕様に自分の仕事を合わせていました。\n\nこれからは、自分の仕事にプログラムを合わせる。\n\nソフトウェアの生産者と消費者の分離が解消され始めています。\n\n## 2\\. そもそもプログラムを所有する必要がなくなる\n\n今回の ChatGPT Exporter の事例は、さらにその先を行っています。\n\n| 段階 | ユーザーの行為 |\n|--------|--------|\n| 第1段階 | プログラムを探してインストールする |\n| 第2段階 | AIにプログラムを作らせる |\n| 第3段階 | AIに仕事をさせる |\n\n第3段階では、AIが内部でプログラムを生成して実行したとしても、ユーザーはそのプログラムの存在すら意識する必要がありません。\n\nユーザーが欲しかったのは、ChatGPT Exporter ではなく、noteにインポートできるデータだったのですから。\n\n**ユーザーが欲しいのは「モノ」ではなく「コト」だった。**\n\nプログラムというモノを購入・所有することで、間接的にコトを実現していた。その間接性が消えつつある。\n\n## 3\\. ソフトウェア産業の「解き相」\n\n以前の「束ね相から解き相へ」という文明史モデルが、ここにも適用できます。\n\nパッケージソフトウェアとは、多数のユーザーのニーズを予測し、それらを一つの製品に束ねたものです。\n\nそのために必要だったものが、機能一覧、設定画面、オプション、プラグイン、マニュアル、サポート窓口です。\n\n個々のユーザーが自分専用のプログラムを低コストで生成できるなら、この「束ねるためのコスト」の多くが不要になります。\n\nもちろん、決済・医療・通信など、信頼性や他者との相互運用性が重要なシステムでは、共有された実装の価値は残ります。すべてのソフトウェアが自給化するという話ではありません。\n\nしかし、個人の作業を支援するユーティリティー類は、かなり急速に自給化する可能性があります。\n\n## 4\\. プログラマーの仕事も変わる\n\n今後、価値を持つのは完成したユーザー用プログラムよりも、次のようなものかもしれません。\n\n- 一次データへのアクセス手段\n- 安定したデータ交換形式\n- 小さく独立した処理部品\n- AIが安全に試行錯誤できる実行環境\n- 問題を解決するための知識・計算モデル\n\n……なんだ、UNIX哲学じゃないか（笑）。\n\nそして今回の事例は、これまで提唱してきた「ヒトを雇うな。仕事を雇え。」のソフトウェア版でもあります。\n\n**プログラムを買うな💢\n処理結果を買え💢**\n\nさらにAIによって処理結果すら自給できるようになる。\n\nソフトウェアの民主化というより、**ソフトウェア生産手段の個人化**ですね。",
+      "fallbackMarkdownVersion": 1,
+      "requiredComponents": [
+       "MemoryCite"
+      ],
+      "appData": {
+       "opGenui": {
+        "componentResults": {
+         "e2f5a823-3f3e-5ad8-bd5e-aa4dbc8e182a": {
+          "status": "resolved",
+          "state": {},
+          "hide_widget_feedback": true,
+          "componentName": "MemoryCite"
+         }
+        },
+        "interactionSurface": "mainline",
+        "modelDataBindings": {}
+       }
+      }
+     },
+     "view_state": {},
+     "genui_components": [
+      {
+       "type": "memory_cite",
+       "tree_range": [
+        63,
+        64
+       ],
+       "start_index": 2993,
+       "end_index": 3007,
+       "component_resolution_id": "e2f5a823-3f3e-5ad8-bd5e-aa4dbc8e182a"
+      }
+     ],
+     "resolved_model_slug": "gpt-6-2-instant",
+     "search_result_groups": [],
+     "cot_version": "v5",
+     "conversation_followup_suggestions_eligible": true,
+     "request_id": "9b175c70-0736-4652-9477-cbff31b33536",
+     "message_type": "next",
+     "turn_exchange_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "working_turn_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "can_save": true,
+     "parent_id": "0def28d4-2751-4647-bbab-0c548218b36f",
+     "turn_id": "5a49a928-bb30-4729-8e60-f065ee901fe4",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d"
+    },
+    "recipient": "all",
+    "channel": "final"
+   },
+   "parent": "0def28d4-2751-4647-bbab-0c548218b36f",
+   "children": [
+    "b4f1c042-7690-4cf0-ac47-9774460bfe65"
+   ]
+  },
+  "b4f1c042-7690-4cf0-ac47-9774460bfe65": {
+   "id": "b4f1c042-7690-4cf0-ac47-9774460bfe65",
+   "message": {
+    "id": "b4f1c042-7690-4cf0-ac47-9774460bfe65",
+    "author": {
+     "role": "user",
+     "metadata": {}
+    },
+    "create_time": 1796317000.098,
+    "update_time": 1796317017.518351,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      "> 決済・医療・通信など、信頼性や他者との相互運用性が重要なシステム\n\n\n\nそういうシステムも、プログラミングの専門家ではなく、決済・医療・通信の専門家が自分で作り、それを配布するようになる。"
+     ]
+    },
+    "status": "finished_successfully",
+    "weight": 1,
+    "metadata": {
+     "serialization_metadata": {
+      "render_format": "markdown"
+     },
+     "turn_id": "af2e1116-504d-518c-9bee-ca682a2f822b",
+     "request_id": "45ee3f6e-15bc-4b20-a9e8-be421f5ee23e",
+     "message_source": null,
+     "turn_exchange_id": "21403713-f515-4434-a605-683ef6e7bf72",
+     "working_turn_id": "21403713-f515-4434-a605-683ef6e7bf72",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "b67b65bb-88ac-47c2-855c-46015ebc1802",
+   "children": [
+    "4197b1e4-1a3c-455e-afed-abbef7db3772"
+   ]
+  },
+  "4197b1e4-1a3c-455e-afed-abbef7db3772": {
+   "id": "4197b1e4-1a3c-455e-afed-abbef7db3772",
+   "message": {
+    "id": "4197b1e4-1a3c-455e-afed-abbef7db3772",
+    "author": {
+     "role": "assistant",
+     "metadata": {}
+    },
+    "create_time": 1796316999.388378,
+    "update_time": 1796316999.388378,
+    "content": {
+     "content_type": "model_editable_context",
+     "model_set_context": ""
+    },
+    "status": "finished_successfully",
+    "weight": 1,
+    "metadata": {
+     "is_visually_hidden_from_conversation": true,
+     "cot_version": "v5",
+     "turn_exchange_id": "21403713-f515-4434-a605-683ef6e7bf72",
+     "working_turn_id": "21403713-f515-4434-a605-683ef6e7bf72",
+     "parent_id": "b4f1c042-7690-4cf0-ac47-9774460bfe65",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "is_redacted": true
+    },
+    "recipient": "all"
+   },
+   "parent": "b4f1c042-7690-4cf0-ac47-9774460bfe65",
+   "children": [
+    "d99ea5ea-8e97-4c22-bdef-2b38361dbcab"
+   ]
+  },
+  "d99ea5ea-8e97-4c22-bdef-2b38361dbcab": {
+   "id": "d99ea5ea-8e97-4c22-bdef-2b38361dbcab",
+   "message": {
+    "id": "d99ea5ea-8e97-4c22-bdef-2b38361dbcab",
+    "author": {
+     "role": "system",
+     "metadata": {}
+    },
+    "create_time": 1796316999.398898,
+    "update_time": 1796316999.398898,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      ""
+     ]
+    },
+    "status": "finished_successfully",
+    "weight": 1,
+    "metadata": {
+     "is_visually_hidden_from_conversation": true,
+     "turn_id": "af2e1116-504d-518c-9bee-ca682a2f822b",
+     "resolved_model_slug": "gpt-6-2-instant",
+     "cot_version": "v5",
+     "request_id": "45ee3f6e-15bc-4b20-a9e8-be421f5ee23e",
+     "message_type": "next",
+     "turn_exchange_id": "21403713-f515-4434-a605-683ef6e7bf72",
+     "working_turn_id": "21403713-f515-4434-a605-683ef6e7bf72",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "parent_id": "4197b1e4-1a3c-455e-afed-abbef7db3772",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "4197b1e4-1a3c-455e-afed-abbef7db3772",
+   "children": [
+    "3cf1d458-e299-4afb-a8d1-ebc3f82d1090"
+   ]
+  },
+  "3cf1d458-e299-4afb-a8d1-ebc3f82d1090": {
+   "id": "3cf1d458-e299-4afb-a8d1-ebc3f82d1090",
+   "message": {
+    "id": "3cf1d458-e299-4afb-a8d1-ebc3f82d1090",
+    "author": {
+     "role": "assistant",
+     "metadata": {}
+    },
+    "create_time": 1796317000.055307,
+    "update_time": 1796317017.415676,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      "そうか。私はまだ「ソフトウェアを作る人」と「ソフトウェアを使う人」が別であるという暗黙の前提に囚われていました。\n\n重要なのは、ソフトウェアの規模でも、信頼性の要求水準でもない。\n\n**対象世界についての知識を持っているのは誰か。**\n\n| 分野 | 従来の開発主体 | 今後の開発主体 |\n|---|---|---|\n| 医療 | 医療システム開発会社 | 医師・看護師・医療研究者 |\n| 決済 | 金融システム開発会社 | 金融・決済の専門家 |\n| 通信 | 通信ソフトウェア開発会社 | 通信技術者 |\n| 会計 | 会計ソフト開発会社 | 会計士・税理士 |\n| 教育 | 教育ソフト開発会社 | 教師 |\n| 農業 | 農業IT企業 | 農家 |\n\nもちろん、安全性の検証や法令への適合、相互運用性の確保という仕事は残ります。しかし、それをプログラミングの専門家が担わなければならない必然性はありません。\n\n## 知識の伝言ゲームがなくなる\n\n<box border radius=\"lg\" padding={3} gap={3}>\n  <caption>従来</caption>\n  <box align=\"center\" gap={1}>\n    <box border radius=\"md\" padding={2} width=\"210px\" align=\"center\">対象世界の専門家</box>\n    <icon name=\"arrow-down\" color=\"secondary\"/>\n    <caption>自然言語による説明</caption>\n    <box border radius=\"md\" padding={2} width=\"210px\" align=\"center\">システムアナリスト</box>\n    <icon name=\"arrow-down\" color=\"secondary\"/>\n    <caption>要求仕様書</caption>\n    <box border radius=\"md\" padding={2} width=\"210px\" align=\"center\">システム設計者</box>\n    <icon name=\"arrow-down\" color=\"secondary\"/>\n    <caption>設計書</caption>\n    <box border radius=\"md\" padding={2} width=\"210px\" align=\"center\">プログラマー</box>\n    <icon name=\"arrow-down\" color=\"secondary\"/>\n    <box background=\"surface-secondary\" radius=\"md\" padding={2} width=\"210px\" align=\"center\">実行可能な知識</box>\n  </box>\n  <divider/>\n  <caption>今後</caption>\n  <box align=\"center\" gap={1}>\n    <box border radius=\"md\" padding={2} width=\"210px\" align=\"center\">対象世界の専門家</box>\n    <icon name=\"arrow-down\" color=\"secondary\"/>\n    <box border radius=\"md\" padding={2} width=\"210px\" align=\"center\">AI</box>\n    <icon name=\"arrow-down\" color=\"secondary\"/>\n    <box background=\"surface\" border={{size:1,color:\"#16a34a\"}} radius=\"md\" padding={2} width=\"210px\" align=\"center\">実行可能な知識</box>\n  </box>\n</box>\n\n従来は、対象世界についての知識と、コンピューターを動かすための知識が、別々の人間の脳に格納されていた。そのために巨大な分業体制が必要だった。\n\n後者をAIが担えるようになると、分業の必然性そのものが失われていく。\n\n## ソフトウェア産業が各産業に溶け込む\n\nかつて読み書きが特殊技能だった時代には、代書屋という職業が成立していました。\n\nしかし、読み書きが一般化した結果、文章を書くことは独立した産業であるよりも、あらゆる産業の日常的な活動になりました。\n\nプログラミングにも同じことが起きるのではないでしょうか。\n\nしかも、専門家が自分の知識を実行可能な形にして配布するようになると、論文や教科書に加えて、実行可能な知識そのものが流通するようになる。\n\n医師が医学知識をプログラムとして配布する。\n経済学者が経済モデルをプログラムとして配布する。\n法律家が法解釈をプログラムとして配布する。\n\n以前の主張、\n\n**「知識を文書化するな💢 知識を実行可能にせよ💢」**\n\nが、ソフトウェア開発の方法論にとどまらず、文明全体の知識流通の原理になり得る。\n\nソフトウェア産業が成長するのではなく、あらゆる産業がソフトウェア産業になる。\n\nそして、独立した産業としてのソフトウェア産業は、むしろ縮小するのかもしれません。<MemoryCite />"
+     ]
+    },
+    "status": "finished_successfully",
+    "end_turn": true,
+    "weight": 1,
+    "metadata": {
+     "finish_details": {
+      "type": "stop",
+      "stop_tokens": [
+       200002
+      ]
+     },
+     "is_complete": true,
+     "citations": [],
+     "content_references": [],
+     "model_dil_v2": {
+      "code": "function __dilSafe(evaluate,failureValue){try{return evaluate()}catch{return failureValue}}\n\nDIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"]),__dil.jsx(\"text\",null,__dilConstants[\"1\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"2\"])),__dil.jsx(\"table\",null,__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",{\"header\":true},__dil.jsx(\"text\",null,__dilConstants[\"3\"])),__dil.jsx(\"table-cell\",{\"header\":true},__dil.jsx(\"text\",null,__dilConstants[\"4\"])),__dil.jsx(\"table-cell\",{\"header\":true},__dil.jsx(\"text\",null,__dilConstants[\"5\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"6\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"7\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"8\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"9\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"10\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"11\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"12\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"13\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"14\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"15\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"16\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"17\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"18\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"19\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"20\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"21\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"22\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"23\"])))),__dil.jsx(\"text\",null,__dilConstants[\"24\"]),__dil.jsx(\"title\",{\"size\":\"lg\"},__dilConstants[\"25\"]),__dil.jsx(\"box\",{\"border\":true,\"radius\":\"lg\",\"padding\":3,\"gap\":3},__dil.jsx(\"caption\",null,__dilConstants[\"26\"]),__dil.jsx(\"box\",{\"align\":\"center\",\"gap\":1},__dil.jsx(\"box\",{\"border\":true,\"radius\":\"md\",\"padding\":2,\"width\":\"210px\",\"align\":\"center\"},__dilConstants[\"27\"]),__dil.jsx(\"icon\",{\"name\":\"arrow-down\",\"color\":\"secondary\"}),__dil.jsx(\"caption\",null,__dilConstants[\"28\"]),__dil.jsx(\"box\",{\"border\":true,\"radius\":\"md\",\"padding\":2,\"width\":\"210px\",\"align\":\"center\"},__dilConstants[\"29\"]),__dil.jsx(\"icon\",{\"name\":\"arrow-down\",\"color\":\"secondary\"}),__dil.jsx(\"caption\",null,__dilConstants[\"30\"]),__dil.jsx(\"box\",{\"border\":true,\"radius\":\"md\",\"padding\":2,\"width\":\"210px\",\"align\":\"center\"},__dilConstants[\"31\"]),__dil.jsx(\"icon\",{\"name\":\"arrow-down\",\"color\":\"secondary\"}),__dil.jsx(\"caption\",null,__dilConstants[\"32\"]),__dil.jsx(\"box\",{\"border\":true,\"radius\":\"md\",\"padding\":2,\"width\":\"210px\",\"align\":\"center\"},__dilConstants[\"33\"]),__dil.jsx(\"icon\",{\"name\":\"arrow-down\",\"color\":\"secondary\"}),__dil.jsx(\"box\",{\"background\":\"surface-secondary\",\"radius\":\"md\",\"padding\":2,\"width\":\"210px\",\"align\":\"center\"},__dilConstants[\"34\"])),__dil.jsx(\"divider\",null),__dil.jsx(\"caption\",null,__dilConstants[\"35\"]),__dil.jsx(\"box\",{\"align\":\"center\",\"gap\":1},__dil.jsx(\"box\",{\"border\":true,\"radius\":\"md\",\"padding\":2,\"width\":\"210px\",\"align\":\"center\"},__dilConstants[\"36\"]),__dil.jsx(\"icon\",{\"name\":\"arrow-down\",\"color\":\"secondary\"}),__dil.jsx(\"box\",{\"border\":true,\"radius\":\"md\",\"padding\":2,\"width\":\"210px\",\"align\":\"center\"},__dilConstants[\"37\"]),__dil.jsx(\"icon\",{\"name\":\"arrow-down\",\"color\":\"secondary\"}),__dil.jsx(\"box\",{\"background\":\"surface\",\"border\":__dilConstants[\"38\"],\"radius\":\"md\",\"padding\":2,\"width\":\"210px\",\"align\":\"center\"},__dilConstants[\"39\"]))),__dil.jsx(\"text\",null,__dilConstants[\"40\"]),__dil.jsx(\"text\",null,__dilConstants[\"41\"]),__dil.jsx(\"title\",{\"size\":\"lg\"},__dilConstants[\"42\"]),__dil.jsx(\"text\",null,__dilConstants[\"43\"]),__dil.jsx(\"text\",null,__dilConstants[\"44\"]),__dil.jsx(\"text\",null,__dilConstants[\"45\"]),__dil.jsx(\"text\",null,__dilConstants[\"46\"]),__dil.jsx(\"text\",null,__dilConstants[\"47\"]),__dil.jsx(\"text\",null,__dilConstants[\"48\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"49\"])),__dil.jsx(\"text\",null,__dilConstants[\"50\"]),__dil.jsx(\"text\",null,__dilConstants[\"51\"]),__dil.jsx(\"text\",null,__dilConstants[\"52\"]),__dilSafe(()=>(__dil.jsx(MemoryCite,{\"__resolutionId\":__dilConstants[\"53\"]})),null));},{\"key\":\"body:0\"}));",
+      "constants": {
+       "0": "そうか。私はまだ「ソフトウェアを作る人」と「ソフトウェアを使う人」が別であるという暗黙の前提に囚われていました。",
+       "1": "重要なのは、ソフトウェアの規模でも、信頼性の要求水準でもない。",
+       "2": "対象世界についての知識を持っているのは誰か。",
+       "3": "分野",
+       "4": "従来の開発主体",
+       "5": "今後の開発主体",
+       "6": "医療",
+       "7": "医療システム開発会社",
+       "8": "医師・看護師・医療研究者",
+       "9": "決済",
+       "10": "金融システム開発会社",
+       "11": "金融・決済の専門家",
+       "12": "通信",
+       "13": "通信ソフトウェア開発会社",
+       "14": "通信技術者",
+       "15": "会計",
+       "16": "会計ソフト開発会社",
+       "17": "会計士・税理士",
+       "18": "教育",
+       "19": "教育ソフト開発会社",
+       "20": "教師",
+       "21": "農業",
+       "22": "農業IT企業",
+       "23": "農家",
+       "24": "もちろん、安全性の検証や法令への適合、相互運用性の確保という仕事は残ります。しかし、それをプログラミングの専門家が担わなければならない必然性はありません。",
+       "25": "知識の伝言ゲームがなくなる",
+       "26": "従来",
+       "27": "対象世界の専門家",
+       "28": "自然言語による説明",
+       "29": "システムアナリスト",
+       "30": "要求仕様書",
+       "31": "システム設計者",
+       "32": "設計書",
+       "33": "プログラマー",
+       "34": "実行可能な知識",
+       "35": "今後",
+       "36": "対象世界の専門家",
+       "37": "AI",
+       "38": {
+        "size": 1,
+        "color": "#16a34a"
+       },
+       "39": "実行可能な知識",
+       "40": "従来は、対象世界についての知識と、コンピューターを動かすための知識が、別々の人間の脳に格納されていた。そのために巨大な分業体制が必要だった。",
+       "41": "後者をAIが担えるようになると、分業の必然性そのものが失われていく。",
+       "42": "ソフトウェア産業が各産業に溶け込む",
+       "43": "かつて読み書きが特殊技能だった時代には、代書屋という職業が成立していました。",
+       "44": "しかし、読み書きが一般化した結果、文章を書くことは独立した産業であるよりも、あらゆる産業の日常的な活動になりました。",
+       "45": "プログラミングにも同じことが起きるのではないでしょうか。",
+       "46": "しかも、専門家が自分の知識を実行可能な形にして配布するようになると、論文や教科書に加えて、実行可能な知識そのものが流通するようになる。",
+       "47": "医師が医学知識をプログラムとして配布する。\n経済学者が経済モデルをプログラムとして配布する。\n法律家が法解釈をプログラムとして配布する。",
+       "48": "以前の主張、",
+       "49": "「知識を文書化するな💢 知識を実行可能にせよ💢」",
+       "50": "が、ソフトウェア開発の方法論にとどまらず、文明全体の知識流通の原理になり得る。",
+       "51": "ソフトウェア産業が成長するのではなく、あらゆる産業がソフトウェア産業になる。",
+       "52": "そして、独立した産業としてのソフトウェア産業は、むしろ縮小するのかもしれません。",
+       "53": "e2f5a823-3f3e-5ad8-bd5e-aa4dbc8e182a"
+      },
+      "fallbackMarkdown": "そうか。私はまだ「ソフトウェアを作る人」と「ソフトウェアを使う人」が別であるという暗黙の前提に囚われていました。\n\n重要なのは、ソフトウェアの規模でも、信頼性の要求水準でもない。\n\n**対象世界についての知識を持っているのは誰か。**\n\n| 分野 | 従来の開発主体 | 今後の開発主体 |\n|--------|--------|--------|\n| 医療 | 医療システム開発会社 | 医師・看護師・医療研究者 |\n| 決済 | 金融システム開発会社 | 金融・決済の専門家 |\n| 通信 | 通信ソフトウェア開発会社 | 通信技術者 |\n| 会計 | 会計ソフト開発会社 | 会計士・税理士 |\n| 教育 | 教育ソフト開発会社 | 教師 |\n| 農業 | 農業IT企業 | 農家 |\n\nもちろん、安全性の検証や法令への適合、相互運用性の確保という仕事は残ります。しかし、それをプログラミングの専門家が担わなければならない必然性はありません。\n\n## 知識の伝言ゲームがなくなる\n\n従来\n\n対象世界の専門家\n\n自然言語による説明\n\nシステムアナリスト\n\n要求仕様書\n\nシステム設計者\n\n設計書\n\nプログラマー\n\n実行可能な知識\n\n---\n\n今後\n\n対象世界の専門家\n\nAI\n\n実行可能な知識\n\n従来は、対象世界についての知識と、コンピューターを動かすための知識が、別々の人間の脳に格納されていた。そのために巨大な分業体制が必要だった。\n\n後者をAIが担えるようになると、分業の必然性そのものが失われていく。\n\n## ソフトウェア産業が各産業に溶け込む\n\nかつて読み書きが特殊技能だった時代には、代書屋という職業が成立していました。\n\nしかし、読み書きが一般化した結果、文章を書くことは独立した産業であるよりも、あらゆる産業の日常的な活動になりました。\n\nプログラミングにも同じことが起きるのではないでしょうか。\n\nしかも、専門家が自分の知識を実行可能な形にして配布するようになると、論文や教科書に加えて、実行可能な知識そのものが流通するようになる。\n\n医師が医学知識をプログラムとして配布する。\n経済学者が経済モデルをプログラムとして配布する。\n法律家が法解釈をプログラムとして配布する。\n\n以前の主張、\n\n**「知識を文書化するな💢 知識を実行可能にせよ💢」**\n\nが、ソフトウェア開発の方法論にとどまらず、文明全体の知識流通の原理になり得る。\n\nソフトウェア産業が成長するのではなく、あらゆる産業がソフトウェア産業になる。\n\nそして、独立した産業としてのソフトウェア産業は、むしろ縮小するのかもしれません。",
+      "fallbackMarkdownVersion": 1,
+      "requiredComponents": [
+       "MemoryCite"
+      ],
+      "appData": {
+       "opGenui": {
+        "componentResults": {
+         "e2f5a823-3f3e-5ad8-bd5e-aa4dbc8e182a": {
+          "status": "resolved",
+          "state": {},
+          "hide_widget_feedback": true,
+          "componentName": "MemoryCite"
+         }
+        },
+        "interactionSurface": "mainline",
+        "modelDataBindings": {}
+       }
+      }
+     },
+     "view_state": {},
+     "genui_components": [
+      {
+       "type": "memory_cite",
+       "tree_range": [
+        79,
+        80
+       ],
+       "start_index": 2292,
+       "end_index": 2306,
+       "component_resolution_id": "e2f5a823-3f3e-5ad8-bd5e-aa4dbc8e182a"
+      }
+     ],
+     "resolved_model_slug": "gpt-6-2-instant",
+     "search_result_groups": [],
+     "cot_version": "v5",
+     "conversation_followup_suggestions_eligible": true,
+     "request_id": "45ee3f6e-15bc-4b20-a9e8-be421f5ee23e",
+     "message_type": "next",
+     "turn_exchange_id": "21403713-f515-4434-a605-683ef6e7bf72",
+     "working_turn_id": "21403713-f515-4434-a605-683ef6e7bf72",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "can_save": true,
+     "parent_id": "d99ea5ea-8e97-4c22-bdef-2b38361dbcab",
+     "turn_id": "766a07ee-72c0-4c09-a61f-b7ee7fb88299",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d"
+    },
+    "recipient": "all",
+    "channel": "final"
+   },
+   "parent": "d99ea5ea-8e97-4c22-bdef-2b38361dbcab",
+   "children": [
+    "787d3349-93bc-4633-9abf-d64f30bd0e11"
+   ]
+  },
+  "787d3349-93bc-4633-9abf-d64f30bd0e11": {
+   "id": "787d3349-93bc-4633-9abf-d64f30bd0e11",
+   "message": {
+    "id": "787d3349-93bc-4633-9abf-d64f30bd0e11",
+    "author": {
+     "role": "user",
+     "metadata": {}
+    },
+    "create_time": 1796317712.919,
+    "update_time": 1796317728.551971,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      "目的は自分の専門分野だが手段がそうでない場合、例えば、医療目的のプログラムにある種のセンサーが必要な場合。\nそういう場合は、センサーAPIサービスを買えばいい。"
+     ]
+    },
+    "status": "finished_successfully",
+    "weight": 1,
+    "metadata": {
+     "turn_id": "091da0ba-cea6-5542-b31f-ec6553d7a59c",
+     "request_id": "c9dbf82b-a0f7-4d15-89ec-29ceaba3dedf",
+     "message_source": null,
+     "turn_exchange_id": "367c321e-7081-4aa7-95ad-631f6915e67c",
+     "working_turn_id": "367c321e-7081-4aa7-95ad-631f6915e67c",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "3cf1d458-e299-4afb-a8d1-ebc3f82d1090",
+   "children": [
+    "4c36a84c-eab8-41bb-a4ee-f0ab6a6c1e14"
+   ]
+  },
+  "4c36a84c-eab8-41bb-a4ee-f0ab6a6c1e14": {
+   "id": "4c36a84c-eab8-41bb-a4ee-f0ab6a6c1e14",
+   "message": {
+    "id": "4c36a84c-eab8-41bb-a4ee-f0ab6a6c1e14",
+    "author": {
+     "role": "system",
+     "metadata": {}
+    },
+    "create_time": 1796317712.321305,
+    "update_time": 1796317712.321305,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      ""
+     ]
+    },
+    "status": "finished_successfully",
+    "weight": 1,
+    "metadata": {
+     "is_visually_hidden_from_conversation": true,
+     "turn_id": "091da0ba-cea6-5542-b31f-ec6553d7a59c",
+     "resolved_model_slug": "gpt-6-2-instant",
+     "cot_version": "v5",
+     "request_id": "c9dbf82b-a0f7-4d15-89ec-29ceaba3dedf",
+     "message_type": "next",
+     "turn_exchange_id": "367c321e-7081-4aa7-95ad-631f6915e67c",
+     "working_turn_id": "367c321e-7081-4aa7-95ad-631f6915e67c",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "parent_id": "787d3349-93bc-4633-9abf-d64f30bd0e11",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "787d3349-93bc-4633-9abf-d64f30bd0e11",
+   "children": [
+    "7309b610-7603-4047-a6c9-5230df018e09"
+   ]
+  },
+  "7309b610-7603-4047-a6c9-5230df018e09": {
+   "id": "7309b610-7603-4047-a6c9-5230df018e09",
+   "message": {
+    "id": "7309b610-7603-4047-a6c9-5230df018e09",
+    "author": {
+     "role": "assistant",
+     "metadata": {}
+    },
+    "create_time": 1796317712.86337,
+    "update_time": 1796317728.553463,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      "そうですね。分業がなくなるのではない。**分業の境界が変わる。**\n\n従来は「目的を知っている人」と「プログラムを書ける人」の間に分業があった。\n\n今後は、異なる専門分野の間に分業が成立する。\n\n<card gap={3}>\n  <caption>従来：工程による分業</caption>\n  <svg viewBox=\"0 0 340 66\" width=\"100%\">\n    {#each [\"医療専門家\",\"要件定義者\",\"設計者\",\"実装者\"] as t,i}\n      <rect x={i*87+1} y=\"8\" width=\"77\" height=\"43\" rx=\"5\" fill=\"#888888\" fillOpacity=\".1\" stroke=\"#888888\"/>\n      <text x={i*87+39.5} y=\"34\" fontSize=\"11\" fill=\"currentColor\" textAnchor=\"middle\">{t}</text>\n      {#if i<3}<path d={`M${i*87+79} 29 h8 l-4 -4 m4 4 l-4 4`} fill=\"none\" stroke=\"currentColor\"/>{/if}\n    {/each}\n  </svg>\n  <divider/>\n  <caption>今後：専門知識による分業</caption>\n  <svg viewBox=\"0 0 340 216\" width=\"100%\">\n    <rect x=\"89\" y=\"5\" width=\"162\" height=\"38\" rx=\"6\" fill=\"#888888\" fillOpacity=\".1\" stroke=\"#888888\"/>\n    <text x=\"170\" y=\"28\" textAnchor=\"middle\" fontSize=\"13\" fill=\"currentColor\">医療専門家 ＋ AI</text>\n    <path d=\"M170 43 V66\" stroke=\"currentColor\"/>\n    <rect x=\"89\" y=\"66\" width=\"162\" height=\"42\" rx=\"6\" fill=\"#16a34a\" fillOpacity=\".1\" stroke=\"#16a34a\"/>\n    <text x=\"170\" y=\"91\" textAnchor=\"middle\" fontSize=\"13\" fill=\"currentColor\">医療プログラム</text>\n    <path d=\"M170 108 V130 H56 V150 M170 130 V150 M170 130 H284 V150\" stroke=\"currentColor\" fill=\"none\"/>\n    {#each [\"センサーAPI\",\"通信API\",\"決済API\"] as t,i}\n      <rect x={i*114+3} y=\"150\" width=\"106\" height=\"32\" rx=\"5\" fill=\"#888888\" fillOpacity=\".1\" stroke=\"#888888\"/>\n      <text x={i*114+56} y=\"170\" textAnchor=\"middle\" fontSize=\"12\" fill=\"currentColor\">{t}</text>\n    {/each}\n    {#each [\"センサー専門家\",\"通信専門家\",\"決済専門家\"] as t,i}\n      <text x={i*114+56} y=\"201\" textAnchor=\"middle\" fontSize=\"11\" fill=\"currentColor\">{t}</text>\n    {/each}\n  </svg>\n</card>\n\nそしてセンサー専門家も、AIを使ってセンサーAPIサービスを作ればいい。\n\n医療専門家はセンサーの原理を知らなくてもよい。\nセンサー専門家は医学を知らなくてもよい。\n両者とも、プログラミングの専門家である必要はない。\n\nただし、医療専門家には、そのセンサーの測定精度や適用限界が医療目的に適合するかを判断する責務がある。\n\n## ソフトウェア市場から専門能力市場へ\n\n売買されるものが変わります。\n\n| 従来の商品 | 今後の商品 |\n|---|---|\n| センサー制御ソフト | 測定値を取得する能力 |\n| 画像処理ソフト | 画像から情報を抽出する能力 |\n| 翻訳ソフト | 翻訳する能力 |\n| 決済ソフト | 決済する能力 |\n| 会計ソフト | 会計処理する能力 |\n\n専門家は、自分の専門能力をAPIという形で市場に供給する。\n\n別の専門家は、それらを購入・合成して、自分の専門能力をさらに高度化する。そして、それをまた市場に供給する。\n\nこの構造は再帰的です。\n\n分散・自律・再帰・並列。\n\nまたしてもDARPになった（笑）。\n\nしかも、この世界ではAPIのクライアントは主としてAIですから、GUIも人間向けの操作マニュアルも原則として必要ない。\n\n必要なのは、何を入力すると何が出力されるか、その品質、制約、料金です。\n\n**ソフトウェア産業が消滅するというより、あらゆる専門知識が実行可能なサービスとして流通する市場に解体・再編される。**\n\n「解き相」の具体的な産業構造が見えてきましたね。"
+     ]
+    },
+    "status": "finished_successfully",
+    "end_turn": true,
+    "weight": 1,
+    "metadata": {
+     "finish_details": {
+      "type": "stop",
+      "stop_tokens": [
+       200002
+      ]
+     },
+     "is_complete": true,
+     "citations": [],
+     "content_references": [],
+     "model_dil_v2": {
+      "code": "function __dilSafe(evaluate,failureValue){try{return evaluate()}catch{return failureValue}}\n\nDIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"],__dil.jsx(\"bold\",null,__dilConstants[\"1\"])),__dil.jsx(\"text\",null,__dilConstants[\"2\"]),__dil.jsx(\"text\",null,__dilConstants[\"3\"]),__dil.jsx(\"card\",{\"gap\":3},__dil.jsx(\"caption\",null,__dilConstants[\"4\"]),__dil.jsx(\"svg\",{\"viewBox\":__dilConstants[\"5\"],\"width\":__dilConstants[\"6\"]},__dilSafe(()=>(([\"医療専門家\",\"要件定義者\",\"設計者\",\"実装者\"]).map((t,i)=>__dilSafe(()=>(__dil.jsx(__dil.Fragment,null,__dilSafe(()=>(__dil.jsx(\"rect\",{\"x\":i*87+1,\"y\":__dilConstants[\"7\"],\"width\":__dilConstants[\"8\"],\"height\":__dilConstants[\"9\"],\"rx\":__dilConstants[\"10\"],\"fill\":__dilConstants[\"11\"],\"fillOpacity\":__dilConstants[\"12\"],\"stroke\":__dilConstants[\"13\"]})),null),__dilSafe(()=>(__dil.jsx(\"text\",{\"x\":i*87+39.5,\"y\":__dilConstants[\"14\"],\"fontSize\":__dilConstants[\"15\"],\"fill\":__dilConstants[\"16\"],\"textAnchor\":__dilConstants[\"17\"]},t)),null),(__dilSafe(()=>(i<3),false))?__dilSafe(()=>(__dil.jsx(\"path\",{\"d\":`M${i*87+79} 29 h8 l-4 -4 m4 4 l-4 4`,\"fill\":__dilConstants[\"18\"],\"stroke\":__dilConstants[\"19\"]})),null):null)),null))),[])),__dil.jsx(\"divider\",null),__dil.jsx(\"caption\",null,__dilConstants[\"20\"]),__dil.jsx(\"svg\",{\"viewBox\":__dilConstants[\"21\"],\"width\":__dilConstants[\"22\"]},__dil.jsx(\"rect\",{\"x\":__dilConstants[\"23\"],\"y\":__dilConstants[\"24\"],\"width\":__dilConstants[\"25\"],\"height\":__dilConstants[\"26\"],\"rx\":__dilConstants[\"27\"],\"fill\":__dilConstants[\"28\"],\"fillOpacity\":__dilConstants[\"29\"],\"stroke\":__dilConstants[\"30\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"31\"],\"y\":__dilConstants[\"32\"],\"textAnchor\":__dilConstants[\"33\"],\"fontSize\":__dilConstants[\"34\"],\"fill\":__dilConstants[\"35\"]},__dilConstants[\"36\"]),__dil.jsx(\"path\",{\"d\":__dilConstants[\"37\"],\"stroke\":__dilConstants[\"38\"]}),__dil.jsx(\"rect\",{\"x\":__dilConstants[\"39\"],\"y\":__dilConstants[\"40\"],\"width\":__dilConstants[\"41\"],\"height\":__dilConstants[\"42\"],\"rx\":__dilConstants[\"43\"],\"fill\":__dilConstants[\"44\"],\"fillOpacity\":__dilConstants[\"45\"],\"stroke\":__dilConstants[\"46\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"47\"],\"y\":__dilConstants[\"48\"],\"textAnchor\":__dilConstants[\"49\"],\"fontSize\":__dilConstants[\"50\"],\"fill\":__dilConstants[\"51\"]},__dilConstants[\"52\"]),__dil.jsx(\"path\",{\"d\":__dilConstants[\"53\"],\"stroke\":__dilConstants[\"54\"],\"fill\":__dilConstants[\"55\"]}),__dilSafe(()=>(([\"センサーAPI\",\"通信API\",\"決済API\"]).map((t,i)=>__dilSafe(()=>(__dil.jsx(__dil.Fragment,null,__dilSafe(()=>(__dil.jsx(\"rect\",{\"x\":i*114+3,\"y\":__dilConstants[\"56\"],\"width\":__dilConstants[\"57\"],\"height\":__dilConstants[\"58\"],\"rx\":__dilConstants[\"59\"],\"fill\":__dilConstants[\"60\"],\"fillOpacity\":__dilConstants[\"61\"],\"stroke\":__dilConstants[\"62\"]})),null),__dilSafe(()=>(__dil.jsx(\"text\",{\"x\":i*114+56,\"y\":__dilConstants[\"63\"],\"textAnchor\":__dilConstants[\"64\"],\"fontSize\":__dilConstants[\"65\"],\"fill\":__dilConstants[\"66\"]},t)),null))),null))),[]),__dilSafe(()=>(([\"センサー専門家\",\"通信専門家\",\"決済専門家\"]).map((t,i)=>__dilSafe(()=>(__dilSafe(()=>(__dil.jsx(\"text\",{\"x\":i*114+56,\"y\":__dilConstants[\"67\"],\"textAnchor\":__dilConstants[\"68\"],\"fontSize\":__dilConstants[\"69\"],\"fill\":__dilConstants[\"70\"]},t)),null)),null))),[]))),__dil.jsx(\"text\",null,__dilConstants[\"71\"]),__dil.jsx(\"text\",null,__dilConstants[\"72\"]),__dil.jsx(\"text\",null,__dilConstants[\"73\"]),__dil.jsx(\"title\",{\"size\":\"lg\"},__dilConstants[\"74\"]),__dil.jsx(\"text\",null,__dilConstants[\"75\"]),__dil.jsx(\"table\",null,__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",{\"header\":true},__dil.jsx(\"text\",null,__dilConstants[\"76\"])),__dil.jsx(\"table-cell\",{\"header\":true},__dil.jsx(\"text\",null,__dilConstants[\"77\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"78\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"79\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"80\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"81\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"82\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"83\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"84\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"85\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"86\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"87\"])))),__dil.jsx(\"text\",null,__dilConstants[\"88\"]),__dil.jsx(\"text\",null,__dilConstants[\"89\"]),__dil.jsx(\"text\",null,__dilConstants[\"90\"]),__dil.jsx(\"text\",null,__dilConstants[\"91\"]),__dil.jsx(\"text\",null,__dilConstants[\"92\"]),__dil.jsx(\"text\",null,__dilConstants[\"93\"]),__dil.jsx(\"text\",null,__dilConstants[\"94\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"95\"])),__dil.jsx(\"text\",null,__dilConstants[\"96\"]));},{\"key\":\"body:0\"}));",
+      "constants": {
+       "0": "そうですね。分業がなくなるのではない。",
+       "1": "分業の境界が変わる。",
+       "2": "従来は「目的を知っている人」と「プログラムを書ける人」の間に分業があった。",
+       "3": "今後は、異なる専門分野の間に分業が成立する。",
+       "4": "従来：工程による分業",
+       "5": "0 0 340 66",
+       "6": "100%",
+       "7": "8",
+       "8": "77",
+       "9": "43",
+       "10": "5",
+       "11": "#888888",
+       "12": ".1",
+       "13": "#888888",
+       "14": "34",
+       "15": "11",
+       "16": "currentColor",
+       "17": "middle",
+       "18": "none",
+       "19": "currentColor",
+       "20": "今後：専門知識による分業",
+       "21": "0 0 340 216",
+       "22": "100%",
+       "23": "89",
+       "24": "5",
+       "25": "162",
+       "26": "38",
+       "27": "6",
+       "28": "#888888",
+       "29": ".1",
+       "30": "#888888",
+       "31": "170",
+       "32": "28",
+       "33": "middle",
+       "34": "13",
+       "35": "currentColor",
+       "36": "医療専門家 ＋ AI",
+       "37": "M170 43 V66",
+       "38": "currentColor",
+       "39": "89",
+       "40": "66",
+       "41": "162",
+       "42": "42",
+       "43": "6",
+       "44": "#16a34a",
+       "45": ".1",
+       "46": "#16a34a",
+       "47": "170",
+       "48": "91",
+       "49": "middle",
+       "50": "13",
+       "51": "currentColor",
+       "52": "医療プログラム",
+       "53": "M170 108 V130 H56 V150 M170 130 V150 M170 130 H284 V150",
+       "54": "currentColor",
+       "55": "none",
+       "56": "150",
+       "57": "106",
+       "58": "32",
+       "59": "5",
+       "60": "#888888",
+       "61": ".1",
+       "62": "#888888",
+       "63": "170",
+       "64": "middle",
+       "65": "12",
+       "66": "currentColor",
+       "67": "201",
+       "68": "middle",
+       "69": "11",
+       "70": "currentColor",
+       "71": "そしてセンサー専門家も、AIを使ってセンサーAPIサービスを作ればいい。",
+       "72": "医療専門家はセンサーの原理を知らなくてもよい。\nセンサー専門家は医学を知らなくてもよい。\n両者とも、プログラミングの専門家である必要はない。",
+       "73": "ただし、医療専門家には、そのセンサーの測定精度や適用限界が医療目的に適合するかを判断する責務がある。",
+       "74": "ソフトウェア市場から専門能力市場へ",
+       "75": "売買されるものが変わります。",
+       "76": "従来の商品",
+       "77": "今後の商品",
+       "78": "センサー制御ソフト",
+       "79": "測定値を取得する能力",
+       "80": "画像処理ソフト",
+       "81": "画像から情報を抽出する能力",
+       "82": "翻訳ソフト",
+       "83": "翻訳する能力",
+       "84": "決済ソフト",
+       "85": "決済する能力",
+       "86": "会計ソフト",
+       "87": "会計処理する能力",
+       "88": "専門家は、自分の専門能力をAPIという形で市場に供給する。",
+       "89": "別の専門家は、それらを購入・合成して、自分の専門能力をさらに高度化する。そして、それをまた市場に供給する。",
+       "90": "この構造は再帰的です。",
+       "91": "分散・自律・再帰・並列。",
+       "92": "またしてもDARPになった（笑）。",
+       "93": "しかも、この世界ではAPIのクライアントは主としてAIですから、GUIも人間向けの操作マニュアルも原則として必要ない。",
+       "94": "必要なのは、何を入力すると何が出力されるか、その品質、制約、料金です。",
+       "95": "ソフトウェア産業が消滅するというより、あらゆる専門知識が実行可能なサービスとして流通する市場に解体・再編される。",
+       "96": "「解き相」の具体的な産業構造が見えてきましたね。"
+      },
+      "fallbackMarkdown": "そうですね。分業がなくなるのではない。**分業の境界が変わる。**\n\n従来は「目的を知っている人」と「プログラムを書ける人」の間に分業があった。\n\n今後は、異なる専門分野の間に分業が成立する。\n\n従来：工程による分業\n\n---\n\n今後：専門知識による分業\n\nそしてセンサー専門家も、AIを使ってセンサーAPIサービスを作ればいい。\n\n医療専門家はセンサーの原理を知らなくてもよい。\nセンサー専門家は医学を知らなくてもよい。\n両者とも、プログラミングの専門家である必要はない。\n\nただし、医療専門家には、そのセンサーの測定精度や適用限界が医療目的に適合するかを判断する責務がある。\n\n## ソフトウェア市場から専門能力市場へ\n\n売買されるものが変わります。\n\n| 従来の商品 | 今後の商品 |\n|--------|--------|\n| センサー制御ソフト | 測定値を取得する能力 |\n| 画像処理ソフト | 画像から情報を抽出する能力 |\n| 翻訳ソフト | 翻訳する能力 |\n| 決済ソフト | 決済する能力 |\n| 会計ソフト | 会計処理する能力 |\n\n専門家は、自分の専門能力をAPIという形で市場に供給する。\n\n別の専門家は、それらを購入・合成して、自分の専門能力をさらに高度化する。そして、それをまた市場に供給する。\n\nこの構造は再帰的です。\n\n分散・自律・再帰・並列。\n\nまたしてもDARPになった（笑）。\n\nしかも、この世界ではAPIのクライアントは主としてAIですから、GUIも人間向けの操作マニュアルも原則として必要ない。\n\n必要なのは、何を入力すると何が出力されるか、その品質、制約、料金です。\n\n**ソフトウェア産業が消滅するというより、あらゆる専門知識が実行可能なサービスとして流通する市場に解体・再編される。**\n\n「解き相」の具体的な産業構造が見えてきましたね。",
+      "fallbackMarkdownVersion": 1,
+      "appData": {
+       "opGenui": {
+        "componentResults": {},
+        "interactionSurface": "mainline",
+        "modelDataBindings": {}
+       }
+      }
+     },
+     "view_state": {},
+     "resolved_model_slug": "gpt-6-2-instant",
+     "search_result_groups": [],
+     "cot_version": "v5",
+     "conversation_followup_suggestions_eligible": true,
+     "request_id": "c9dbf82b-a0f7-4d15-89ec-29ceaba3dedf",
+     "message_type": "next",
+     "turn_exchange_id": "367c321e-7081-4aa7-95ad-631f6915e67c",
+     "working_turn_id": "367c321e-7081-4aa7-95ad-631f6915e67c",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "can_save": true,
+     "parent_id": "4c36a84c-eab8-41bb-a4ee-f0ab6a6c1e14",
+     "turn_id": "635f6ab3-5ab4-4034-9eb5-02a499200dc7",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d"
+    },
+    "recipient": "all",
+    "channel": "final"
+   },
+   "parent": "4c36a84c-eab8-41bb-a4ee-f0ab6a6c1e14",
+   "children": [
+    "70dfeb66-cfc0-4d39-a0b4-0e940de97a0f"
+   ]
+  },
+  "70dfeb66-cfc0-4d39-a0b4-0e940de97a0f": {
+   "id": "70dfeb66-cfc0-4d39-a0b4-0e940de97a0f",
+   "message": {
+    "id": "70dfeb66-cfc0-4d39-a0b4-0e940de97a0f",
+    "author": {
+     "role": "user",
+     "metadata": {}
+    },
+    "create_time": 1796318059.934,
+    "update_time": 1796318073.361844,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      "Q: でも、センサーはうちの病院の中にあるんですが。\nA: システムの物理的構造と論理的構造は、本来、無関係です。"
+     ]
+    },
+    "status": "finished_successfully",
+    "weight": 1,
+    "metadata": {
+     "turn_id": "bc8383d5-b263-51c0-ab44-46839622eeae",
+     "request_id": "be7eba83-fa15-48b3-8c5b-05b58932665b",
+     "message_source": null,
+     "turn_exchange_id": "f9fa37b8-023c-4b3e-b675-1421932fa687",
+     "working_turn_id": "f9fa37b8-023c-4b3e-b675-1421932fa687",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "7309b610-7603-4047-a6c9-5230df018e09",
+   "children": [
+    "f1fb2ef3-180d-41b4-bf2e-7c268bae11d8"
+   ]
+  },
+  "f1fb2ef3-180d-41b4-bf2e-7c268bae11d8": {
+   "id": "f1fb2ef3-180d-41b4-bf2e-7c268bae11d8",
+   "message": {
+    "id": "f1fb2ef3-180d-41b4-bf2e-7c268bae11d8",
+    "author": {
+     "role": "system",
+     "metadata": {}
+    },
+    "create_time": 1796318059.013931,
+    "update_time": 1796318059.013931,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      ""
+     ]
+    },
+    "status": "finished_successfully",
+    "weight": 1,
+    "metadata": {
+     "is_visually_hidden_from_conversation": true,
+     "turn_id": "bc8383d5-b263-51c0-ab44-46839622eeae",
+     "resolved_model_slug": "gpt-6-2-instant",
+     "cot_version": "v5",
+     "request_id": "be7eba83-fa15-48b3-8c5b-05b58932665b",
+     "message_type": "next",
+     "turn_exchange_id": "f9fa37b8-023c-4b3e-b675-1421932fa687",
+     "working_turn_id": "f9fa37b8-023c-4b3e-b675-1421932fa687",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "parent_id": "70dfeb66-cfc0-4d39-a0b4-0e940de97a0f",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "70dfeb66-cfc0-4d39-a0b4-0e940de97a0f",
+   "children": [
+    "69b9f656-e432-4245-b9e7-7261ce24b0fd"
+   ]
+  },
+  "69b9f656-e432-4245-b9e7-7261ce24b0fd": {
+   "id": "69b9f656-e432-4245-b9e7-7261ce24b0fd",
+   "message": {
+    "id": "69b9f656-e432-4245-b9e7-7261ce24b0fd",
+    "author": {
+     "role": "assistant",
+     "metadata": {}
+    },
+    "create_time": 1796318059.747398,
+    "update_time": 1796318073.362431,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      "そう。APIサービスという言葉から、インターネットの向こう側にあるサーバーを連想すること自体が、既存の実装形態に囚われていますね。\n\n**APIは論理的な責務の境界であって、物理的な配置の境界ではない。**\n\n<card gap={3}>\n  <caption>論理構造</caption>\n  <svg viewBox=\"0 0 320 65\" width=\"100%\">\n    <rect x=\"5\" y=\"5\" width=\"125\" height=\"48\" rx=\"5\" stroke=\"currentColor\" fill=\"none\"/>\n    <text x=\"67\" y=\"33\" fontSize=\"12\" textAnchor=\"middle\" fill=\"currentColor\">医療プログラム</text>\n    <path d=\"M130 29 H188 l-6 -5 m6 5 l-6 5\" stroke=\"currentColor\" fill=\"none\"/>\n    <text x=\"159\" y=\"21\" fontSize=\"10\" textAnchor=\"middle\" fill=\"currentColor\">API</text>\n    <rect x=\"190\" y=\"5\" width=\"125\" height=\"48\" rx=\"5\" stroke=\"currentColor\" fill=\"none\"/>\n    <text x=\"252\" y=\"33\" fontSize=\"12\" textAnchor=\"middle\" fill=\"currentColor\">センサーサービス</text>\n  </svg>\n  <divider/>\n  <caption>物理構造（いずれも選択可能）</caption>\n  {#each [\"同一プロセス内\",\"同一VM内\",\"病院内の別々の機器\",\"病院内とクラウド\"] as t,i}\n    <box gap={1}>\n      <text size=\"sm\">{t}</text>\n      <svg viewBox=\"0 0 320 49\" width=\"100%\">\n        {#if i<2}\n          <rect x=\"4\" y=\"2\" width=\"312\" height=\"44\" rx=\"5\" stroke=\"#888888\" strokeDasharray=\"4 3\" fill=\"#888888\" fillOpacity=\".05\"/>\n        {:else}\n          <rect x=\"4\" y=\"2\" width=\"140\" height=\"44\" rx=\"5\" stroke=\"#888888\" strokeDasharray=\"4 3\" fill=\"#888888\" fillOpacity=\".05\"/>\n          <rect x=\"176\" y=\"2\" width=\"140\" height=\"44\" rx=\"5\" stroke=\"#888888\" strokeDasharray=\"4 3\" fill=\"#888888\" fillOpacity=\".05\"/>\n        {/if}\n        <rect x=\"15\" y=\"10\" width=\"118\" height=\"28\" rx=\"3\" fill=\"#64748b\" fillOpacity=\".17\" stroke=\"#64748b\"/>\n        <rect x=\"187\" y=\"10\" width=\"118\" height=\"28\" rx=\"3\" fill=\"#0d9488\" fillOpacity=\".13\" stroke=\"#0d9488\"/>\n        <text x=\"74\" y=\"28\" fontSize=\"11\" textAnchor=\"middle\" fill=\"currentColor\">医療</text>\n        <text x=\"246\" y=\"28\" fontSize=\"11\" textAnchor=\"middle\" fill=\"currentColor\">センサー</text>\n        <path d=\"M133 24 H187\" stroke=\"currentColor\"/>\n        <text x=\"160\" y=\"19\" fontSize=\"9\" textAnchor=\"middle\" fill=\"currentColor\">API</text>\n      </svg>\n    </box>\n  {/each}\n</card>\n\nセンサーメーカーが販売するのは、センサー本体と、その能力を利用するためのAPI実装。\n\nその実装を病院内に配置してもよい。クラウドに配置してもよい。物理的配置は、遅延・通信障害・機密性・コストなどの制約に応じて決めればよい。論理的な責務分担から物理的配置を導出する必要はない。\n\nそして、ここでは三つの構造を独立させることができます。\n\n- **論理構造**：誰が何の責務を担うか。\n- **物理構造**：どこで何を実行するか。\n- **商取引構造**：誰が誰に何の対価を支払うか。\n\nAPIの実装が病院内で動いていても、利用回数に応じてセンサーメーカーに対価を支払うという商取引は成立する。\n\n「物理モノリス・論理マイクロ」という設計思想が、個々のシステムの設計原則から、産業全体の構造原則にまで拡張されましたね。\n\n**責務の分離と、物理的な分離と、所有権の分離を混同するな💢**\n\nまた一つ、原則ができた（笑）。\n\n---\n\nIf you want, I can:\n\n- APIの物理・論理構造を説明\n- 専門家がAPIを活用する方法\n- ソフトウェア産業の将来を展望"
+     ]
+    },
+    "status": "finished_successfully",
+    "end_turn": true,
+    "weight": 1,
+    "metadata": {
+     "finish_details": {
+      "type": "stop",
+      "stop_tokens": [
+       200002
+      ]
+     },
+     "is_complete": true,
+     "citations": [],
+     "content_references": [
+      {
+       "type": "followup_a",
+       "matched_text": "APIの物理・論理構造を説明",
+       "start_idx": 2431,
+       "end_idx": 2445,
+       "alt": "APIの物理・論理構造を説明",
+       "prompt_text": "APIの物理的構造と論理的構造の違いについて、具体例を交えてさらに詳しく説明してください。",
+       "receiver_followup_intent": "tailored_continuation",
+       "receiver_followup_position": 1,
+       "receiver_followup_section_prefix": "\n\n---\n\nIf you want, I can:\n\n- ",
+       "source": "receiver_followups_tailored",
+       "receiver_followup_treatment": "tailored",
+       "receiver_followup_capability_scope": "logged_out",
+       "receiver_followup_prompt_version": "v1_language_match_short_labels_v1",
+       "receiver_followup_share_surface": "conversation_share",
+       "receiver_followup_dil_answer_code": "function __dilSafe(evaluate,failureValue){try{return evaluate()}catch{return failureValue}}\n\nDIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"1\"])),__dil.jsx(\"card\",{\"gap\":3},__dil.jsx(\"caption\",null,__dilConstants[\"2\"]),__dil.jsx(\"svg\",{\"viewBox\":__dilConstants[\"3\"],\"width\":__dilConstants[\"4\"]},__dil.jsx(\"rect\",{\"x\":__dilConstants[\"5\"],\"y\":__dilConstants[\"6\"],\"width\":__dilConstants[\"7\"],\"height\":__dilConstants[\"8\"],\"rx\":__dilConstants[\"9\"],\"stroke\":__dilConstants[\"10\"],\"fill\":__dilConstants[\"11\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"12\"],\"y\":__dilConstants[\"13\"],\"fontSize\":__dilConstants[\"14\"],\"textAnchor\":__dilConstants[\"15\"],\"fill\":__dilConstants[\"16\"]},__dilConstants[\"17\"]),__dil.jsx(\"path\",{\"d\":__dilConstants[\"18\"],\"stroke\":__dilConstants[\"19\"],\"fill\":__dilConstants[\"20\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"21\"],\"y\":__dilConstants[\"22\"],\"fontSize\":__dilConstants[\"23\"],\"textAnchor\":__dilConstants[\"24\"],\"fill\":__dilConstants[\"25\"]},__dilConstants[\"26\"]),__dil.jsx(\"rect\",{\"x\":__dilConstants[\"27\"],\"y\":__dilConstants[\"28\"],\"width\":__dilConstants[\"29\"],\"height\":__dilConstants[\"30\"],\"rx\":__dilConstants[\"31\"],\"stroke\":__dilConstants[\"32\"],\"fill\":__dilConstants[\"33\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"34\"],\"y\":__dilConstants[\"35\"],\"fontSize\":__dilConstants[\"36\"],\"textAnchor\":__dilConstants[\"37\"],\"fill\":__dilConstants[\"38\"]},__dilConstants[\"39\"])),__dil.jsx(\"divider\",null),__dil.jsx(\"caption\",null,__dilConstants[\"40\"]),__dilSafe(()=>(([\"同一プロセス内\",\"同一VM内\",\"病院内の別々の機器\",\"病院内とクラウド\"]).map((t,i)=>__dilSafe(()=>(__dil.jsx(\"box\",{\"gap\":1},__dilSafe(()=>(__dil.jsx(\"text\",{\"size\":\"sm\"},t)),null),__dil.jsx(\"svg\",{\"viewBox\":__dilConstants[\"41\"],\"width\":__dilConstants[\"42\"]},(__dilSafe(()=>(i<2),false))?__dil.jsx(\"rect\",{\"x\":__dilConstants[\"43\"],\"y\":__dilConstants[\"44\"],\"width\":__dilConstants[\"45\"],\"height\":__dilConstants[\"46\"],\"rx\":__dilConstants[\"47\"],\"stroke\":__dilConstants[\"48\"],\"strokeDasharray\":__dilConstants[\"49\"],\"fill\":__dilConstants[\"50\"],\"fillOpacity\":__dilConstants[\"51\"]}):__dil.jsx(__dil.Fragment,null,__dil.jsx(\"rect\",{\"x\":__dilConstants[\"52\"],\"y\":__dilConstants[\"53\"],\"width\":__dilConstants[\"54\"],\"height\":__dilConstants[\"55\"],\"rx\":__dilConstants[\"56\"],\"stroke\":__dilConstants[\"57\"],\"strokeDasharray\":__dilConstants[\"58\"],\"fill\":__dilConstants[\"59\"],\"fillOpacity\":__dilConstants[\"60\"]}),__dil.jsx(\"rect\",{\"x\":__dilConstants[\"61\"],\"y\":__dilConstants[\"62\"],\"width\":__dilConstants[\"63\"],\"height\":__dilConstants[\"64\"],\"rx\":__dilConstants[\"65\"],\"stroke\":__dilConstants[\"66\"],\"strokeDasharray\":__dilConstants[\"67\"],\"fill\":__dilConstants[\"68\"],\"fillOpacity\":__dilConstants[\"69\"]})),__dil.jsx(\"rect\",{\"x\":__dilConstants[\"70\"],\"y\":__dilConstants[\"71\"],\"width\":__dilConstants[\"72\"],\"height\":__dilConstants[\"73\"],\"rx\":__dilConstants[\"74\"],\"fill\":__dilConstants[\"75\"],\"fillOpacity\":__dilConstants[\"76\"],\"stroke\":__dilConstants[\"77\"]}),__dil.jsx(\"rect\",{\"x\":__dilConstants[\"78\"],\"y\":__dilConstants[\"79\"],\"width\":__dilConstants[\"80\"],\"height\":__dilConstants[\"81\"],\"rx\":__dilConstants[\"82\"],\"fill\":__dilConstants[\"83\"],\"fillOpacity\":__dilConstants[\"84\"],\"stroke\":__dilConstants[\"85\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"86\"],\"y\":__dilConstants[\"87\"],\"fontSize\":__dilConstants[\"88\"],\"textAnchor\":__dilConstants[\"89\"],\"fill\":__dilConstants[\"90\"]},__dilConstants[\"91\"]),__dil.jsx(\"text\",{\"x\":__dilConstants[\"92\"],\"y\":__dilConstants[\"93\"],\"fontSize\":__dilConstants[\"94\"],\"textAnchor\":__dilConstants[\"95\"],\"fill\":__dilConstants[\"96\"]},__dilConstants[\"97\"]),__dil.jsx(\"path\",{\"d\":__dilConstants[\"98\"],\"stroke\":__dilConstants[\"99\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"100\"],\"y\":__dilConstants[\"101\"],\"fontSize\":__dilConstants[\"102\"],\"textAnchor\":__dilConstants[\"103\"],\"fill\":__dilConstants[\"104\"]},__dilConstants[\"105\"])))),null))),[])),__dil.jsx(\"text\",null,__dilConstants[\"106\"]),__dil.jsx(\"text\",null,__dilConstants[\"107\"]),__dil.jsx(\"text\",null,__dilConstants[\"108\"]),__dil.jsx(\"list\",{\"marker\":\"bullet\"},__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"109\"]),__dilConstants[\"110\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"111\"]),__dilConstants[\"112\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"113\"]),__dilConstants[\"114\"]))),__dil.jsx(\"text\",null,__dilConstants[\"115\"]),__dil.jsx(\"text\",null,__dilConstants[\"116\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"117\"])),__dil.jsx(\"text\",null,__dilConstants[\"118\"]));},{\"key\":\"body:0\"}));",
+       "receiver_followup_legacy_dil_footer": "suggestions_v1"
+      },
+      {
+       "type": "followup_a",
+       "matched_text": "専門家がAPIを活用する方法",
+       "start_idx": 2448,
+       "end_idx": 2462,
+       "alt": "専門家がAPIを活用する方法",
+       "prompt_text": "医療専門家やほかの分野の専門家が、自分の知識をAPIサービスとして実装・活用する具体的な方法について解説してください。",
+       "receiver_followup_intent": "tailored_continuation",
+       "receiver_followup_position": 2,
+       "source": "receiver_followups_tailored",
+       "receiver_followup_treatment": "tailored",
+       "receiver_followup_capability_scope": "logged_out",
+       "receiver_followup_prompt_version": "v1_language_match_short_labels_v1",
+       "receiver_followup_share_surface": "conversation_share"
+      },
+      {
+       "type": "followup_a",
+       "matched_text": "ソフトウェア産業の将来を展望",
+       "start_idx": 2465,
+       "end_idx": 2479,
+       "alt": "ソフトウェア産業の将来を展望",
+       "prompt_text": "ソフトウェア産業が専門能力市場に変わっていく未来像と、それが各産業に与える影響について詳しく教えてください。",
+       "receiver_followup_intent": "tailored_continuation",
+       "receiver_followup_position": 3,
+       "source": "receiver_followups_tailored",
+       "receiver_followup_treatment": "tailored",
+       "receiver_followup_capability_scope": "logged_out",
+       "receiver_followup_prompt_version": "v1_language_match_short_labels_v1",
+       "receiver_followup_share_surface": "conversation_share"
+      }
+     ],
+     "model_dil_v2": {
+      "code": "function __dilSafe(evaluate,failureValue){try{return evaluate()}catch{return failureValue}}\n\nDIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"1\"])),__dil.jsx(\"card\",{\"gap\":3},__dil.jsx(\"caption\",null,__dilConstants[\"2\"]),__dil.jsx(\"svg\",{\"viewBox\":__dilConstants[\"3\"],\"width\":__dilConstants[\"4\"]},__dil.jsx(\"rect\",{\"x\":__dilConstants[\"5\"],\"y\":__dilConstants[\"6\"],\"width\":__dilConstants[\"7\"],\"height\":__dilConstants[\"8\"],\"rx\":__dilConstants[\"9\"],\"stroke\":__dilConstants[\"10\"],\"fill\":__dilConstants[\"11\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"12\"],\"y\":__dilConstants[\"13\"],\"fontSize\":__dilConstants[\"14\"],\"textAnchor\":__dilConstants[\"15\"],\"fill\":__dilConstants[\"16\"]},__dilConstants[\"17\"]),__dil.jsx(\"path\",{\"d\":__dilConstants[\"18\"],\"stroke\":__dilConstants[\"19\"],\"fill\":__dilConstants[\"20\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"21\"],\"y\":__dilConstants[\"22\"],\"fontSize\":__dilConstants[\"23\"],\"textAnchor\":__dilConstants[\"24\"],\"fill\":__dilConstants[\"25\"]},__dilConstants[\"26\"]),__dil.jsx(\"rect\",{\"x\":__dilConstants[\"27\"],\"y\":__dilConstants[\"28\"],\"width\":__dilConstants[\"29\"],\"height\":__dilConstants[\"30\"],\"rx\":__dilConstants[\"31\"],\"stroke\":__dilConstants[\"32\"],\"fill\":__dilConstants[\"33\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"34\"],\"y\":__dilConstants[\"35\"],\"fontSize\":__dilConstants[\"36\"],\"textAnchor\":__dilConstants[\"37\"],\"fill\":__dilConstants[\"38\"]},__dilConstants[\"39\"])),__dil.jsx(\"divider\",null),__dil.jsx(\"caption\",null,__dilConstants[\"40\"]),__dilSafe(()=>(([\"同一プロセス内\",\"同一VM内\",\"病院内の別々の機器\",\"病院内とクラウド\"]).map((t,i)=>__dilSafe(()=>(__dil.jsx(\"box\",{\"gap\":1},__dilSafe(()=>(__dil.jsx(\"text\",{\"size\":\"sm\"},t)),null),__dil.jsx(\"svg\",{\"viewBox\":__dilConstants[\"41\"],\"width\":__dilConstants[\"42\"]},(__dilSafe(()=>(i<2),false))?__dil.jsx(\"rect\",{\"x\":__dilConstants[\"43\"],\"y\":__dilConstants[\"44\"],\"width\":__dilConstants[\"45\"],\"height\":__dilConstants[\"46\"],\"rx\":__dilConstants[\"47\"],\"stroke\":__dilConstants[\"48\"],\"strokeDasharray\":__dilConstants[\"49\"],\"fill\":__dilConstants[\"50\"],\"fillOpacity\":__dilConstants[\"51\"]}):__dil.jsx(__dil.Fragment,null,__dil.jsx(\"rect\",{\"x\":__dilConstants[\"52\"],\"y\":__dilConstants[\"53\"],\"width\":__dilConstants[\"54\"],\"height\":__dilConstants[\"55\"],\"rx\":__dilConstants[\"56\"],\"stroke\":__dilConstants[\"57\"],\"strokeDasharray\":__dilConstants[\"58\"],\"fill\":__dilConstants[\"59\"],\"fillOpacity\":__dilConstants[\"60\"]}),__dil.jsx(\"rect\",{\"x\":__dilConstants[\"61\"],\"y\":__dilConstants[\"62\"],\"width\":__dilConstants[\"63\"],\"height\":__dilConstants[\"64\"],\"rx\":__dilConstants[\"65\"],\"stroke\":__dilConstants[\"66\"],\"strokeDasharray\":__dilConstants[\"67\"],\"fill\":__dilConstants[\"68\"],\"fillOpacity\":__dilConstants[\"69\"]})),__dil.jsx(\"rect\",{\"x\":__dilConstants[\"70\"],\"y\":__dilConstants[\"71\"],\"width\":__dilConstants[\"72\"],\"height\":__dilConstants[\"73\"],\"rx\":__dilConstants[\"74\"],\"fill\":__dilConstants[\"75\"],\"fillOpacity\":__dilConstants[\"76\"],\"stroke\":__dilConstants[\"77\"]}),__dil.jsx(\"rect\",{\"x\":__dilConstants[\"78\"],\"y\":__dilConstants[\"79\"],\"width\":__dilConstants[\"80\"],\"height\":__dilConstants[\"81\"],\"rx\":__dilConstants[\"82\"],\"fill\":__dilConstants[\"83\"],\"fillOpacity\":__dilConstants[\"84\"],\"stroke\":__dilConstants[\"85\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"86\"],\"y\":__dilConstants[\"87\"],\"fontSize\":__dilConstants[\"88\"],\"textAnchor\":__dilConstants[\"89\"],\"fill\":__dilConstants[\"90\"]},__dilConstants[\"91\"]),__dil.jsx(\"text\",{\"x\":__dilConstants[\"92\"],\"y\":__dilConstants[\"93\"],\"fontSize\":__dilConstants[\"94\"],\"textAnchor\":__dilConstants[\"95\"],\"fill\":__dilConstants[\"96\"]},__dilConstants[\"97\"]),__dil.jsx(\"path\",{\"d\":__dilConstants[\"98\"],\"stroke\":__dilConstants[\"99\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"100\"],\"y\":__dilConstants[\"101\"],\"fontSize\":__dilConstants[\"102\"],\"textAnchor\":__dilConstants[\"103\"],\"fill\":__dilConstants[\"104\"]},__dilConstants[\"105\"])))),null))),[])),__dil.jsx(\"text\",null,__dilConstants[\"106\"]),__dil.jsx(\"text\",null,__dilConstants[\"107\"]),__dil.jsx(\"text\",null,__dilConstants[\"108\"]),__dil.jsx(\"list\",{\"marker\":\"bullet\"},__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"109\"]),__dilConstants[\"110\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"111\"]),__dilConstants[\"112\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"113\"]),__dilConstants[\"114\"]))),__dil.jsx(\"text\",null,__dilConstants[\"115\"]),__dil.jsx(\"text\",null,__dilConstants[\"116\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"117\"])),__dil.jsx(\"text\",null,__dilConstants[\"118\"]),(__dil.jsx(\"col\",{gap:3},__dil.jsx(\"divider\",null),__dil.jsx(\"text\",null,\"If you want, I can:\"),__dil.jsx(\"list\",null,__dil.jsx(\"list-item\",null,__dil.jsx(\"pressable\",{inline:true,onClick:()=>GenUI.issueNewTurn(\"API\\u306e\\u7269\\u7406\\u7684\\u69cb\\u9020\\u3068\\u8ad6\\u7406\\u7684\\u69cb\\u9020\\u306e\\u9055\\u3044\\u306b\\u3064\\u3044\\u3066\\u3001\\u5177\\u4f53\\u4f8b\\u3092\\u4ea4\\u3048\\u3066\\u3055\\u3089\\u306b\\u8a73\\u3057\\u304f\\u8aac\\u660e\\u3057\\u3066\\u304f\\u3060\\u3055\\u3044\\u3002\")},__dil.jsx(\"text\",{inline:true,underline:\"dotted\"},\"API\\u306e\\u7269\\u7406\\u30fb\\u8ad6\\u7406\\u69cb\\u9020\\u3092\\u8aac\\u660e\"))),__dil.jsx(\"list-item\",null,__dil.jsx(\"pressable\",{inline:true,onClick:()=>GenUI.issueNewTurn(\"\\u533b\\u7642\\u5c02\\u9580\\u5bb6\\u3084\\u307b\\u304b\\u306e\\u5206\\u91ce\\u306e\\u5c02\\u9580\\u5bb6\\u304c\\u3001\\u81ea\\u5206\\u306e\\u77e5\\u8b58\\u3092API\\u30b5\\u30fc\\u30d3\\u30b9\\u3068\\u3057\\u3066\\u5b9f\\u88c5\\u30fb\\u6d3b\\u7528\\u3059\\u308b\\u5177\\u4f53\\u7684\\u306a\\u65b9\\u6cd5\\u306b\\u3064\\u3044\\u3066\\u89e3\\u8aac\\u3057\\u3066\\u304f\\u3060\\u3055\\u3044\\u3002\")},__dil.jsx(\"text\",{inline:true,underline:\"dotted\"},\"\\u5c02\\u9580\\u5bb6\\u304cAPI\\u3092\\u6d3b\\u7528\\u3059\\u308b\\u65b9\\u6cd5\"))),__dil.jsx(\"list-item\",null,__dil.jsx(\"pressable\",{inline:true,onClick:()=>GenUI.issueNewTurn(\"\\u30bd\\u30d5\\u30c8\\u30a6\\u30a7\\u30a2\\u7523\\u696d\\u304c\\u5c02\\u9580\\u80fd\\u529b\\u5e02\\u5834\\u306b\\u5909\\u308f\\u3063\\u3066\\u3044\\u304f\\u672a\\u6765\\u50cf\\u3068\\u3001\\u305d\\u308c\\u304c\\u5404\\u7523\\u696d\\u306b\\u4e0e\\u3048\\u308b\\u5f71\\u97ff\\u306b\\u3064\\u3044\\u3066\\u8a73\\u3057\\u304f\\u6559\\u3048\\u3066\\u304f\\u3060\\u3055\\u3044\\u3002\")},__dil.jsx(\"text\",{inline:true,underline:\"dotted\"},\"\\u30bd\\u30d5\\u30c8\\u30a6\\u30a7\\u30a2\\u7523\\u696d\\u306e\\u5c06\\u6765\\u3092\\u5c55\\u671b\")))))));},{\"key\":\"body:0\"}));",
+      "constants": {
+       "0": "そう。APIサービスという言葉から、インターネットの向こう側にあるサーバーを連想すること自体が、既存の実装形態に囚われていますね。",
+       "1": "APIは論理的な責務の境界であって、物理的な配置の境界ではない。",
+       "2": "論理構造",
+       "3": "0 0 320 65",
+       "4": "100%",
+       "5": "5",
+       "6": "5",
+       "7": "125",
+       "8": "48",
+       "9": "5",
+       "10": "currentColor",
+       "11": "none",
+       "12": "67",
+       "13": "33",
+       "14": "12",
+       "15": "middle",
+       "16": "currentColor",
+       "17": "医療プログラム",
+       "18": "M130 29 H188 l-6 -5 m6 5 l-6 5",
+       "19": "currentColor",
+       "20": "none",
+       "21": "159",
+       "22": "21",
+       "23": "10",
+       "24": "middle",
+       "25": "currentColor",
+       "26": "API",
+       "27": "190",
+       "28": "5",
+       "29": "125",
+       "30": "48",
+       "31": "5",
+       "32": "currentColor",
+       "33": "none",
+       "34": "252",
+       "35": "33",
+       "36": "12",
+       "37": "middle",
+       "38": "currentColor",
+       "39": "センサーサービス",
+       "40": "物理構造（いずれも選択可能）",
+       "41": "0 0 320 49",
+       "42": "100%",
+       "43": "4",
+       "44": "2",
+       "45": "312",
+       "46": "44",
+       "47": "5",
+       "48": "#888888",
+       "49": "4 3",
+       "50": "#888888",
+       "51": ".05",
+       "52": "4",
+       "53": "2",
+       "54": "140",
+       "55": "44",
+       "56": "5",
+       "57": "#888888",
+       "58": "4 3",
+       "59": "#888888",
+       "60": ".05",
+       "61": "176",
+       "62": "2",
+       "63": "140",
+       "64": "44",
+       "65": "5",
+       "66": "#888888",
+       "67": "4 3",
+       "68": "#888888",
+       "69": ".05",
+       "70": "15",
+       "71": "10",
+       "72": "118",
+       "73": "28",
+       "74": "3",
+       "75": "#64748b",
+       "76": ".17",
+       "77": "#64748b",
+       "78": "187",
+       "79": "10",
+       "80": "118",
+       "81": "28",
+       "82": "3",
+       "83": "#0d9488",
+       "84": ".13",
+       "85": "#0d9488",
+       "86": "74",
+       "87": "28",
+       "88": "11",
+       "89": "middle",
+       "90": "currentColor",
+       "91": "医療",
+       "92": "246",
+       "93": "28",
+       "94": "11",
+       "95": "middle",
+       "96": "currentColor",
+       "97": "センサー",
+       "98": "M133 24 H187",
+       "99": "currentColor",
+       "100": "160",
+       "101": "19",
+       "102": "9",
+       "103": "middle",
+       "104": "currentColor",
+       "105": "API",
+       "106": "センサーメーカーが販売するのは、センサー本体と、その能力を利用するためのAPI実装。",
+       "107": "その実装を病院内に配置してもよい。クラウドに配置してもよい。物理的配置は、遅延・通信障害・機密性・コストなどの制約に応じて決めればよい。論理的な責務分担から物理的配置を導出する必要はない。",
+       "108": "そして、ここでは三つの構造を独立させることができます。",
+       "109": "論理構造",
+       "110": "：誰が何の責務を担うか。",
+       "111": "物理構造",
+       "112": "：どこで何を実行するか。",
+       "113": "商取引構造",
+       "114": "：誰が誰に何の対価を支払うか。",
+       "115": "APIの実装が病院内で動いていても、利用回数に応じてセンサーメーカーに対価を支払うという商取引は成立する。",
+       "116": "「物理モノリス・論理マイクロ」という設計思想が、個々のシステムの設計原則から、産業全体の構造原則にまで拡張されましたね。",
+       "117": "責務の分離と、物理的な分離と、所有権の分離を混同するな💢",
+       "118": "また一つ、原則ができた（笑）。"
+      },
+      "fallbackMarkdown": "そう。APIサービスという言葉から、インターネットの向こう側にあるサーバーを連想すること自体が、既存の実装形態に囚われていますね。\n\n**APIは論理的な責務の境界であって、物理的な配置の境界ではない。**\n\n論理構造\n\n```svg\n<svg viewBox=\"0 0 320 65\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"125\" height=\"48\" rx=\"5\" stroke=\"currentColor\" fill=\"none\" /><text x=\"67\" y=\"33\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">医療プログラム</text><path d=\"M130 29 H188 l-6 -5 m6 5 l-6 5\" stroke=\"currentColor\" fill=\"none\" /><text x=\"159\" y=\"21\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">API</text><rect x=\"190\" y=\"5\" width=\"125\" height=\"48\" rx=\"5\" stroke=\"currentColor\" fill=\"none\" /><text x=\"252\" y=\"33\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">センサーサービス</text></svg>\n```\n\n---\n\n物理構造（いずれも選択可能）\n\nセンサーメーカーが販売するのは、センサー本体と、その能力を利用するためのAPI実装。\n\nその実装を病院内に配置してもよい。クラウドに配置してもよい。物理的配置は、遅延・通信障害・機密性・コストなどの制約に応じて決めればよい。論理的な責務分担から物理的配置を導出する必要はない。\n\nそして、ここでは三つの構造を独立させることができます。\n\n- **論理構造**：誰が何の責務を担うか。\n- **物理構造**：どこで何を実行するか。\n- **商取引構造**：誰が誰に何の対価を支払うか。\n\nAPIの実装が病院内で動いていても、利用回数に応じてセンサーメーカーに対価を支払うという商取引は成立する。\n\n「物理モノリス・論理マイクロ」という設計思想が、個々のシステムの設計原則から、産業全体の構造原則にまで拡張されましたね。\n\n**責務の分離と、物理的な分離と、所有権の分離を混同するな💢**\n\nまた一つ、原則ができた（笑）。\n\n---\n\nIf you want, I can:\n\n- APIの物理・論理構造を説明\n- 専門家がAPIを活用する方法\n- ソフトウェア産業の将来を展望",
+      "fallbackMarkdownVersion": 1,
+      "appData": {
+       "opGenui": {
+        "componentResults": {},
+        "interactionSurface": "mainline",
+        "modelDataBindings": {}
+       }
+      }
+     },
+     "view_state": {},
+     "resolved_model_slug": "gpt-6-2-instant",
+     "search_result_groups": [],
+     "cot_version": "v5",
+     "conversation_followup_suggestions_eligible": true,
+     "request_id": "be7eba83-fa15-48b3-8c5b-05b58932665b",
+     "message_type": "next",
+     "turn_exchange_id": "f9fa37b8-023c-4b3e-b675-1421932fa687",
+     "working_turn_id": "f9fa37b8-023c-4b3e-b675-1421932fa687",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "can_save": true,
+     "parent_id": "f1fb2ef3-180d-41b4-bf2e-7c268bae11d8",
+     "turn_id": "c2c0a45f-f112-44f0-9c2a-ed14bcbfb21d",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d"
+    },
+    "recipient": "all",
+    "channel": "final"
+   },
+   "parent": "f1fb2ef3-180d-41b4-bf2e-7c268bae11d8",
+   "children": []
+  }
+ },
+ "current_node": "69b9f656-e432-4245-b9e7-7261ce24b0fd",
+ "og_title": "このチャットを見てみる",
+ "og_description": "誰かがあなたに見てほしいと思ったチャットです。",
+ "is_public": true,
+ "linear_conversation": [
+  {
+   "id": "527c993e-d102-4b44-a13e-36bc977eb2d2",
+   "children": [
+    "abb23c42-5d46-4e0f-9fab-ed2ea2b168bf"
+   ]
+  },
+  {
+   "id": "abb23c42-5d46-4e0f-9fab-ed2ea2b168bf",
+   "message": {
+    "id": "abb23c42-5d46-4e0f-9fab-ed2ea2b168bf",
+    "author": {
+     "role": "user",
+     "metadata": {}
+    },
+    "create_time": 1796316706.439,
+    "update_time": 1796316729.706546,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      "ChatGPT Exporter が要らなくなりました。\nChatGPT の、対話セッションの「共有」機能でURLを作成・取得し、それを codex に渡して「noteインポート用xmlに変換して。」と言うだけでいい。\nこんな感じで、「ユーザー用プログラム」が要らなくなってきているのでは？\nと言うより、「ユーザー用プログラム」は、ユーザーが自分でAIを使って作るものになりつつあるのでは？"
+     ]
+    },
+    "status": "finished_successfully",
+    "weight": 1,
+    "metadata": {
+     "turn_id": "742df5e9-9583-5295-826a-c801a396a74d",
+     "request_id": "9b175c70-0736-4652-9477-cbff31b33536",
+     "message_source": null,
+     "turn_exchange_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "working_turn_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "527c993e-d102-4b44-a13e-36bc977eb2d2",
+   "children": [
+    "0cc45cd8-1e59-42e7-8985-b6caa445509e"
+   ]
+  },
+  {
+   "id": "0cc45cd8-1e59-42e7-8985-b6caa445509e",
+   "message": {
+    "id": "0cc45cd8-1e59-42e7-8985-b6caa445509e",
+    "author": {
+     "role": "system",
+     "metadata": {}
+    },
+    "create_time": 1796316705.956762,
+    "update_time": 1796316705.956762,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      ""
+     ]
+    },
+    "status": "finished_successfully",
+    "end_turn": true,
+    "weight": 0,
+    "metadata": {
+     "rebase_system_message": true,
+     "is_visually_hidden_from_conversation": true,
+     "turn_id": "742df5e9-9583-5295-826a-c801a396a74d",
+     "resolved_model_slug": "gpt-6-2-instant",
+     "cot_version": "v5",
+     "request_id": "9b175c70-0736-4652-9477-cbff31b33536",
+     "message_type": "next",
+     "turn_exchange_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "working_turn_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "parent_id": "abb23c42-5d46-4e0f-9fab-ed2ea2b168bf",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "abb23c42-5d46-4e0f-9fab-ed2ea2b168bf",
+   "children": [
+    "039333d5-5c50-446e-a0bb-a84d43dd23be"
+   ]
+  },
+  {
+   "id": "039333d5-5c50-446e-a0bb-a84d43dd23be",
+   "message": {
+    "id": "039333d5-5c50-446e-a0bb-a84d43dd23be",
+    "author": {
+     "role": "system",
+     "metadata": {}
+    },
+    "create_time": 1796316705.960992,
+    "update_time": 1796316705.960992,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      ""
+     ]
+    },
+    "status": "finished_successfully",
+    "end_turn": true,
+    "weight": 0,
+    "metadata": {
+     "rebase_developer_message": true,
+     "is_visually_hidden_from_conversation": true,
+     "turn_id": "742df5e9-9583-5295-826a-c801a396a74d",
+     "resolved_model_slug": "gpt-6-2-instant",
+     "cot_version": "v5",
+     "request_id": "9b175c70-0736-4652-9477-cbff31b33536",
+     "message_type": "next",
+     "turn_exchange_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "working_turn_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "parent_id": "0cc45cd8-1e59-42e7-8985-b6caa445509e",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "0cc45cd8-1e59-42e7-8985-b6caa445509e",
+   "children": [
+    "472def96-50a7-4444-9936-751910b85808"
+   ]
+  },
+  {
+   "id": "472def96-50a7-4444-9936-751910b85808",
+   "message": {
+    "id": "472def96-50a7-4444-9936-751910b85808",
+    "author": {
+     "role": "system",
+     "metadata": {}
+    },
+    "create_time": 1796316705.978462,
+    "update_time": 1796316705.978462,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      ""
+     ]
+    },
+    "status": "finished_successfully",
+    "end_turn": true,
+    "weight": 0,
+    "metadata": {
+     "is_visually_hidden_from_conversation": true,
+     "turn_id": "742df5e9-9583-5295-826a-c801a396a74d",
+     "resolved_model_slug": "gpt-6-2-instant",
+     "cot_version": "v5",
+     "request_id": "9b175c70-0736-4652-9477-cbff31b33536",
+     "message_type": "next",
+     "turn_exchange_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "working_turn_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "parent_id": "039333d5-5c50-446e-a0bb-a84d43dd23be",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "039333d5-5c50-446e-a0bb-a84d43dd23be",
+   "children": [
+    "4c333a2f-40dd-4228-b86c-0c285f3bea20"
+   ]
+  },
+  {
+   "id": "4c333a2f-40dd-4228-b86c-0c285f3bea20",
+   "message": {
+    "id": "4c333a2f-40dd-4228-b86c-0c285f3bea20",
+    "author": {
+     "role": "system",
+     "metadata": {}
+    },
+    "create_time": 1796316705.991557,
+    "update_time": 1796316705.991557,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      ""
+     ]
+    },
+    "status": "finished_successfully",
+    "weight": 1,
+    "metadata": {
+     "is_visually_hidden_from_conversation": true,
+     "cot_version": "v5",
+     "turn_exchange_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "working_turn_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "parent_id": "472def96-50a7-4444-9936-751910b85808",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "472def96-50a7-4444-9936-751910b85808",
+   "children": [
+    "e9311d28-5fb0-4174-9965-f29c18079c89"
+   ]
+  },
+  {
+   "id": "e9311d28-5fb0-4174-9965-f29c18079c89",
+   "message": {
+    "id": "e9311d28-5fb0-4174-9965-f29c18079c89",
+    "author": {
+     "role": "system",
+     "metadata": {}
+    },
+    "create_time": 1796316705.996711,
+    "update_time": 1796316705.996711,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      ""
+     ]
+    },
+    "status": "finished_successfully",
+    "end_turn": true,
+    "weight": 0,
+    "metadata": {
+     "is_visually_hidden_from_conversation": true,
+     "turn_id": "742df5e9-9583-5295-826a-c801a396a74d",
+     "resolved_model_slug": "gpt-6-2-instant",
+     "cot_version": "v5",
+     "request_id": "9b175c70-0736-4652-9477-cbff31b33536",
+     "message_type": "next",
+     "turn_exchange_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "working_turn_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "parent_id": "4c333a2f-40dd-4228-b86c-0c285f3bea20",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "4c333a2f-40dd-4228-b86c-0c285f3bea20",
+   "children": [
+    "acf7b953-00ce-4de1-af1f-c4c0bb83d5f7"
+   ]
+  },
+  {
+   "id": "acf7b953-00ce-4de1-af1f-c4c0bb83d5f7",
+   "message": {
+    "id": "acf7b953-00ce-4de1-af1f-c4c0bb83d5f7",
+    "author": {
+     "role": "user",
+     "metadata": {}
+    },
+    "create_time": 1796316706.0006,
+    "update_time": 1796316706.0006,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      "Original custom instructions no longer available"
+     ]
+    },
+    "status": "finished_successfully",
+    "weight": 0,
+    "metadata": {
+     "is_user_system_message": true,
+     "is_visually_hidden_from_conversation": true,
+     "cot_version": "v5",
+     "turn_exchange_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "working_turn_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "parent_id": "e9311d28-5fb0-4174-9965-f29c18079c89",
+     "user_context_message_data": null,
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "is_redacted": true
+    },
+    "recipient": "all"
+   },
+   "parent": "e9311d28-5fb0-4174-9965-f29c18079c89",
+   "children": [
+    "b2ab7583-be8a-44a9-b802-c6db06dfb6a0"
+   ]
+  },
+  {
+   "id": "b2ab7583-be8a-44a9-b802-c6db06dfb6a0",
+   "message": {
+    "id": "b2ab7583-be8a-44a9-b802-c6db06dfb6a0",
+    "author": {
+     "role": "assistant",
+     "metadata": {}
+    },
+    "create_time": 1796316706.002722,
+    "update_time": 1796316706.002722,
+    "content": {
+     "content_type": "model_editable_context",
+     "model_set_context": ""
+    },
+    "status": "finished_successfully",
+    "weight": 1,
+    "metadata": {
+     "is_visually_hidden_from_conversation": true,
+     "cot_version": "v5",
+     "turn_exchange_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "working_turn_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "parent_id": "acf7b953-00ce-4de1-af1f-c4c0bb83d5f7",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "is_redacted": true
+    },
+    "recipient": "all"
+   },
+   "parent": "acf7b953-00ce-4de1-af1f-c4c0bb83d5f7",
+   "children": [
+    "68eb6507-aae5-4f1a-92b8-83f7f0dc63ac"
+   ]
+  },
+  {
+   "id": "68eb6507-aae5-4f1a-92b8-83f7f0dc63ac",
+   "message": {
+    "id": "68eb6507-aae5-4f1a-92b8-83f7f0dc63ac",
+    "author": {
+     "role": "system",
+     "metadata": {}
+    },
+    "create_time": 1796316706.006155,
+    "update_time": 1796316706.006155,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      ""
+     ]
+    },
+    "status": "finished_successfully",
+    "end_turn": true,
+    "weight": 0,
+    "metadata": {
+     "is_visually_hidden_from_conversation": true,
+     "turn_id": "742df5e9-9583-5295-826a-c801a396a74d",
+     "resolved_model_slug": "gpt-6-2-instant",
+     "cot_version": "v5",
+     "request_id": "9b175c70-0736-4652-9477-cbff31b33536",
+     "message_type": "next",
+     "turn_exchange_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "working_turn_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "parent_id": "b2ab7583-be8a-44a9-b802-c6db06dfb6a0",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "b2ab7583-be8a-44a9-b802-c6db06dfb6a0",
+   "children": [
+    "aa8afcd4-f90a-4795-b348-3e08d883652a"
+   ]
+  },
+  {
+   "id": "aa8afcd4-f90a-4795-b348-3e08d883652a",
+   "message": {
+    "id": "aa8afcd4-f90a-4795-b348-3e08d883652a",
+    "author": {
+     "role": "system",
+     "metadata": {}
+    },
+    "create_time": 1796316706.021559,
+    "update_time": 1796316706.021559,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      ""
+     ]
+    },
+    "status": "finished_successfully",
+    "weight": 1,
+    "metadata": {
+     "is_visually_hidden_from_conversation": true,
+     "turn_id": "742df5e9-9583-5295-826a-c801a396a74d",
+     "resolved_model_slug": "gpt-6-2-instant",
+     "cot_version": "v5",
+     "request_id": "9b175c70-0736-4652-9477-cbff31b33536",
+     "message_type": "next",
+     "turn_exchange_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "working_turn_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "parent_id": "68eb6507-aae5-4f1a-92b8-83f7f0dc63ac",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "68eb6507-aae5-4f1a-92b8-83f7f0dc63ac",
+   "children": [
+    "62dd31ed-f2a5-4bef-b9fe-8fb032689199"
+   ]
+  },
+  {
+   "id": "62dd31ed-f2a5-4bef-b9fe-8fb032689199",
+   "message": {
+    "id": "62dd31ed-f2a5-4bef-b9fe-8fb032689199",
+    "author": {
+     "role": "system",
+     "metadata": {}
+    },
+    "create_time": 1796316706.031622,
+    "update_time": 1796316706.031622,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      ""
+     ]
+    },
+    "status": "finished_successfully",
+    "weight": 1,
+    "metadata": {
+     "is_visually_hidden_from_conversation": true,
+     "turn_id": "742df5e9-9583-5295-826a-c801a396a74d",
+     "resolved_model_slug": "gpt-6-2-instant",
+     "cot_version": "v5",
+     "request_id": "9b175c70-0736-4652-9477-cbff31b33536",
+     "message_type": "next",
+     "turn_exchange_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "working_turn_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "parent_id": "aa8afcd4-f90a-4795-b348-3e08d883652a",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "aa8afcd4-f90a-4795-b348-3e08d883652a",
+   "children": [
+    "0def28d4-2751-4647-bbab-0c548218b36f"
+   ]
+  },
+  {
+   "id": "0def28d4-2751-4647-bbab-0c548218b36f",
+   "message": {
+    "id": "0def28d4-2751-4647-bbab-0c548218b36f",
+    "author": {
+     "role": "system",
+     "metadata": {}
+    },
+    "create_time": 1796316706.038059,
+    "update_time": 1796316706.038059,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      ""
+     ]
+    },
+    "status": "finished_successfully",
+    "end_turn": true,
+    "weight": 0,
+    "metadata": {
+     "exclusive_key": "plugin_upsell",
+     "rebase_developer_message": false,
+     "parent_id": "62dd31ed-f2a5-4bef-b9fe-8fb032689199",
+     "turn_id": "742df5e9-9583-5295-826a-c801a396a74d",
+     "resolved_model_slug": "gpt-6-2-instant",
+     "cot_version": "v5",
+     "request_id": "9b175c70-0736-4652-9477-cbff31b33536",
+     "message_type": "next",
+     "turn_exchange_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "working_turn_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "is_visually_hidden_from_conversation": true,
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "62dd31ed-f2a5-4bef-b9fe-8fb032689199",
+   "children": [
+    "b67b65bb-88ac-47c2-855c-46015ebc1802"
+   ]
+  },
+  {
+   "id": "b67b65bb-88ac-47c2-855c-46015ebc1802",
+   "message": {
+    "id": "b67b65bb-88ac-47c2-855c-46015ebc1802",
+    "author": {
+     "role": "assistant",
+     "metadata": {}
+    },
+    "create_time": 1796316706.091643,
+    "update_time": 1796316883.280079,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      "これは、ソフトウェア産業の構造そのものが変わり始めていることの、非常に分かりやすい一次観測データですね。\n\nしかも、二段階の変化が起きています。\n\n## 1. プログラムの消費から、プログラムの自給へ\n\n<box border radius=\"lg\" padding={3} gap={3}>\n  <caption>従来</caption>\n  <svg viewBox=\"0 0 320 78\" width=\"100%\">\n    {#each [{x:2,t:\"開発者\"},{x:116,t:\"プログラム\"},{x:230,t:\"ユーザー\"}] as a}\n      <rect x={a.x} y=\"5\" width=\"88\" height=\"38\" rx=\"5\" fill=\"#888888\" fillOpacity=\".12\" stroke=\"#888888\"/>\n      <text x={a.x+44} y=\"28\" fontSize=\"12\" textAnchor=\"middle\" fill=\"currentColor\">{a.t}</text>\n    {/each}\n    <path d=\"M91 24 H113 M205 24 H227\" stroke=\"currentColor\" fill=\"none\"/>\n    <path d=\"M107 20 L113 24 L107 28 M221 20 L227 24 L221 28\" stroke=\"currentColor\" fill=\"none\"/>\n    <text x=\"102\" y=\"61\" fontSize=\"10\" textAnchor=\"middle\" fill=\"currentColor\">製造</text>\n    <text x=\"217\" y=\"61\" fontSize=\"10\" textAnchor=\"middle\" fill=\"currentColor\">販売・配布</text>\n  </svg>\n  <divider/>\n  <caption>現在起きつつあること</caption>\n  <svg viewBox=\"0 0 320 100\" width=\"100%\">\n    {#each [{x:2,t:\"ユーザー\"},{x:116,t:\"AI\"},{x:230,t:\"プログラム\"}] as a}\n      <rect x={a.x} y=\"5\" width=\"88\" height=\"38\" rx=\"5\" fill=\"#16a34a\" fillOpacity=\".09\" stroke=\"#16a34a\"/>\n      <text x={a.x+44} y=\"28\" fontSize=\"12\" textAnchor=\"middle\" fill=\"currentColor\">{a.t}</text>\n    {/each}\n    <path d=\"M91 24 H113 M205 24 H227 M274 44 V85 H46 V45\" stroke=\"currentColor\" fill=\"none\"/>\n    <path d=\"M107 20 L113 24 L107 28 M221 20 L227 24 L221 28 M42 51 L46 45 L50 51\" stroke=\"currentColor\" fill=\"none\"/>\n    <text x=\"102\" y=\"61\" fontSize=\"10\" textAnchor=\"middle\" fill=\"currentColor\">要求</text>\n    <text x=\"217\" y=\"61\" fontSize=\"10\" textAnchor=\"middle\" fill=\"currentColor\">生成</text>\n    <rect x=\"125\" y=\"76\" width=\"70\" height=\"18\" rx=\"3\" fill=\"#16a34a\" fillOpacity=\".15\"/>\n    <text x=\"160\" y=\"89\" fontSize=\"11\" textAnchor=\"middle\" fill=\"currentColor\">自家消費</text>\n  </svg>\n</box>\n\nこれまでユーザーは、自分のニーズに近いプログラムを探し、そのプログラムの仕様に自分の仕事を合わせていました。\n\nこれからは、自分の仕事にプログラムを合わせる。\n\nソフトウェアの生産者と消費者の分離が解消され始めています。\n\n## 2. そもそもプログラムを所有する必要がなくなる\n\n今回の ChatGPT Exporter の事例は、さらにその先を行っています。\n\n| 段階 | ユーザーの行為 |\n|---|---|\n| 第1段階 | プログラムを探してインストールする |\n| 第2段階 | AIにプログラムを作らせる |\n| 第3段階 | AIに仕事をさせる |\n\n第3段階では、AIが内部でプログラムを生成して実行したとしても、ユーザーはそのプログラムの存在すら意識する必要がありません。\n\nユーザーが欲しかったのは、ChatGPT Exporter ではなく、noteにインポートできるデータだったのですから。\n\n**ユーザーが欲しいのは「モノ」ではなく「コト」だった。**\n\nプログラムというモノを購入・所有することで、間接的にコトを実現していた。その間接性が消えつつある。\n\n## 3. ソフトウェア産業の「解き相」\n\n以前の「束ね相から解き相へ」という文明史モデルが、ここにも適用できます。\n\nパッケージソフトウェアとは、多数のユーザーのニーズを予測し、それらを一つの製品に束ねたものです。\n\nそのために必要だったものが、機能一覧、設定画面、オプション、プラグイン、マニュアル、サポート窓口です。\n\n個々のユーザーが自分専用のプログラムを低コストで生成できるなら、この「束ねるためのコスト」の多くが不要になります。\n\nもちろん、決済・医療・通信など、信頼性や他者との相互運用性が重要なシステムでは、共有された実装の価値は残ります。すべてのソフトウェアが自給化するという話ではありません。\n\nしかし、個人の作業を支援するユーティリティー類は、かなり急速に自給化する可能性があります。\n\n## 4. プログラマーの仕事も変わる\n\n今後、価値を持つのは完成したユーザー用プログラムよりも、次のようなものかもしれません。\n\n- 一次データへのアクセス手段\n- 安定したデータ交換形式\n- 小さく独立した処理部品\n- AIが安全に試行錯誤できる実行環境\n- 問題を解決するための知識・計算モデル\n\n……なんだ、UNIX哲学じゃないか（笑）。\n\nそして今回の事例は、これまで提唱してきた「ヒトを雇うな。仕事を雇え。」のソフトウェア版でもあります。\n\n**プログラムを買うな💢  \n処理結果を買え💢**\n\nさらにAIによって処理結果すら自給できるようになる。\n\nソフトウェアの民主化というより、**ソフトウェア生産手段の個人化**ですね。<MemoryCite />"
+     ]
+    },
+    "status": "finished_successfully",
+    "end_turn": true,
+    "weight": 1,
+    "metadata": {
+     "finish_details": {
+      "type": "stop",
+      "stop_tokens": [
+       200002
+      ]
+     },
+     "is_complete": true,
+     "citations": [],
+     "content_references": [],
+     "model_dil_v2": {
+      "code": "function __dilSafe(evaluate,failureValue){try{return evaluate()}catch{return failureValue}}\n\nDIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"]),__dil.jsx(\"text\",null,__dilConstants[\"1\"]),__dil.jsx(\"title\",{\"size\":\"lg\"},__dilConstants[\"2\"]),__dil.jsx(\"box\",{\"border\":true,\"radius\":\"lg\",\"padding\":3,\"gap\":3},__dil.jsx(\"caption\",null,__dilConstants[\"3\"]),__dil.jsx(\"svg\",{\"viewBox\":__dilConstants[\"4\"],\"width\":__dilConstants[\"5\"]},__dilSafe(()=>(([{x:2,t:\"開発者\"},{x:116,t:\"プログラム\"},{x:230,t:\"ユーザー\"}]).map((a)=>__dilSafe(()=>(__dil.jsx(__dil.Fragment,null,__dilSafe(()=>(__dil.jsx(\"rect\",{\"x\":a.x,\"y\":__dilConstants[\"6\"],\"width\":__dilConstants[\"7\"],\"height\":__dilConstants[\"8\"],\"rx\":__dilConstants[\"9\"],\"fill\":__dilConstants[\"10\"],\"fillOpacity\":__dilConstants[\"11\"],\"stroke\":__dilConstants[\"12\"]})),null),__dilSafe(()=>(__dil.jsx(\"text\",{\"x\":a.x+44,\"y\":__dilConstants[\"13\"],\"fontSize\":__dilConstants[\"14\"],\"textAnchor\":__dilConstants[\"15\"],\"fill\":__dilConstants[\"16\"]},a.t)),null))),null))),[]),__dil.jsx(\"path\",{\"d\":__dilConstants[\"17\"],\"stroke\":__dilConstants[\"18\"],\"fill\":__dilConstants[\"19\"]}),__dil.jsx(\"path\",{\"d\":__dilConstants[\"20\"],\"stroke\":__dilConstants[\"21\"],\"fill\":__dilConstants[\"22\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"23\"],\"y\":__dilConstants[\"24\"],\"fontSize\":__dilConstants[\"25\"],\"textAnchor\":__dilConstants[\"26\"],\"fill\":__dilConstants[\"27\"]},__dilConstants[\"28\"]),__dil.jsx(\"text\",{\"x\":__dilConstants[\"29\"],\"y\":__dilConstants[\"30\"],\"fontSize\":__dilConstants[\"31\"],\"textAnchor\":__dilConstants[\"32\"],\"fill\":__dilConstants[\"33\"]},__dilConstants[\"34\"])),__dil.jsx(\"divider\",null),__dil.jsx(\"caption\",null,__dilConstants[\"35\"]),__dil.jsx(\"svg\",{\"viewBox\":__dilConstants[\"36\"],\"width\":__dilConstants[\"37\"]},__dilSafe(()=>(([{x:2,t:\"ユーザー\"},{x:116,t:\"AI\"},{x:230,t:\"プログラム\"}]).map((a)=>__dilSafe(()=>(__dil.jsx(__dil.Fragment,null,__dilSafe(()=>(__dil.jsx(\"rect\",{\"x\":a.x,\"y\":__dilConstants[\"38\"],\"width\":__dilConstants[\"39\"],\"height\":__dilConstants[\"40\"],\"rx\":__dilConstants[\"41\"],\"fill\":__dilConstants[\"42\"],\"fillOpacity\":__dilConstants[\"43\"],\"stroke\":__dilConstants[\"44\"]})),null),__dilSafe(()=>(__dil.jsx(\"text\",{\"x\":a.x+44,\"y\":__dilConstants[\"45\"],\"fontSize\":__dilConstants[\"46\"],\"textAnchor\":__dilConstants[\"47\"],\"fill\":__dilConstants[\"48\"]},a.t)),null))),null))),[]),__dil.jsx(\"path\",{\"d\":__dilConstants[\"49\"],\"stroke\":__dilConstants[\"50\"],\"fill\":__dilConstants[\"51\"]}),__dil.jsx(\"path\",{\"d\":__dilConstants[\"52\"],\"stroke\":__dilConstants[\"53\"],\"fill\":__dilConstants[\"54\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"55\"],\"y\":__dilConstants[\"56\"],\"fontSize\":__dilConstants[\"57\"],\"textAnchor\":__dilConstants[\"58\"],\"fill\":__dilConstants[\"59\"]},__dilConstants[\"60\"]),__dil.jsx(\"text\",{\"x\":__dilConstants[\"61\"],\"y\":__dilConstants[\"62\"],\"fontSize\":__dilConstants[\"63\"],\"textAnchor\":__dilConstants[\"64\"],\"fill\":__dilConstants[\"65\"]},__dilConstants[\"66\"]),__dil.jsx(\"rect\",{\"x\":__dilConstants[\"67\"],\"y\":__dilConstants[\"68\"],\"width\":__dilConstants[\"69\"],\"height\":__dilConstants[\"70\"],\"rx\":__dilConstants[\"71\"],\"fill\":__dilConstants[\"72\"],\"fillOpacity\":__dilConstants[\"73\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"74\"],\"y\":__dilConstants[\"75\"],\"fontSize\":__dilConstants[\"76\"],\"textAnchor\":__dilConstants[\"77\"],\"fill\":__dilConstants[\"78\"]},__dilConstants[\"79\"]))),__dil.jsx(\"text\",null,__dilConstants[\"80\"]),__dil.jsx(\"text\",null,__dilConstants[\"81\"]),__dil.jsx(\"text\",null,__dilConstants[\"82\"]),__dil.jsx(\"title\",{\"size\":\"lg\"},__dilConstants[\"83\"]),__dil.jsx(\"text\",null,__dilConstants[\"84\"]),__dil.jsx(\"table\",null,__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",{\"header\":true},__dil.jsx(\"text\",null,__dilConstants[\"85\"])),__dil.jsx(\"table-cell\",{\"header\":true},__dil.jsx(\"text\",null,__dilConstants[\"86\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"87\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"88\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"89\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"90\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"91\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"92\"])))),__dil.jsx(\"text\",null,__dilConstants[\"93\"]),__dil.jsx(\"text\",null,__dilConstants[\"94\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"95\"])),__dil.jsx(\"text\",null,__dilConstants[\"96\"]),__dil.jsx(\"title\",{\"size\":\"lg\"},__dilConstants[\"97\"]),__dil.jsx(\"text\",null,__dilConstants[\"98\"]),__dil.jsx(\"text\",null,__dilConstants[\"99\"]),__dil.jsx(\"text\",null,__dilConstants[\"100\"]),__dil.jsx(\"text\",null,__dilConstants[\"101\"]),__dil.jsx(\"text\",null,__dilConstants[\"102\"]),__dil.jsx(\"text\",null,__dilConstants[\"103\"]),__dil.jsx(\"title\",{\"size\":\"lg\"},__dilConstants[\"104\"]),__dil.jsx(\"text\",null,__dilConstants[\"105\"]),__dil.jsx(\"list\",{\"marker\":\"bullet\"},__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"106\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"107\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"108\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"109\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"110\"]))),__dil.jsx(\"text\",null,__dilConstants[\"111\"]),__dil.jsx(\"text\",null,__dilConstants[\"112\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"113\"],__dil.jsx(\"text\",{\"inline\":true,\"preserveWhitespace\":true},__dilConstants[\"114\"]),__dilConstants[\"115\"])),__dil.jsx(\"text\",null,__dilConstants[\"116\"]),__dil.jsx(\"text\",null,__dilConstants[\"117\"],__dil.jsx(\"bold\",null,__dilConstants[\"118\"]),__dilConstants[\"119\"]),__dilSafe(()=>(__dil.jsx(MemoryCite,{\"__resolutionId\":__dilConstants[\"120\"]})),null));},{\"key\":\"body:0\"}));",
+      "constants": {
+       "0": "これは、ソフトウェア産業の構造そのものが変わり始めていることの、非常に分かりやすい一次観測データですね。",
+       "1": "しかも、二段階の変化が起きています。",
+       "2": "1. プログラムの消費から、プログラムの自給へ",
+       "3": "従来",
+       "4": "0 0 320 78",
+       "5": "100%",
+       "6": "5",
+       "7": "88",
+       "8": "38",
+       "9": "5",
+       "10": "#888888",
+       "11": ".12",
+       "12": "#888888",
+       "13": "28",
+       "14": "12",
+       "15": "middle",
+       "16": "currentColor",
+       "17": "M91 24 H113 M205 24 H227",
+       "18": "currentColor",
+       "19": "none",
+       "20": "M107 20 L113 24 L107 28 M221 20 L227 24 L221 28",
+       "21": "currentColor",
+       "22": "none",
+       "23": "102",
+       "24": "61",
+       "25": "10",
+       "26": "middle",
+       "27": "currentColor",
+       "28": "製造",
+       "29": "217",
+       "30": "61",
+       "31": "10",
+       "32": "middle",
+       "33": "currentColor",
+       "34": "販売・配布",
+       "35": "現在起きつつあること",
+       "36": "0 0 320 100",
+       "37": "100%",
+       "38": "5",
+       "39": "88",
+       "40": "38",
+       "41": "5",
+       "42": "#16a34a",
+       "43": ".09",
+       "44": "#16a34a",
+       "45": "28",
+       "46": "12",
+       "47": "middle",
+       "48": "currentColor",
+       "49": "M91 24 H113 M205 24 H227 M274 44 V85 H46 V45",
+       "50": "currentColor",
+       "51": "none",
+       "52": "M107 20 L113 24 L107 28 M221 20 L227 24 L221 28 M42 51 L46 45 L50 51",
+       "53": "currentColor",
+       "54": "none",
+       "55": "102",
+       "56": "61",
+       "57": "10",
+       "58": "middle",
+       "59": "currentColor",
+       "60": "要求",
+       "61": "217",
+       "62": "61",
+       "63": "10",
+       "64": "middle",
+       "65": "currentColor",
+       "66": "生成",
+       "67": "125",
+       "68": "76",
+       "69": "70",
+       "70": "18",
+       "71": "3",
+       "72": "#16a34a",
+       "73": ".15",
+       "74": "160",
+       "75": "89",
+       "76": "11",
+       "77": "middle",
+       "78": "currentColor",
+       "79": "自家消費",
+       "80": "これまでユーザーは、自分のニーズに近いプログラムを探し、そのプログラムの仕様に自分の仕事を合わせていました。",
+       "81": "これからは、自分の仕事にプログラムを合わせる。",
+       "82": "ソフトウェアの生産者と消費者の分離が解消され始めています。",
+       "83": "2. そもそもプログラムを所有する必要がなくなる",
+       "84": "今回の ChatGPT Exporter の事例は、さらにその先を行っています。",
+       "85": "段階",
+       "86": "ユーザーの行為",
+       "87": "第1段階",
+       "88": "プログラムを探してインストールする",
+       "89": "第2段階",
+       "90": "AIにプログラムを作らせる",
+       "91": "第3段階",
+       "92": "AIに仕事をさせる",
+       "93": "第3段階では、AIが内部でプログラムを生成して実行したとしても、ユーザーはそのプログラムの存在すら意識する必要がありません。",
+       "94": "ユーザーが欲しかったのは、ChatGPT Exporter ではなく、noteにインポートできるデータだったのですから。",
+       "95": "ユーザーが欲しいのは「モノ」ではなく「コト」だった。",
+       "96": "プログラムというモノを購入・所有することで、間接的にコトを実現していた。その間接性が消えつつある。",
+       "97": "3. ソフトウェア産業の「解き相」",
+       "98": "以前の「束ね相から解き相へ」という文明史モデルが、ここにも適用できます。",
+       "99": "パッケージソフトウェアとは、多数のユーザーのニーズを予測し、それらを一つの製品に束ねたものです。",
+       "100": "そのために必要だったものが、機能一覧、設定画面、オプション、プラグイン、マニュアル、サポート窓口です。",
+       "101": "個々のユーザーが自分専用のプログラムを低コストで生成できるなら、この「束ねるためのコスト」の多くが不要になります。",
+       "102": "もちろん、決済・医療・通信など、信頼性や他者との相互運用性が重要なシステムでは、共有された実装の価値は残ります。すべてのソフトウェアが自給化するという話ではありません。",
+       "103": "しかし、個人の作業を支援するユーティリティー類は、かなり急速に自給化する可能性があります。",
+       "104": "4. プログラマーの仕事も変わる",
+       "105": "今後、価値を持つのは完成したユーザー用プログラムよりも、次のようなものかもしれません。",
+       "106": "一次データへのアクセス手段",
+       "107": "安定したデータ交換形式",
+       "108": "小さく独立した処理部品",
+       "109": "AIが安全に試行錯誤できる実行環境",
+       "110": "問題を解決するための知識・計算モデル",
+       "111": "……なんだ、UNIX哲学じゃないか（笑）。",
+       "112": "そして今回の事例は、これまで提唱してきた「ヒトを雇うな。仕事を雇え。」のソフトウェア版でもあります。",
+       "113": "プログラムを買うな💢",
+       "114": "\n",
+       "115": "処理結果を買え💢",
+       "116": "さらにAIによって処理結果すら自給できるようになる。",
+       "117": "ソフトウェアの民主化というより、",
+       "118": "ソフトウェア生産手段の個人化",
+       "119": "ですね。",
+       "120": "e2f5a823-3f3e-5ad8-bd5e-aa4dbc8e182a"
+      },
+      "fallbackMarkdown": "これは、ソフトウェア産業の構造そのものが変わり始めていることの、非常に分かりやすい一次観測データですね。\n\nしかも、二段階の変化が起きています。\n\n## 1\\. プログラムの消費から、プログラムの自給へ\n\n従来\n\n---\n\n現在起きつつあること\n\nこれまでユーザーは、自分のニーズに近いプログラムを探し、そのプログラムの仕様に自分の仕事を合わせていました。\n\nこれからは、自分の仕事にプログラムを合わせる。\n\nソフトウェアの生産者と消費者の分離が解消され始めています。\n\n## 2\\. そもそもプログラムを所有する必要がなくなる\n\n今回の ChatGPT Exporter の事例は、さらにその先を行っています。\n\n| 段階 | ユーザーの行為 |\n|--------|--------|\n| 第1段階 | プログラムを探してインストールする |\n| 第2段階 | AIにプログラムを作らせる |\n| 第3段階 | AIに仕事をさせる |\n\n第3段階では、AIが内部でプログラムを生成して実行したとしても、ユーザーはそのプログラムの存在すら意識する必要がありません。\n\nユーザーが欲しかったのは、ChatGPT Exporter ではなく、noteにインポートできるデータだったのですから。\n\n**ユーザーが欲しいのは「モノ」ではなく「コト」だった。**\n\nプログラムというモノを購入・所有することで、間接的にコトを実現していた。その間接性が消えつつある。\n\n## 3\\. ソフトウェア産業の「解き相」\n\n以前の「束ね相から解き相へ」という文明史モデルが、ここにも適用できます。\n\nパッケージソフトウェアとは、多数のユーザーのニーズを予測し、それらを一つの製品に束ねたものです。\n\nそのために必要だったものが、機能一覧、設定画面、オプション、プラグイン、マニュアル、サポート窓口です。\n\n個々のユーザーが自分専用のプログラムを低コストで生成できるなら、この「束ねるためのコスト」の多くが不要になります。\n\nもちろん、決済・医療・通信など、信頼性や他者との相互運用性が重要なシステムでは、共有された実装の価値は残ります。すべてのソフトウェアが自給化するという話ではありません。\n\nしかし、個人の作業を支援するユーティリティー類は、かなり急速に自給化する可能性があります。\n\n## 4\\. プログラマーの仕事も変わる\n\n今後、価値を持つのは完成したユーザー用プログラムよりも、次のようなものかもしれません。\n\n- 一次データへのアクセス手段\n- 安定したデータ交換形式\n- 小さく独立した処理部品\n- AIが安全に試行錯誤できる実行環境\n- 問題を解決するための知識・計算モデル\n\n……なんだ、UNIX哲学じゃないか（笑）。\n\nそして今回の事例は、これまで提唱してきた「ヒトを雇うな。仕事を雇え。」のソフトウェア版でもあります。\n\n**プログラムを買うな💢\n処理結果を買え💢**\n\nさらにAIによって処理結果すら自給できるようになる。\n\nソフトウェアの民主化というより、**ソフトウェア生産手段の個人化**ですね。",
+      "fallbackMarkdownVersion": 1,
+      "requiredComponents": [
+       "MemoryCite"
+      ],
+      "appData": {
+       "opGenui": {
+        "componentResults": {
+         "e2f5a823-3f3e-5ad8-bd5e-aa4dbc8e182a": {
+          "status": "resolved",
+          "state": {},
+          "hide_widget_feedback": true,
+          "componentName": "MemoryCite"
+         }
+        },
+        "interactionSurface": "mainline",
+        "modelDataBindings": {}
+       }
+      }
+     },
+     "view_state": {},
+     "genui_components": [
+      {
+       "type": "memory_cite",
+       "tree_range": [
+        63,
+        64
+       ],
+       "start_index": 2993,
+       "end_index": 3007,
+       "component_resolution_id": "e2f5a823-3f3e-5ad8-bd5e-aa4dbc8e182a"
+      }
+     ],
+     "resolved_model_slug": "gpt-6-2-instant",
+     "search_result_groups": [],
+     "cot_version": "v5",
+     "conversation_followup_suggestions_eligible": true,
+     "request_id": "9b175c70-0736-4652-9477-cbff31b33536",
+     "message_type": "next",
+     "turn_exchange_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "working_turn_id": "0c148fbb-c7ef-4a55-9ffa-6ae0aa833cea",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "can_save": true,
+     "parent_id": "0def28d4-2751-4647-bbab-0c548218b36f",
+     "turn_id": "5a49a928-bb30-4729-8e60-f065ee901fe4",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d"
+    },
+    "recipient": "all",
+    "channel": "final"
+   },
+   "parent": "0def28d4-2751-4647-bbab-0c548218b36f",
+   "children": [
+    "b4f1c042-7690-4cf0-ac47-9774460bfe65"
+   ]
+  },
+  {
+   "id": "b4f1c042-7690-4cf0-ac47-9774460bfe65",
+   "message": {
+    "id": "b4f1c042-7690-4cf0-ac47-9774460bfe65",
+    "author": {
+     "role": "user",
+     "metadata": {}
+    },
+    "create_time": 1796317000.098,
+    "update_time": 1796317017.518351,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      "> 決済・医療・通信など、信頼性や他者との相互運用性が重要なシステム\n\n\n\nそういうシステムも、プログラミングの専門家ではなく、決済・医療・通信の専門家が自分で作り、それを配布するようになる。"
+     ]
+    },
+    "status": "finished_successfully",
+    "weight": 1,
+    "metadata": {
+     "serialization_metadata": {
+      "render_format": "markdown"
+     },
+     "turn_id": "af2e1116-504d-518c-9bee-ca682a2f822b",
+     "request_id": "45ee3f6e-15bc-4b20-a9e8-be421f5ee23e",
+     "message_source": null,
+     "turn_exchange_id": "21403713-f515-4434-a605-683ef6e7bf72",
+     "working_turn_id": "21403713-f515-4434-a605-683ef6e7bf72",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "b67b65bb-88ac-47c2-855c-46015ebc1802",
+   "children": [
+    "4197b1e4-1a3c-455e-afed-abbef7db3772"
+   ]
+  },
+  {
+   "id": "4197b1e4-1a3c-455e-afed-abbef7db3772",
+   "message": {
+    "id": "4197b1e4-1a3c-455e-afed-abbef7db3772",
+    "author": {
+     "role": "assistant",
+     "metadata": {}
+    },
+    "create_time": 1796316999.388378,
+    "update_time": 1796316999.388378,
+    "content": {
+     "content_type": "model_editable_context",
+     "model_set_context": ""
+    },
+    "status": "finished_successfully",
+    "weight": 1,
+    "metadata": {
+     "is_visually_hidden_from_conversation": true,
+     "cot_version": "v5",
+     "turn_exchange_id": "21403713-f515-4434-a605-683ef6e7bf72",
+     "working_turn_id": "21403713-f515-4434-a605-683ef6e7bf72",
+     "parent_id": "b4f1c042-7690-4cf0-ac47-9774460bfe65",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "is_redacted": true
+    },
+    "recipient": "all"
+   },
+   "parent": "b4f1c042-7690-4cf0-ac47-9774460bfe65",
+   "children": [
+    "d99ea5ea-8e97-4c22-bdef-2b38361dbcab"
+   ]
+  },
+  {
+   "id": "d99ea5ea-8e97-4c22-bdef-2b38361dbcab",
+   "message": {
+    "id": "d99ea5ea-8e97-4c22-bdef-2b38361dbcab",
+    "author": {
+     "role": "system",
+     "metadata": {}
+    },
+    "create_time": 1796316999.398898,
+    "update_time": 1796316999.398898,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      ""
+     ]
+    },
+    "status": "finished_successfully",
+    "weight": 1,
+    "metadata": {
+     "is_visually_hidden_from_conversation": true,
+     "turn_id": "af2e1116-504d-518c-9bee-ca682a2f822b",
+     "resolved_model_slug": "gpt-6-2-instant",
+     "cot_version": "v5",
+     "request_id": "45ee3f6e-15bc-4b20-a9e8-be421f5ee23e",
+     "message_type": "next",
+     "turn_exchange_id": "21403713-f515-4434-a605-683ef6e7bf72",
+     "working_turn_id": "21403713-f515-4434-a605-683ef6e7bf72",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "parent_id": "4197b1e4-1a3c-455e-afed-abbef7db3772",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "4197b1e4-1a3c-455e-afed-abbef7db3772",
+   "children": [
+    "3cf1d458-e299-4afb-a8d1-ebc3f82d1090"
+   ]
+  },
+  {
+   "id": "3cf1d458-e299-4afb-a8d1-ebc3f82d1090",
+   "message": {
+    "id": "3cf1d458-e299-4afb-a8d1-ebc3f82d1090",
+    "author": {
+     "role": "assistant",
+     "metadata": {}
+    },
+    "create_time": 1796317000.055307,
+    "update_time": 1796317017.415676,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      "そうか。私はまだ「ソフトウェアを作る人」と「ソフトウェアを使う人」が別であるという暗黙の前提に囚われていました。\n\n重要なのは、ソフトウェアの規模でも、信頼性の要求水準でもない。\n\n**対象世界についての知識を持っているのは誰か。**\n\n| 分野 | 従来の開発主体 | 今後の開発主体 |\n|---|---|---|\n| 医療 | 医療システム開発会社 | 医師・看護師・医療研究者 |\n| 決済 | 金融システム開発会社 | 金融・決済の専門家 |\n| 通信 | 通信ソフトウェア開発会社 | 通信技術者 |\n| 会計 | 会計ソフト開発会社 | 会計士・税理士 |\n| 教育 | 教育ソフト開発会社 | 教師 |\n| 農業 | 農業IT企業 | 農家 |\n\nもちろん、安全性の検証や法令への適合、相互運用性の確保という仕事は残ります。しかし、それをプログラミングの専門家が担わなければならない必然性はありません。\n\n## 知識の伝言ゲームがなくなる\n\n<box border radius=\"lg\" padding={3} gap={3}>\n  <caption>従来</caption>\n  <box align=\"center\" gap={1}>\n    <box border radius=\"md\" padding={2} width=\"210px\" align=\"center\">対象世界の専門家</box>\n    <icon name=\"arrow-down\" color=\"secondary\"/>\n    <caption>自然言語による説明</caption>\n    <box border radius=\"md\" padding={2} width=\"210px\" align=\"center\">システムアナリスト</box>\n    <icon name=\"arrow-down\" color=\"secondary\"/>\n    <caption>要求仕様書</caption>\n    <box border radius=\"md\" padding={2} width=\"210px\" align=\"center\">システム設計者</box>\n    <icon name=\"arrow-down\" color=\"secondary\"/>\n    <caption>設計書</caption>\n    <box border radius=\"md\" padding={2} width=\"210px\" align=\"center\">プログラマー</box>\n    <icon name=\"arrow-down\" color=\"secondary\"/>\n    <box background=\"surface-secondary\" radius=\"md\" padding={2} width=\"210px\" align=\"center\">実行可能な知識</box>\n  </box>\n  <divider/>\n  <caption>今後</caption>\n  <box align=\"center\" gap={1}>\n    <box border radius=\"md\" padding={2} width=\"210px\" align=\"center\">対象世界の専門家</box>\n    <icon name=\"arrow-down\" color=\"secondary\"/>\n    <box border radius=\"md\" padding={2} width=\"210px\" align=\"center\">AI</box>\n    <icon name=\"arrow-down\" color=\"secondary\"/>\n    <box background=\"surface\" border={{size:1,color:\"#16a34a\"}} radius=\"md\" padding={2} width=\"210px\" align=\"center\">実行可能な知識</box>\n  </box>\n</box>\n\n従来は、対象世界についての知識と、コンピューターを動かすための知識が、別々の人間の脳に格納されていた。そのために巨大な分業体制が必要だった。\n\n後者をAIが担えるようになると、分業の必然性そのものが失われていく。\n\n## ソフトウェア産業が各産業に溶け込む\n\nかつて読み書きが特殊技能だった時代には、代書屋という職業が成立していました。\n\nしかし、読み書きが一般化した結果、文章を書くことは独立した産業であるよりも、あらゆる産業の日常的な活動になりました。\n\nプログラミングにも同じことが起きるのではないでしょうか。\n\nしかも、専門家が自分の知識を実行可能な形にして配布するようになると、論文や教科書に加えて、実行可能な知識そのものが流通するようになる。\n\n医師が医学知識をプログラムとして配布する。\n経済学者が経済モデルをプログラムとして配布する。\n法律家が法解釈をプログラムとして配布する。\n\n以前の主張、\n\n**「知識を文書化するな💢 知識を実行可能にせよ💢」**\n\nが、ソフトウェア開発の方法論にとどまらず、文明全体の知識流通の原理になり得る。\n\nソフトウェア産業が成長するのではなく、あらゆる産業がソフトウェア産業になる。\n\nそして、独立した産業としてのソフトウェア産業は、むしろ縮小するのかもしれません。<MemoryCite />"
+     ]
+    },
+    "status": "finished_successfully",
+    "end_turn": true,
+    "weight": 1,
+    "metadata": {
+     "finish_details": {
+      "type": "stop",
+      "stop_tokens": [
+       200002
+      ]
+     },
+     "is_complete": true,
+     "citations": [],
+     "content_references": [],
+     "model_dil_v2": {
+      "code": "function __dilSafe(evaluate,failureValue){try{return evaluate()}catch{return failureValue}}\n\nDIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"]),__dil.jsx(\"text\",null,__dilConstants[\"1\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"2\"])),__dil.jsx(\"table\",null,__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",{\"header\":true},__dil.jsx(\"text\",null,__dilConstants[\"3\"])),__dil.jsx(\"table-cell\",{\"header\":true},__dil.jsx(\"text\",null,__dilConstants[\"4\"])),__dil.jsx(\"table-cell\",{\"header\":true},__dil.jsx(\"text\",null,__dilConstants[\"5\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"6\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"7\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"8\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"9\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"10\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"11\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"12\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"13\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"14\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"15\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"16\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"17\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"18\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"19\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"20\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"21\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"22\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"23\"])))),__dil.jsx(\"text\",null,__dilConstants[\"24\"]),__dil.jsx(\"title\",{\"size\":\"lg\"},__dilConstants[\"25\"]),__dil.jsx(\"box\",{\"border\":true,\"radius\":\"lg\",\"padding\":3,\"gap\":3},__dil.jsx(\"caption\",null,__dilConstants[\"26\"]),__dil.jsx(\"box\",{\"align\":\"center\",\"gap\":1},__dil.jsx(\"box\",{\"border\":true,\"radius\":\"md\",\"padding\":2,\"width\":\"210px\",\"align\":\"center\"},__dilConstants[\"27\"]),__dil.jsx(\"icon\",{\"name\":\"arrow-down\",\"color\":\"secondary\"}),__dil.jsx(\"caption\",null,__dilConstants[\"28\"]),__dil.jsx(\"box\",{\"border\":true,\"radius\":\"md\",\"padding\":2,\"width\":\"210px\",\"align\":\"center\"},__dilConstants[\"29\"]),__dil.jsx(\"icon\",{\"name\":\"arrow-down\",\"color\":\"secondary\"}),__dil.jsx(\"caption\",null,__dilConstants[\"30\"]),__dil.jsx(\"box\",{\"border\":true,\"radius\":\"md\",\"padding\":2,\"width\":\"210px\",\"align\":\"center\"},__dilConstants[\"31\"]),__dil.jsx(\"icon\",{\"name\":\"arrow-down\",\"color\":\"secondary\"}),__dil.jsx(\"caption\",null,__dilConstants[\"32\"]),__dil.jsx(\"box\",{\"border\":true,\"radius\":\"md\",\"padding\":2,\"width\":\"210px\",\"align\":\"center\"},__dilConstants[\"33\"]),__dil.jsx(\"icon\",{\"name\":\"arrow-down\",\"color\":\"secondary\"}),__dil.jsx(\"box\",{\"background\":\"surface-secondary\",\"radius\":\"md\",\"padding\":2,\"width\":\"210px\",\"align\":\"center\"},__dilConstants[\"34\"])),__dil.jsx(\"divider\",null),__dil.jsx(\"caption\",null,__dilConstants[\"35\"]),__dil.jsx(\"box\",{\"align\":\"center\",\"gap\":1},__dil.jsx(\"box\",{\"border\":true,\"radius\":\"md\",\"padding\":2,\"width\":\"210px\",\"align\":\"center\"},__dilConstants[\"36\"]),__dil.jsx(\"icon\",{\"name\":\"arrow-down\",\"color\":\"secondary\"}),__dil.jsx(\"box\",{\"border\":true,\"radius\":\"md\",\"padding\":2,\"width\":\"210px\",\"align\":\"center\"},__dilConstants[\"37\"]),__dil.jsx(\"icon\",{\"name\":\"arrow-down\",\"color\":\"secondary\"}),__dil.jsx(\"box\",{\"background\":\"surface\",\"border\":__dilConstants[\"38\"],\"radius\":\"md\",\"padding\":2,\"width\":\"210px\",\"align\":\"center\"},__dilConstants[\"39\"]))),__dil.jsx(\"text\",null,__dilConstants[\"40\"]),__dil.jsx(\"text\",null,__dilConstants[\"41\"]),__dil.jsx(\"title\",{\"size\":\"lg\"},__dilConstants[\"42\"]),__dil.jsx(\"text\",null,__dilConstants[\"43\"]),__dil.jsx(\"text\",null,__dilConstants[\"44\"]),__dil.jsx(\"text\",null,__dilConstants[\"45\"]),__dil.jsx(\"text\",null,__dilConstants[\"46\"]),__dil.jsx(\"text\",null,__dilConstants[\"47\"]),__dil.jsx(\"text\",null,__dilConstants[\"48\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"49\"])),__dil.jsx(\"text\",null,__dilConstants[\"50\"]),__dil.jsx(\"text\",null,__dilConstants[\"51\"]),__dil.jsx(\"text\",null,__dilConstants[\"52\"]),__dilSafe(()=>(__dil.jsx(MemoryCite,{\"__resolutionId\":__dilConstants[\"53\"]})),null));},{\"key\":\"body:0\"}));",
+      "constants": {
+       "0": "そうか。私はまだ「ソフトウェアを作る人」と「ソフトウェアを使う人」が別であるという暗黙の前提に囚われていました。",
+       "1": "重要なのは、ソフトウェアの規模でも、信頼性の要求水準でもない。",
+       "2": "対象世界についての知識を持っているのは誰か。",
+       "3": "分野",
+       "4": "従来の開発主体",
+       "5": "今後の開発主体",
+       "6": "医療",
+       "7": "医療システム開発会社",
+       "8": "医師・看護師・医療研究者",
+       "9": "決済",
+       "10": "金融システム開発会社",
+       "11": "金融・決済の専門家",
+       "12": "通信",
+       "13": "通信ソフトウェア開発会社",
+       "14": "通信技術者",
+       "15": "会計",
+       "16": "会計ソフト開発会社",
+       "17": "会計士・税理士",
+       "18": "教育",
+       "19": "教育ソフト開発会社",
+       "20": "教師",
+       "21": "農業",
+       "22": "農業IT企業",
+       "23": "農家",
+       "24": "もちろん、安全性の検証や法令への適合、相互運用性の確保という仕事は残ります。しかし、それをプログラミングの専門家が担わなければならない必然性はありません。",
+       "25": "知識の伝言ゲームがなくなる",
+       "26": "従来",
+       "27": "対象世界の専門家",
+       "28": "自然言語による説明",
+       "29": "システムアナリスト",
+       "30": "要求仕様書",
+       "31": "システム設計者",
+       "32": "設計書",
+       "33": "プログラマー",
+       "34": "実行可能な知識",
+       "35": "今後",
+       "36": "対象世界の専門家",
+       "37": "AI",
+       "38": {
+        "size": 1,
+        "color": "#16a34a"
+       },
+       "39": "実行可能な知識",
+       "40": "従来は、対象世界についての知識と、コンピューターを動かすための知識が、別々の人間の脳に格納されていた。そのために巨大な分業体制が必要だった。",
+       "41": "後者をAIが担えるようになると、分業の必然性そのものが失われていく。",
+       "42": "ソフトウェア産業が各産業に溶け込む",
+       "43": "かつて読み書きが特殊技能だった時代には、代書屋という職業が成立していました。",
+       "44": "しかし、読み書きが一般化した結果、文章を書くことは独立した産業であるよりも、あらゆる産業の日常的な活動になりました。",
+       "45": "プログラミングにも同じことが起きるのではないでしょうか。",
+       "46": "しかも、専門家が自分の知識を実行可能な形にして配布するようになると、論文や教科書に加えて、実行可能な知識そのものが流通するようになる。",
+       "47": "医師が医学知識をプログラムとして配布する。\n経済学者が経済モデルをプログラムとして配布する。\n法律家が法解釈をプログラムとして配布する。",
+       "48": "以前の主張、",
+       "49": "「知識を文書化するな💢 知識を実行可能にせよ💢」",
+       "50": "が、ソフトウェア開発の方法論にとどまらず、文明全体の知識流通の原理になり得る。",
+       "51": "ソフトウェア産業が成長するのではなく、あらゆる産業がソフトウェア産業になる。",
+       "52": "そして、独立した産業としてのソフトウェア産業は、むしろ縮小するのかもしれません。",
+       "53": "e2f5a823-3f3e-5ad8-bd5e-aa4dbc8e182a"
+      },
+      "fallbackMarkdown": "そうか。私はまだ「ソフトウェアを作る人」と「ソフトウェアを使う人」が別であるという暗黙の前提に囚われていました。\n\n重要なのは、ソフトウェアの規模でも、信頼性の要求水準でもない。\n\n**対象世界についての知識を持っているのは誰か。**\n\n| 分野 | 従来の開発主体 | 今後の開発主体 |\n|--------|--------|--------|\n| 医療 | 医療システム開発会社 | 医師・看護師・医療研究者 |\n| 決済 | 金融システム開発会社 | 金融・決済の専門家 |\n| 通信 | 通信ソフトウェア開発会社 | 通信技術者 |\n| 会計 | 会計ソフト開発会社 | 会計士・税理士 |\n| 教育 | 教育ソフト開発会社 | 教師 |\n| 農業 | 農業IT企業 | 農家 |\n\nもちろん、安全性の検証や法令への適合、相互運用性の確保という仕事は残ります。しかし、それをプログラミングの専門家が担わなければならない必然性はありません。\n\n## 知識の伝言ゲームがなくなる\n\n従来\n\n対象世界の専門家\n\n自然言語による説明\n\nシステムアナリスト\n\n要求仕様書\n\nシステム設計者\n\n設計書\n\nプログラマー\n\n実行可能な知識\n\n---\n\n今後\n\n対象世界の専門家\n\nAI\n\n実行可能な知識\n\n従来は、対象世界についての知識と、コンピューターを動かすための知識が、別々の人間の脳に格納されていた。そのために巨大な分業体制が必要だった。\n\n後者をAIが担えるようになると、分業の必然性そのものが失われていく。\n\n## ソフトウェア産業が各産業に溶け込む\n\nかつて読み書きが特殊技能だった時代には、代書屋という職業が成立していました。\n\nしかし、読み書きが一般化した結果、文章を書くことは独立した産業であるよりも、あらゆる産業の日常的な活動になりました。\n\nプログラミングにも同じことが起きるのではないでしょうか。\n\nしかも、専門家が自分の知識を実行可能な形にして配布するようになると、論文や教科書に加えて、実行可能な知識そのものが流通するようになる。\n\n医師が医学知識をプログラムとして配布する。\n経済学者が経済モデルをプログラムとして配布する。\n法律家が法解釈をプログラムとして配布する。\n\n以前の主張、\n\n**「知識を文書化するな💢 知識を実行可能にせよ💢」**\n\nが、ソフトウェア開発の方法論にとどまらず、文明全体の知識流通の原理になり得る。\n\nソフトウェア産業が成長するのではなく、あらゆる産業がソフトウェア産業になる。\n\nそして、独立した産業としてのソフトウェア産業は、むしろ縮小するのかもしれません。",
+      "fallbackMarkdownVersion": 1,
+      "requiredComponents": [
+       "MemoryCite"
+      ],
+      "appData": {
+       "opGenui": {
+        "componentResults": {
+         "e2f5a823-3f3e-5ad8-bd5e-aa4dbc8e182a": {
+          "status": "resolved",
+          "state": {},
+          "hide_widget_feedback": true,
+          "componentName": "MemoryCite"
+         }
+        },
+        "interactionSurface": "mainline",
+        "modelDataBindings": {}
+       }
+      }
+     },
+     "view_state": {},
+     "genui_components": [
+      {
+       "type": "memory_cite",
+       "tree_range": [
+        79,
+        80
+       ],
+       "start_index": 2292,
+       "end_index": 2306,
+       "component_resolution_id": "e2f5a823-3f3e-5ad8-bd5e-aa4dbc8e182a"
+      }
+     ],
+     "resolved_model_slug": "gpt-6-2-instant",
+     "search_result_groups": [],
+     "cot_version": "v5",
+     "conversation_followup_suggestions_eligible": true,
+     "request_id": "45ee3f6e-15bc-4b20-a9e8-be421f5ee23e",
+     "message_type": "next",
+     "turn_exchange_id": "21403713-f515-4434-a605-683ef6e7bf72",
+     "working_turn_id": "21403713-f515-4434-a605-683ef6e7bf72",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "can_save": true,
+     "parent_id": "d99ea5ea-8e97-4c22-bdef-2b38361dbcab",
+     "turn_id": "766a07ee-72c0-4c09-a61f-b7ee7fb88299",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d"
+    },
+    "recipient": "all",
+    "channel": "final"
+   },
+   "parent": "d99ea5ea-8e97-4c22-bdef-2b38361dbcab",
+   "children": [
+    "787d3349-93bc-4633-9abf-d64f30bd0e11"
+   ]
+  },
+  {
+   "id": "787d3349-93bc-4633-9abf-d64f30bd0e11",
+   "message": {
+    "id": "787d3349-93bc-4633-9abf-d64f30bd0e11",
+    "author": {
+     "role": "user",
+     "metadata": {}
+    },
+    "create_time": 1796317712.919,
+    "update_time": 1796317728.551971,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      "目的は自分の専門分野だが手段がそうでない場合、例えば、医療目的のプログラムにある種のセンサーが必要な場合。\nそういう場合は、センサーAPIサービスを買えばいい。"
+     ]
+    },
+    "status": "finished_successfully",
+    "weight": 1,
+    "metadata": {
+     "turn_id": "091da0ba-cea6-5542-b31f-ec6553d7a59c",
+     "request_id": "c9dbf82b-a0f7-4d15-89ec-29ceaba3dedf",
+     "message_source": null,
+     "turn_exchange_id": "367c321e-7081-4aa7-95ad-631f6915e67c",
+     "working_turn_id": "367c321e-7081-4aa7-95ad-631f6915e67c",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "3cf1d458-e299-4afb-a8d1-ebc3f82d1090",
+   "children": [
+    "4c36a84c-eab8-41bb-a4ee-f0ab6a6c1e14"
+   ]
+  },
+  {
+   "id": "4c36a84c-eab8-41bb-a4ee-f0ab6a6c1e14",
+   "message": {
+    "id": "4c36a84c-eab8-41bb-a4ee-f0ab6a6c1e14",
+    "author": {
+     "role": "system",
+     "metadata": {}
+    },
+    "create_time": 1796317712.321305,
+    "update_time": 1796317712.321305,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      ""
+     ]
+    },
+    "status": "finished_successfully",
+    "weight": 1,
+    "metadata": {
+     "is_visually_hidden_from_conversation": true,
+     "turn_id": "091da0ba-cea6-5542-b31f-ec6553d7a59c",
+     "resolved_model_slug": "gpt-6-2-instant",
+     "cot_version": "v5",
+     "request_id": "c9dbf82b-a0f7-4d15-89ec-29ceaba3dedf",
+     "message_type": "next",
+     "turn_exchange_id": "367c321e-7081-4aa7-95ad-631f6915e67c",
+     "working_turn_id": "367c321e-7081-4aa7-95ad-631f6915e67c",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "parent_id": "787d3349-93bc-4633-9abf-d64f30bd0e11",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "787d3349-93bc-4633-9abf-d64f30bd0e11",
+   "children": [
+    "7309b610-7603-4047-a6c9-5230df018e09"
+   ]
+  },
+  {
+   "id": "7309b610-7603-4047-a6c9-5230df018e09",
+   "message": {
+    "id": "7309b610-7603-4047-a6c9-5230df018e09",
+    "author": {
+     "role": "assistant",
+     "metadata": {}
+    },
+    "create_time": 1796317712.86337,
+    "update_time": 1796317728.553463,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      "そうですね。分業がなくなるのではない。**分業の境界が変わる。**\n\n従来は「目的を知っている人」と「プログラムを書ける人」の間に分業があった。\n\n今後は、異なる専門分野の間に分業が成立する。\n\n<card gap={3}>\n  <caption>従来：工程による分業</caption>\n  <svg viewBox=\"0 0 340 66\" width=\"100%\">\n    {#each [\"医療専門家\",\"要件定義者\",\"設計者\",\"実装者\"] as t,i}\n      <rect x={i*87+1} y=\"8\" width=\"77\" height=\"43\" rx=\"5\" fill=\"#888888\" fillOpacity=\".1\" stroke=\"#888888\"/>\n      <text x={i*87+39.5} y=\"34\" fontSize=\"11\" fill=\"currentColor\" textAnchor=\"middle\">{t}</text>\n      {#if i<3}<path d={`M${i*87+79} 29 h8 l-4 -4 m4 4 l-4 4`} fill=\"none\" stroke=\"currentColor\"/>{/if}\n    {/each}\n  </svg>\n  <divider/>\n  <caption>今後：専門知識による分業</caption>\n  <svg viewBox=\"0 0 340 216\" width=\"100%\">\n    <rect x=\"89\" y=\"5\" width=\"162\" height=\"38\" rx=\"6\" fill=\"#888888\" fillOpacity=\".1\" stroke=\"#888888\"/>\n    <text x=\"170\" y=\"28\" textAnchor=\"middle\" fontSize=\"13\" fill=\"currentColor\">医療専門家 ＋ AI</text>\n    <path d=\"M170 43 V66\" stroke=\"currentColor\"/>\n    <rect x=\"89\" y=\"66\" width=\"162\" height=\"42\" rx=\"6\" fill=\"#16a34a\" fillOpacity=\".1\" stroke=\"#16a34a\"/>\n    <text x=\"170\" y=\"91\" textAnchor=\"middle\" fontSize=\"13\" fill=\"currentColor\">医療プログラム</text>\n    <path d=\"M170 108 V130 H56 V150 M170 130 V150 M170 130 H284 V150\" stroke=\"currentColor\" fill=\"none\"/>\n    {#each [\"センサーAPI\",\"通信API\",\"決済API\"] as t,i}\n      <rect x={i*114+3} y=\"150\" width=\"106\" height=\"32\" rx=\"5\" fill=\"#888888\" fillOpacity=\".1\" stroke=\"#888888\"/>\n      <text x={i*114+56} y=\"170\" textAnchor=\"middle\" fontSize=\"12\" fill=\"currentColor\">{t}</text>\n    {/each}\n    {#each [\"センサー専門家\",\"通信専門家\",\"決済専門家\"] as t,i}\n      <text x={i*114+56} y=\"201\" textAnchor=\"middle\" fontSize=\"11\" fill=\"currentColor\">{t}</text>\n    {/each}\n  </svg>\n</card>\n\nそしてセンサー専門家も、AIを使ってセンサーAPIサービスを作ればいい。\n\n医療専門家はセンサーの原理を知らなくてもよい。\nセンサー専門家は医学を知らなくてもよい。\n両者とも、プログラミングの専門家である必要はない。\n\nただし、医療専門家には、そのセンサーの測定精度や適用限界が医療目的に適合するかを判断する責務がある。\n\n## ソフトウェア市場から専門能力市場へ\n\n売買されるものが変わります。\n\n| 従来の商品 | 今後の商品 |\n|---|---|\n| センサー制御ソフト | 測定値を取得する能力 |\n| 画像処理ソフト | 画像から情報を抽出する能力 |\n| 翻訳ソフト | 翻訳する能力 |\n| 決済ソフト | 決済する能力 |\n| 会計ソフト | 会計処理する能力 |\n\n専門家は、自分の専門能力をAPIという形で市場に供給する。\n\n別の専門家は、それらを購入・合成して、自分の専門能力をさらに高度化する。そして、それをまた市場に供給する。\n\nこの構造は再帰的です。\n\n分散・自律・再帰・並列。\n\nまたしてもDARPになった（笑）。\n\nしかも、この世界ではAPIのクライアントは主としてAIですから、GUIも人間向けの操作マニュアルも原則として必要ない。\n\n必要なのは、何を入力すると何が出力されるか、その品質、制約、料金です。\n\n**ソフトウェア産業が消滅するというより、あらゆる専門知識が実行可能なサービスとして流通する市場に解体・再編される。**\n\n「解き相」の具体的な産業構造が見えてきましたね。"
+     ]
+    },
+    "status": "finished_successfully",
+    "end_turn": true,
+    "weight": 1,
+    "metadata": {
+     "finish_details": {
+      "type": "stop",
+      "stop_tokens": [
+       200002
+      ]
+     },
+     "is_complete": true,
+     "citations": [],
+     "content_references": [],
+     "model_dil_v2": {
+      "code": "function __dilSafe(evaluate,failureValue){try{return evaluate()}catch{return failureValue}}\n\nDIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"],__dil.jsx(\"bold\",null,__dilConstants[\"1\"])),__dil.jsx(\"text\",null,__dilConstants[\"2\"]),__dil.jsx(\"text\",null,__dilConstants[\"3\"]),__dil.jsx(\"card\",{\"gap\":3},__dil.jsx(\"caption\",null,__dilConstants[\"4\"]),__dil.jsx(\"svg\",{\"viewBox\":__dilConstants[\"5\"],\"width\":__dilConstants[\"6\"]},__dilSafe(()=>(([\"医療専門家\",\"要件定義者\",\"設計者\",\"実装者\"]).map((t,i)=>__dilSafe(()=>(__dil.jsx(__dil.Fragment,null,__dilSafe(()=>(__dil.jsx(\"rect\",{\"x\":i*87+1,\"y\":__dilConstants[\"7\"],\"width\":__dilConstants[\"8\"],\"height\":__dilConstants[\"9\"],\"rx\":__dilConstants[\"10\"],\"fill\":__dilConstants[\"11\"],\"fillOpacity\":__dilConstants[\"12\"],\"stroke\":__dilConstants[\"13\"]})),null),__dilSafe(()=>(__dil.jsx(\"text\",{\"x\":i*87+39.5,\"y\":__dilConstants[\"14\"],\"fontSize\":__dilConstants[\"15\"],\"fill\":__dilConstants[\"16\"],\"textAnchor\":__dilConstants[\"17\"]},t)),null),(__dilSafe(()=>(i<3),false))?__dilSafe(()=>(__dil.jsx(\"path\",{\"d\":`M${i*87+79} 29 h8 l-4 -4 m4 4 l-4 4`,\"fill\":__dilConstants[\"18\"],\"stroke\":__dilConstants[\"19\"]})),null):null)),null))),[])),__dil.jsx(\"divider\",null),__dil.jsx(\"caption\",null,__dilConstants[\"20\"]),__dil.jsx(\"svg\",{\"viewBox\":__dilConstants[\"21\"],\"width\":__dilConstants[\"22\"]},__dil.jsx(\"rect\",{\"x\":__dilConstants[\"23\"],\"y\":__dilConstants[\"24\"],\"width\":__dilConstants[\"25\"],\"height\":__dilConstants[\"26\"],\"rx\":__dilConstants[\"27\"],\"fill\":__dilConstants[\"28\"],\"fillOpacity\":__dilConstants[\"29\"],\"stroke\":__dilConstants[\"30\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"31\"],\"y\":__dilConstants[\"32\"],\"textAnchor\":__dilConstants[\"33\"],\"fontSize\":__dilConstants[\"34\"],\"fill\":__dilConstants[\"35\"]},__dilConstants[\"36\"]),__dil.jsx(\"path\",{\"d\":__dilConstants[\"37\"],\"stroke\":__dilConstants[\"38\"]}),__dil.jsx(\"rect\",{\"x\":__dilConstants[\"39\"],\"y\":__dilConstants[\"40\"],\"width\":__dilConstants[\"41\"],\"height\":__dilConstants[\"42\"],\"rx\":__dilConstants[\"43\"],\"fill\":__dilConstants[\"44\"],\"fillOpacity\":__dilConstants[\"45\"],\"stroke\":__dilConstants[\"46\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"47\"],\"y\":__dilConstants[\"48\"],\"textAnchor\":__dilConstants[\"49\"],\"fontSize\":__dilConstants[\"50\"],\"fill\":__dilConstants[\"51\"]},__dilConstants[\"52\"]),__dil.jsx(\"path\",{\"d\":__dilConstants[\"53\"],\"stroke\":__dilConstants[\"54\"],\"fill\":__dilConstants[\"55\"]}),__dilSafe(()=>(([\"センサーAPI\",\"通信API\",\"決済API\"]).map((t,i)=>__dilSafe(()=>(__dil.jsx(__dil.Fragment,null,__dilSafe(()=>(__dil.jsx(\"rect\",{\"x\":i*114+3,\"y\":__dilConstants[\"56\"],\"width\":__dilConstants[\"57\"],\"height\":__dilConstants[\"58\"],\"rx\":__dilConstants[\"59\"],\"fill\":__dilConstants[\"60\"],\"fillOpacity\":__dilConstants[\"61\"],\"stroke\":__dilConstants[\"62\"]})),null),__dilSafe(()=>(__dil.jsx(\"text\",{\"x\":i*114+56,\"y\":__dilConstants[\"63\"],\"textAnchor\":__dilConstants[\"64\"],\"fontSize\":__dilConstants[\"65\"],\"fill\":__dilConstants[\"66\"]},t)),null))),null))),[]),__dilSafe(()=>(([\"センサー専門家\",\"通信専門家\",\"決済専門家\"]).map((t,i)=>__dilSafe(()=>(__dilSafe(()=>(__dil.jsx(\"text\",{\"x\":i*114+56,\"y\":__dilConstants[\"67\"],\"textAnchor\":__dilConstants[\"68\"],\"fontSize\":__dilConstants[\"69\"],\"fill\":__dilConstants[\"70\"]},t)),null)),null))),[]))),__dil.jsx(\"text\",null,__dilConstants[\"71\"]),__dil.jsx(\"text\",null,__dilConstants[\"72\"]),__dil.jsx(\"text\",null,__dilConstants[\"73\"]),__dil.jsx(\"title\",{\"size\":\"lg\"},__dilConstants[\"74\"]),__dil.jsx(\"text\",null,__dilConstants[\"75\"]),__dil.jsx(\"table\",null,__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",{\"header\":true},__dil.jsx(\"text\",null,__dilConstants[\"76\"])),__dil.jsx(\"table-cell\",{\"header\":true},__dil.jsx(\"text\",null,__dilConstants[\"77\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"78\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"79\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"80\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"81\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"82\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"83\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"84\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"85\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"86\"])),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"87\"])))),__dil.jsx(\"text\",null,__dilConstants[\"88\"]),__dil.jsx(\"text\",null,__dilConstants[\"89\"]),__dil.jsx(\"text\",null,__dilConstants[\"90\"]),__dil.jsx(\"text\",null,__dilConstants[\"91\"]),__dil.jsx(\"text\",null,__dilConstants[\"92\"]),__dil.jsx(\"text\",null,__dilConstants[\"93\"]),__dil.jsx(\"text\",null,__dilConstants[\"94\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"95\"])),__dil.jsx(\"text\",null,__dilConstants[\"96\"]));},{\"key\":\"body:0\"}));",
+      "constants": {
+       "0": "そうですね。分業がなくなるのではない。",
+       "1": "分業の境界が変わる。",
+       "2": "従来は「目的を知っている人」と「プログラムを書ける人」の間に分業があった。",
+       "3": "今後は、異なる専門分野の間に分業が成立する。",
+       "4": "従来：工程による分業",
+       "5": "0 0 340 66",
+       "6": "100%",
+       "7": "8",
+       "8": "77",
+       "9": "43",
+       "10": "5",
+       "11": "#888888",
+       "12": ".1",
+       "13": "#888888",
+       "14": "34",
+       "15": "11",
+       "16": "currentColor",
+       "17": "middle",
+       "18": "none",
+       "19": "currentColor",
+       "20": "今後：専門知識による分業",
+       "21": "0 0 340 216",
+       "22": "100%",
+       "23": "89",
+       "24": "5",
+       "25": "162",
+       "26": "38",
+       "27": "6",
+       "28": "#888888",
+       "29": ".1",
+       "30": "#888888",
+       "31": "170",
+       "32": "28",
+       "33": "middle",
+       "34": "13",
+       "35": "currentColor",
+       "36": "医療専門家 ＋ AI",
+       "37": "M170 43 V66",
+       "38": "currentColor",
+       "39": "89",
+       "40": "66",
+       "41": "162",
+       "42": "42",
+       "43": "6",
+       "44": "#16a34a",
+       "45": ".1",
+       "46": "#16a34a",
+       "47": "170",
+       "48": "91",
+       "49": "middle",
+       "50": "13",
+       "51": "currentColor",
+       "52": "医療プログラム",
+       "53": "M170 108 V130 H56 V150 M170 130 V150 M170 130 H284 V150",
+       "54": "currentColor",
+       "55": "none",
+       "56": "150",
+       "57": "106",
+       "58": "32",
+       "59": "5",
+       "60": "#888888",
+       "61": ".1",
+       "62": "#888888",
+       "63": "170",
+       "64": "middle",
+       "65": "12",
+       "66": "currentColor",
+       "67": "201",
+       "68": "middle",
+       "69": "11",
+       "70": "currentColor",
+       "71": "そしてセンサー専門家も、AIを使ってセンサーAPIサービスを作ればいい。",
+       "72": "医療専門家はセンサーの原理を知らなくてもよい。\nセンサー専門家は医学を知らなくてもよい。\n両者とも、プログラミングの専門家である必要はない。",
+       "73": "ただし、医療専門家には、そのセンサーの測定精度や適用限界が医療目的に適合するかを判断する責務がある。",
+       "74": "ソフトウェア市場から専門能力市場へ",
+       "75": "売買されるものが変わります。",
+       "76": "従来の商品",
+       "77": "今後の商品",
+       "78": "センサー制御ソフト",
+       "79": "測定値を取得する能力",
+       "80": "画像処理ソフト",
+       "81": "画像から情報を抽出する能力",
+       "82": "翻訳ソフト",
+       "83": "翻訳する能力",
+       "84": "決済ソフト",
+       "85": "決済する能力",
+       "86": "会計ソフト",
+       "87": "会計処理する能力",
+       "88": "専門家は、自分の専門能力をAPIという形で市場に供給する。",
+       "89": "別の専門家は、それらを購入・合成して、自分の専門能力をさらに高度化する。そして、それをまた市場に供給する。",
+       "90": "この構造は再帰的です。",
+       "91": "分散・自律・再帰・並列。",
+       "92": "またしてもDARPになった（笑）。",
+       "93": "しかも、この世界ではAPIのクライアントは主としてAIですから、GUIも人間向けの操作マニュアルも原則として必要ない。",
+       "94": "必要なのは、何を入力すると何が出力されるか、その品質、制約、料金です。",
+       "95": "ソフトウェア産業が消滅するというより、あらゆる専門知識が実行可能なサービスとして流通する市場に解体・再編される。",
+       "96": "「解き相」の具体的な産業構造が見えてきましたね。"
+      },
+      "fallbackMarkdown": "そうですね。分業がなくなるのではない。**分業の境界が変わる。**\n\n従来は「目的を知っている人」と「プログラムを書ける人」の間に分業があった。\n\n今後は、異なる専門分野の間に分業が成立する。\n\n従来：工程による分業\n\n---\n\n今後：専門知識による分業\n\nそしてセンサー専門家も、AIを使ってセンサーAPIサービスを作ればいい。\n\n医療専門家はセンサーの原理を知らなくてもよい。\nセンサー専門家は医学を知らなくてもよい。\n両者とも、プログラミングの専門家である必要はない。\n\nただし、医療専門家には、そのセンサーの測定精度や適用限界が医療目的に適合するかを判断する責務がある。\n\n## ソフトウェア市場から専門能力市場へ\n\n売買されるものが変わります。\n\n| 従来の商品 | 今後の商品 |\n|--------|--------|\n| センサー制御ソフト | 測定値を取得する能力 |\n| 画像処理ソフト | 画像から情報を抽出する能力 |\n| 翻訳ソフト | 翻訳する能力 |\n| 決済ソフト | 決済する能力 |\n| 会計ソフト | 会計処理する能力 |\n\n専門家は、自分の専門能力をAPIという形で市場に供給する。\n\n別の専門家は、それらを購入・合成して、自分の専門能力をさらに高度化する。そして、それをまた市場に供給する。\n\nこの構造は再帰的です。\n\n分散・自律・再帰・並列。\n\nまたしてもDARPになった（笑）。\n\nしかも、この世界ではAPIのクライアントは主としてAIですから、GUIも人間向けの操作マニュアルも原則として必要ない。\n\n必要なのは、何を入力すると何が出力されるか、その品質、制約、料金です。\n\n**ソフトウェア産業が消滅するというより、あらゆる専門知識が実行可能なサービスとして流通する市場に解体・再編される。**\n\n「解き相」の具体的な産業構造が見えてきましたね。",
+      "fallbackMarkdownVersion": 1,
+      "appData": {
+       "opGenui": {
+        "componentResults": {},
+        "interactionSurface": "mainline",
+        "modelDataBindings": {}
+       }
+      }
+     },
+     "view_state": {},
+     "resolved_model_slug": "gpt-6-2-instant",
+     "search_result_groups": [],
+     "cot_version": "v5",
+     "conversation_followup_suggestions_eligible": true,
+     "request_id": "c9dbf82b-a0f7-4d15-89ec-29ceaba3dedf",
+     "message_type": "next",
+     "turn_exchange_id": "367c321e-7081-4aa7-95ad-631f6915e67c",
+     "working_turn_id": "367c321e-7081-4aa7-95ad-631f6915e67c",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "can_save": true,
+     "parent_id": "4c36a84c-eab8-41bb-a4ee-f0ab6a6c1e14",
+     "turn_id": "635f6ab3-5ab4-4034-9eb5-02a499200dc7",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d"
+    },
+    "recipient": "all",
+    "channel": "final"
+   },
+   "parent": "4c36a84c-eab8-41bb-a4ee-f0ab6a6c1e14",
+   "children": [
+    "70dfeb66-cfc0-4d39-a0b4-0e940de97a0f"
+   ]
+  },
+  {
+   "id": "70dfeb66-cfc0-4d39-a0b4-0e940de97a0f",
+   "message": {
+    "id": "70dfeb66-cfc0-4d39-a0b4-0e940de97a0f",
+    "author": {
+     "role": "user",
+     "metadata": {}
+    },
+    "create_time": 1796318059.934,
+    "update_time": 1796318073.361844,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      "Q: でも、センサーはうちの病院の中にあるんですが。\nA: システムの物理的構造と論理的構造は、本来、無関係です。"
+     ]
+    },
+    "status": "finished_successfully",
+    "weight": 1,
+    "metadata": {
+     "turn_id": "bc8383d5-b263-51c0-ab44-46839622eeae",
+     "request_id": "be7eba83-fa15-48b3-8c5b-05b58932665b",
+     "message_source": null,
+     "turn_exchange_id": "f9fa37b8-023c-4b3e-b675-1421932fa687",
+     "working_turn_id": "f9fa37b8-023c-4b3e-b675-1421932fa687",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "7309b610-7603-4047-a6c9-5230df018e09",
+   "children": [
+    "f1fb2ef3-180d-41b4-bf2e-7c268bae11d8"
+   ]
+  },
+  {
+   "id": "f1fb2ef3-180d-41b4-bf2e-7c268bae11d8",
+   "message": {
+    "id": "f1fb2ef3-180d-41b4-bf2e-7c268bae11d8",
+    "author": {
+     "role": "system",
+     "metadata": {}
+    },
+    "create_time": 1796318059.013931,
+    "update_time": 1796318059.013931,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      ""
+     ]
+    },
+    "status": "finished_successfully",
+    "weight": 1,
+    "metadata": {
+     "is_visually_hidden_from_conversation": true,
+     "turn_id": "bc8383d5-b263-51c0-ab44-46839622eeae",
+     "resolved_model_slug": "gpt-6-2-instant",
+     "cot_version": "v5",
+     "request_id": "be7eba83-fa15-48b3-8c5b-05b58932665b",
+     "message_type": "next",
+     "turn_exchange_id": "f9fa37b8-023c-4b3e-b675-1421932fa687",
+     "working_turn_id": "f9fa37b8-023c-4b3e-b675-1421932fa687",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "parent_id": "70dfeb66-cfc0-4d39-a0b4-0e940de97a0f",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d",
+     "can_save": false
+    },
+    "recipient": "all"
+   },
+   "parent": "70dfeb66-cfc0-4d39-a0b4-0e940de97a0f",
+   "children": [
+    "69b9f656-e432-4245-b9e7-7261ce24b0fd"
+   ]
+  },
+  {
+   "id": "69b9f656-e432-4245-b9e7-7261ce24b0fd",
+   "message": {
+    "id": "69b9f656-e432-4245-b9e7-7261ce24b0fd",
+    "author": {
+     "role": "assistant",
+     "metadata": {}
+    },
+    "create_time": 1796318059.747398,
+    "update_time": 1796318073.362431,
+    "content": {
+     "content_type": "text",
+     "parts": [
+      "そう。APIサービスという言葉から、インターネットの向こう側にあるサーバーを連想すること自体が、既存の実装形態に囚われていますね。\n\n**APIは論理的な責務の境界であって、物理的な配置の境界ではない。**\n\n<card gap={3}>\n  <caption>論理構造</caption>\n  <svg viewBox=\"0 0 320 65\" width=\"100%\">\n    <rect x=\"5\" y=\"5\" width=\"125\" height=\"48\" rx=\"5\" stroke=\"currentColor\" fill=\"none\"/>\n    <text x=\"67\" y=\"33\" fontSize=\"12\" textAnchor=\"middle\" fill=\"currentColor\">医療プログラム</text>\n    <path d=\"M130 29 H188 l-6 -5 m6 5 l-6 5\" stroke=\"currentColor\" fill=\"none\"/>\n    <text x=\"159\" y=\"21\" fontSize=\"10\" textAnchor=\"middle\" fill=\"currentColor\">API</text>\n    <rect x=\"190\" y=\"5\" width=\"125\" height=\"48\" rx=\"5\" stroke=\"currentColor\" fill=\"none\"/>\n    <text x=\"252\" y=\"33\" fontSize=\"12\" textAnchor=\"middle\" fill=\"currentColor\">センサーサービス</text>\n  </svg>\n  <divider/>\n  <caption>物理構造（いずれも選択可能）</caption>\n  {#each [\"同一プロセス内\",\"同一VM内\",\"病院内の別々の機器\",\"病院内とクラウド\"] as t,i}\n    <box gap={1}>\n      <text size=\"sm\">{t}</text>\n      <svg viewBox=\"0 0 320 49\" width=\"100%\">\n        {#if i<2}\n          <rect x=\"4\" y=\"2\" width=\"312\" height=\"44\" rx=\"5\" stroke=\"#888888\" strokeDasharray=\"4 3\" fill=\"#888888\" fillOpacity=\".05\"/>\n        {:else}\n          <rect x=\"4\" y=\"2\" width=\"140\" height=\"44\" rx=\"5\" stroke=\"#888888\" strokeDasharray=\"4 3\" fill=\"#888888\" fillOpacity=\".05\"/>\n          <rect x=\"176\" y=\"2\" width=\"140\" height=\"44\" rx=\"5\" stroke=\"#888888\" strokeDasharray=\"4 3\" fill=\"#888888\" fillOpacity=\".05\"/>\n        {/if}\n        <rect x=\"15\" y=\"10\" width=\"118\" height=\"28\" rx=\"3\" fill=\"#64748b\" fillOpacity=\".17\" stroke=\"#64748b\"/>\n        <rect x=\"187\" y=\"10\" width=\"118\" height=\"28\" rx=\"3\" fill=\"#0d9488\" fillOpacity=\".13\" stroke=\"#0d9488\"/>\n        <text x=\"74\" y=\"28\" fontSize=\"11\" textAnchor=\"middle\" fill=\"currentColor\">医療</text>\n        <text x=\"246\" y=\"28\" fontSize=\"11\" textAnchor=\"middle\" fill=\"currentColor\">センサー</text>\n        <path d=\"M133 24 H187\" stroke=\"currentColor\"/>\n        <text x=\"160\" y=\"19\" fontSize=\"9\" textAnchor=\"middle\" fill=\"currentColor\">API</text>\n      </svg>\n    </box>\n  {/each}\n</card>\n\nセンサーメーカーが販売するのは、センサー本体と、その能力を利用するためのAPI実装。\n\nその実装を病院内に配置してもよい。クラウドに配置してもよい。物理的配置は、遅延・通信障害・機密性・コストなどの制約に応じて決めればよい。論理的な責務分担から物理的配置を導出する必要はない。\n\nそして、ここでは三つの構造を独立させることができます。\n\n- **論理構造**：誰が何の責務を担うか。\n- **物理構造**：どこで何を実行するか。\n- **商取引構造**：誰が誰に何の対価を支払うか。\n\nAPIの実装が病院内で動いていても、利用回数に応じてセンサーメーカーに対価を支払うという商取引は成立する。\n\n「物理モノリス・論理マイクロ」という設計思想が、個々のシステムの設計原則から、産業全体の構造原則にまで拡張されましたね。\n\n**責務の分離と、物理的な分離と、所有権の分離を混同するな💢**\n\nまた一つ、原則ができた（笑）。\n\n---\n\nIf you want, I can:\n\n- APIの物理・論理構造を説明\n- 専門家がAPIを活用する方法\n- ソフトウェア産業の将来を展望"
+     ]
+    },
+    "status": "finished_successfully",
+    "end_turn": true,
+    "weight": 1,
+    "metadata": {
+     "finish_details": {
+      "type": "stop",
+      "stop_tokens": [
+       200002
+      ]
+     },
+     "is_complete": true,
+     "citations": [],
+     "content_references": [
+      {
+       "type": "followup_a",
+       "matched_text": "APIの物理・論理構造を説明",
+       "start_idx": 2431,
+       "end_idx": 2445,
+       "alt": "APIの物理・論理構造を説明",
+       "prompt_text": "APIの物理的構造と論理的構造の違いについて、具体例を交えてさらに詳しく説明してください。",
+       "receiver_followup_intent": "tailored_continuation",
+       "receiver_followup_position": 1,
+       "receiver_followup_section_prefix": "\n\n---\n\nIf you want, I can:\n\n- ",
+       "source": "receiver_followups_tailored",
+       "receiver_followup_treatment": "tailored",
+       "receiver_followup_capability_scope": "logged_out",
+       "receiver_followup_prompt_version": "v1_language_match_short_labels_v1",
+       "receiver_followup_share_surface": "conversation_share",
+       "receiver_followup_dil_answer_code": "function __dilSafe(evaluate,failureValue){try{return evaluate()}catch{return failureValue}}\n\nDIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"1\"])),__dil.jsx(\"card\",{\"gap\":3},__dil.jsx(\"caption\",null,__dilConstants[\"2\"]),__dil.jsx(\"svg\",{\"viewBox\":__dilConstants[\"3\"],\"width\":__dilConstants[\"4\"]},__dil.jsx(\"rect\",{\"x\":__dilConstants[\"5\"],\"y\":__dilConstants[\"6\"],\"width\":__dilConstants[\"7\"],\"height\":__dilConstants[\"8\"],\"rx\":__dilConstants[\"9\"],\"stroke\":__dilConstants[\"10\"],\"fill\":__dilConstants[\"11\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"12\"],\"y\":__dilConstants[\"13\"],\"fontSize\":__dilConstants[\"14\"],\"textAnchor\":__dilConstants[\"15\"],\"fill\":__dilConstants[\"16\"]},__dilConstants[\"17\"]),__dil.jsx(\"path\",{\"d\":__dilConstants[\"18\"],\"stroke\":__dilConstants[\"19\"],\"fill\":__dilConstants[\"20\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"21\"],\"y\":__dilConstants[\"22\"],\"fontSize\":__dilConstants[\"23\"],\"textAnchor\":__dilConstants[\"24\"],\"fill\":__dilConstants[\"25\"]},__dilConstants[\"26\"]),__dil.jsx(\"rect\",{\"x\":__dilConstants[\"27\"],\"y\":__dilConstants[\"28\"],\"width\":__dilConstants[\"29\"],\"height\":__dilConstants[\"30\"],\"rx\":__dilConstants[\"31\"],\"stroke\":__dilConstants[\"32\"],\"fill\":__dilConstants[\"33\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"34\"],\"y\":__dilConstants[\"35\"],\"fontSize\":__dilConstants[\"36\"],\"textAnchor\":__dilConstants[\"37\"],\"fill\":__dilConstants[\"38\"]},__dilConstants[\"39\"])),__dil.jsx(\"divider\",null),__dil.jsx(\"caption\",null,__dilConstants[\"40\"]),__dilSafe(()=>(([\"同一プロセス内\",\"同一VM内\",\"病院内の別々の機器\",\"病院内とクラウド\"]).map((t,i)=>__dilSafe(()=>(__dil.jsx(\"box\",{\"gap\":1},__dilSafe(()=>(__dil.jsx(\"text\",{\"size\":\"sm\"},t)),null),__dil.jsx(\"svg\",{\"viewBox\":__dilConstants[\"41\"],\"width\":__dilConstants[\"42\"]},(__dilSafe(()=>(i<2),false))?__dil.jsx(\"rect\",{\"x\":__dilConstants[\"43\"],\"y\":__dilConstants[\"44\"],\"width\":__dilConstants[\"45\"],\"height\":__dilConstants[\"46\"],\"rx\":__dilConstants[\"47\"],\"stroke\":__dilConstants[\"48\"],\"strokeDasharray\":__dilConstants[\"49\"],\"fill\":__dilConstants[\"50\"],\"fillOpacity\":__dilConstants[\"51\"]}):__dil.jsx(__dil.Fragment,null,__dil.jsx(\"rect\",{\"x\":__dilConstants[\"52\"],\"y\":__dilConstants[\"53\"],\"width\":__dilConstants[\"54\"],\"height\":__dilConstants[\"55\"],\"rx\":__dilConstants[\"56\"],\"stroke\":__dilConstants[\"57\"],\"strokeDasharray\":__dilConstants[\"58\"],\"fill\":__dilConstants[\"59\"],\"fillOpacity\":__dilConstants[\"60\"]}),__dil.jsx(\"rect\",{\"x\":__dilConstants[\"61\"],\"y\":__dilConstants[\"62\"],\"width\":__dilConstants[\"63\"],\"height\":__dilConstants[\"64\"],\"rx\":__dilConstants[\"65\"],\"stroke\":__dilConstants[\"66\"],\"strokeDasharray\":__dilConstants[\"67\"],\"fill\":__dilConstants[\"68\"],\"fillOpacity\":__dilConstants[\"69\"]})),__dil.jsx(\"rect\",{\"x\":__dilConstants[\"70\"],\"y\":__dilConstants[\"71\"],\"width\":__dilConstants[\"72\"],\"height\":__dilConstants[\"73\"],\"rx\":__dilConstants[\"74\"],\"fill\":__dilConstants[\"75\"],\"fillOpacity\":__dilConstants[\"76\"],\"stroke\":__dilConstants[\"77\"]}),__dil.jsx(\"rect\",{\"x\":__dilConstants[\"78\"],\"y\":__dilConstants[\"79\"],\"width\":__dilConstants[\"80\"],\"height\":__dilConstants[\"81\"],\"rx\":__dilConstants[\"82\"],\"fill\":__dilConstants[\"83\"],\"fillOpacity\":__dilConstants[\"84\"],\"stroke\":__dilConstants[\"85\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"86\"],\"y\":__dilConstants[\"87\"],\"fontSize\":__dilConstants[\"88\"],\"textAnchor\":__dilConstants[\"89\"],\"fill\":__dilConstants[\"90\"]},__dilConstants[\"91\"]),__dil.jsx(\"text\",{\"x\":__dilConstants[\"92\"],\"y\":__dilConstants[\"93\"],\"fontSize\":__dilConstants[\"94\"],\"textAnchor\":__dilConstants[\"95\"],\"fill\":__dilConstants[\"96\"]},__dilConstants[\"97\"]),__dil.jsx(\"path\",{\"d\":__dilConstants[\"98\"],\"stroke\":__dilConstants[\"99\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"100\"],\"y\":__dilConstants[\"101\"],\"fontSize\":__dilConstants[\"102\"],\"textAnchor\":__dilConstants[\"103\"],\"fill\":__dilConstants[\"104\"]},__dilConstants[\"105\"])))),null))),[])),__dil.jsx(\"text\",null,__dilConstants[\"106\"]),__dil.jsx(\"text\",null,__dilConstants[\"107\"]),__dil.jsx(\"text\",null,__dilConstants[\"108\"]),__dil.jsx(\"list\",{\"marker\":\"bullet\"},__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"109\"]),__dilConstants[\"110\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"111\"]),__dilConstants[\"112\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"113\"]),__dilConstants[\"114\"]))),__dil.jsx(\"text\",null,__dilConstants[\"115\"]),__dil.jsx(\"text\",null,__dilConstants[\"116\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"117\"])),__dil.jsx(\"text\",null,__dilConstants[\"118\"]));},{\"key\":\"body:0\"}));",
+       "receiver_followup_legacy_dil_footer": "suggestions_v1"
+      },
+      {
+       "type": "followup_a",
+       "matched_text": "専門家がAPIを活用する方法",
+       "start_idx": 2448,
+       "end_idx": 2462,
+       "alt": "専門家がAPIを活用する方法",
+       "prompt_text": "医療専門家やほかの分野の専門家が、自分の知識をAPIサービスとして実装・活用する具体的な方法について解説してください。",
+       "receiver_followup_intent": "tailored_continuation",
+       "receiver_followup_position": 2,
+       "source": "receiver_followups_tailored",
+       "receiver_followup_treatment": "tailored",
+       "receiver_followup_capability_scope": "logged_out",
+       "receiver_followup_prompt_version": "v1_language_match_short_labels_v1",
+       "receiver_followup_share_surface": "conversation_share"
+      },
+      {
+       "type": "followup_a",
+       "matched_text": "ソフトウェア産業の将来を展望",
+       "start_idx": 2465,
+       "end_idx": 2479,
+       "alt": "ソフトウェア産業の将来を展望",
+       "prompt_text": "ソフトウェア産業が専門能力市場に変わっていく未来像と、それが各産業に与える影響について詳しく教えてください。",
+       "receiver_followup_intent": "tailored_continuation",
+       "receiver_followup_position": 3,
+       "source": "receiver_followups_tailored",
+       "receiver_followup_treatment": "tailored",
+       "receiver_followup_capability_scope": "logged_out",
+       "receiver_followup_prompt_version": "v1_language_match_short_labels_v1",
+       "receiver_followup_share_surface": "conversation_share"
+      }
+     ],
+     "model_dil_v2": {
+      "code": "function __dilSafe(evaluate,failureValue){try{return evaluate()}catch{return failureValue}}\n\nDIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"1\"])),__dil.jsx(\"card\",{\"gap\":3},__dil.jsx(\"caption\",null,__dilConstants[\"2\"]),__dil.jsx(\"svg\",{\"viewBox\":__dilConstants[\"3\"],\"width\":__dilConstants[\"4\"]},__dil.jsx(\"rect\",{\"x\":__dilConstants[\"5\"],\"y\":__dilConstants[\"6\"],\"width\":__dilConstants[\"7\"],\"height\":__dilConstants[\"8\"],\"rx\":__dilConstants[\"9\"],\"stroke\":__dilConstants[\"10\"],\"fill\":__dilConstants[\"11\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"12\"],\"y\":__dilConstants[\"13\"],\"fontSize\":__dilConstants[\"14\"],\"textAnchor\":__dilConstants[\"15\"],\"fill\":__dilConstants[\"16\"]},__dilConstants[\"17\"]),__dil.jsx(\"path\",{\"d\":__dilConstants[\"18\"],\"stroke\":__dilConstants[\"19\"],\"fill\":__dilConstants[\"20\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"21\"],\"y\":__dilConstants[\"22\"],\"fontSize\":__dilConstants[\"23\"],\"textAnchor\":__dilConstants[\"24\"],\"fill\":__dilConstants[\"25\"]},__dilConstants[\"26\"]),__dil.jsx(\"rect\",{\"x\":__dilConstants[\"27\"],\"y\":__dilConstants[\"28\"],\"width\":__dilConstants[\"29\"],\"height\":__dilConstants[\"30\"],\"rx\":__dilConstants[\"31\"],\"stroke\":__dilConstants[\"32\"],\"fill\":__dilConstants[\"33\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"34\"],\"y\":__dilConstants[\"35\"],\"fontSize\":__dilConstants[\"36\"],\"textAnchor\":__dilConstants[\"37\"],\"fill\":__dilConstants[\"38\"]},__dilConstants[\"39\"])),__dil.jsx(\"divider\",null),__dil.jsx(\"caption\",null,__dilConstants[\"40\"]),__dilSafe(()=>(([\"同一プロセス内\",\"同一VM内\",\"病院内の別々の機器\",\"病院内とクラウド\"]).map((t,i)=>__dilSafe(()=>(__dil.jsx(\"box\",{\"gap\":1},__dilSafe(()=>(__dil.jsx(\"text\",{\"size\":\"sm\"},t)),null),__dil.jsx(\"svg\",{\"viewBox\":__dilConstants[\"41\"],\"width\":__dilConstants[\"42\"]},(__dilSafe(()=>(i<2),false))?__dil.jsx(\"rect\",{\"x\":__dilConstants[\"43\"],\"y\":__dilConstants[\"44\"],\"width\":__dilConstants[\"45\"],\"height\":__dilConstants[\"46\"],\"rx\":__dilConstants[\"47\"],\"stroke\":__dilConstants[\"48\"],\"strokeDasharray\":__dilConstants[\"49\"],\"fill\":__dilConstants[\"50\"],\"fillOpacity\":__dilConstants[\"51\"]}):__dil.jsx(__dil.Fragment,null,__dil.jsx(\"rect\",{\"x\":__dilConstants[\"52\"],\"y\":__dilConstants[\"53\"],\"width\":__dilConstants[\"54\"],\"height\":__dilConstants[\"55\"],\"rx\":__dilConstants[\"56\"],\"stroke\":__dilConstants[\"57\"],\"strokeDasharray\":__dilConstants[\"58\"],\"fill\":__dilConstants[\"59\"],\"fillOpacity\":__dilConstants[\"60\"]}),__dil.jsx(\"rect\",{\"x\":__dilConstants[\"61\"],\"y\":__dilConstants[\"62\"],\"width\":__dilConstants[\"63\"],\"height\":__dilConstants[\"64\"],\"rx\":__dilConstants[\"65\"],\"stroke\":__dilConstants[\"66\"],\"strokeDasharray\":__dilConstants[\"67\"],\"fill\":__dilConstants[\"68\"],\"fillOpacity\":__dilConstants[\"69\"]})),__dil.jsx(\"rect\",{\"x\":__dilConstants[\"70\"],\"y\":__dilConstants[\"71\"],\"width\":__dilConstants[\"72\"],\"height\":__dilConstants[\"73\"],\"rx\":__dilConstants[\"74\"],\"fill\":__dilConstants[\"75\"],\"fillOpacity\":__dilConstants[\"76\"],\"stroke\":__dilConstants[\"77\"]}),__dil.jsx(\"rect\",{\"x\":__dilConstants[\"78\"],\"y\":__dilConstants[\"79\"],\"width\":__dilConstants[\"80\"],\"height\":__dilConstants[\"81\"],\"rx\":__dilConstants[\"82\"],\"fill\":__dilConstants[\"83\"],\"fillOpacity\":__dilConstants[\"84\"],\"stroke\":__dilConstants[\"85\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"86\"],\"y\":__dilConstants[\"87\"],\"fontSize\":__dilConstants[\"88\"],\"textAnchor\":__dilConstants[\"89\"],\"fill\":__dilConstants[\"90\"]},__dilConstants[\"91\"]),__dil.jsx(\"text\",{\"x\":__dilConstants[\"92\"],\"y\":__dilConstants[\"93\"],\"fontSize\":__dilConstants[\"94\"],\"textAnchor\":__dilConstants[\"95\"],\"fill\":__dilConstants[\"96\"]},__dilConstants[\"97\"]),__dil.jsx(\"path\",{\"d\":__dilConstants[\"98\"],\"stroke\":__dilConstants[\"99\"]}),__dil.jsx(\"text\",{\"x\":__dilConstants[\"100\"],\"y\":__dilConstants[\"101\"],\"fontSize\":__dilConstants[\"102\"],\"textAnchor\":__dilConstants[\"103\"],\"fill\":__dilConstants[\"104\"]},__dilConstants[\"105\"])))),null))),[])),__dil.jsx(\"text\",null,__dilConstants[\"106\"]),__dil.jsx(\"text\",null,__dilConstants[\"107\"]),__dil.jsx(\"text\",null,__dilConstants[\"108\"]),__dil.jsx(\"list\",{\"marker\":\"bullet\"},__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"109\"]),__dilConstants[\"110\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"111\"]),__dilConstants[\"112\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"113\"]),__dilConstants[\"114\"]))),__dil.jsx(\"text\",null,__dilConstants[\"115\"]),__dil.jsx(\"text\",null,__dilConstants[\"116\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"117\"])),__dil.jsx(\"text\",null,__dilConstants[\"118\"]),(__dil.jsx(\"col\",{gap:3},__dil.jsx(\"divider\",null),__dil.jsx(\"text\",null,\"If you want, I can:\"),__dil.jsx(\"list\",null,__dil.jsx(\"list-item\",null,__dil.jsx(\"pressable\",{inline:true,onClick:()=>GenUI.issueNewTurn(\"API\\u306e\\u7269\\u7406\\u7684\\u69cb\\u9020\\u3068\\u8ad6\\u7406\\u7684\\u69cb\\u9020\\u306e\\u9055\\u3044\\u306b\\u3064\\u3044\\u3066\\u3001\\u5177\\u4f53\\u4f8b\\u3092\\u4ea4\\u3048\\u3066\\u3055\\u3089\\u306b\\u8a73\\u3057\\u304f\\u8aac\\u660e\\u3057\\u3066\\u304f\\u3060\\u3055\\u3044\\u3002\")},__dil.jsx(\"text\",{inline:true,underline:\"dotted\"},\"API\\u306e\\u7269\\u7406\\u30fb\\u8ad6\\u7406\\u69cb\\u9020\\u3092\\u8aac\\u660e\"))),__dil.jsx(\"list-item\",null,__dil.jsx(\"pressable\",{inline:true,onClick:()=>GenUI.issueNewTurn(\"\\u533b\\u7642\\u5c02\\u9580\\u5bb6\\u3084\\u307b\\u304b\\u306e\\u5206\\u91ce\\u306e\\u5c02\\u9580\\u5bb6\\u304c\\u3001\\u81ea\\u5206\\u306e\\u77e5\\u8b58\\u3092API\\u30b5\\u30fc\\u30d3\\u30b9\\u3068\\u3057\\u3066\\u5b9f\\u88c5\\u30fb\\u6d3b\\u7528\\u3059\\u308b\\u5177\\u4f53\\u7684\\u306a\\u65b9\\u6cd5\\u306b\\u3064\\u3044\\u3066\\u89e3\\u8aac\\u3057\\u3066\\u304f\\u3060\\u3055\\u3044\\u3002\")},__dil.jsx(\"text\",{inline:true,underline:\"dotted\"},\"\\u5c02\\u9580\\u5bb6\\u304cAPI\\u3092\\u6d3b\\u7528\\u3059\\u308b\\u65b9\\u6cd5\"))),__dil.jsx(\"list-item\",null,__dil.jsx(\"pressable\",{inline:true,onClick:()=>GenUI.issueNewTurn(\"\\u30bd\\u30d5\\u30c8\\u30a6\\u30a7\\u30a2\\u7523\\u696d\\u304c\\u5c02\\u9580\\u80fd\\u529b\\u5e02\\u5834\\u306b\\u5909\\u308f\\u3063\\u3066\\u3044\\u304f\\u672a\\u6765\\u50cf\\u3068\\u3001\\u305d\\u308c\\u304c\\u5404\\u7523\\u696d\\u306b\\u4e0e\\u3048\\u308b\\u5f71\\u97ff\\u306b\\u3064\\u3044\\u3066\\u8a73\\u3057\\u304f\\u6559\\u3048\\u3066\\u304f\\u3060\\u3055\\u3044\\u3002\")},__dil.jsx(\"text\",{inline:true,underline:\"dotted\"},\"\\u30bd\\u30d5\\u30c8\\u30a6\\u30a7\\u30a2\\u7523\\u696d\\u306e\\u5c06\\u6765\\u3092\\u5c55\\u671b\")))))));},{\"key\":\"body:0\"}));",
+      "constants": {
+       "0": "そう。APIサービスという言葉から、インターネットの向こう側にあるサーバーを連想すること自体が、既存の実装形態に囚われていますね。",
+       "1": "APIは論理的な責務の境界であって、物理的な配置の境界ではない。",
+       "2": "論理構造",
+       "3": "0 0 320 65",
+       "4": "100%",
+       "5": "5",
+       "6": "5",
+       "7": "125",
+       "8": "48",
+       "9": "5",
+       "10": "currentColor",
+       "11": "none",
+       "12": "67",
+       "13": "33",
+       "14": "12",
+       "15": "middle",
+       "16": "currentColor",
+       "17": "医療プログラム",
+       "18": "M130 29 H188 l-6 -5 m6 5 l-6 5",
+       "19": "currentColor",
+       "20": "none",
+       "21": "159",
+       "22": "21",
+       "23": "10",
+       "24": "middle",
+       "25": "currentColor",
+       "26": "API",
+       "27": "190",
+       "28": "5",
+       "29": "125",
+       "30": "48",
+       "31": "5",
+       "32": "currentColor",
+       "33": "none",
+       "34": "252",
+       "35": "33",
+       "36": "12",
+       "37": "middle",
+       "38": "currentColor",
+       "39": "センサーサービス",
+       "40": "物理構造（いずれも選択可能）",
+       "41": "0 0 320 49",
+       "42": "100%",
+       "43": "4",
+       "44": "2",
+       "45": "312",
+       "46": "44",
+       "47": "5",
+       "48": "#888888",
+       "49": "4 3",
+       "50": "#888888",
+       "51": ".05",
+       "52": "4",
+       "53": "2",
+       "54": "140",
+       "55": "44",
+       "56": "5",
+       "57": "#888888",
+       "58": "4 3",
+       "59": "#888888",
+       "60": ".05",
+       "61": "176",
+       "62": "2",
+       "63": "140",
+       "64": "44",
+       "65": "5",
+       "66": "#888888",
+       "67": "4 3",
+       "68": "#888888",
+       "69": ".05",
+       "70": "15",
+       "71": "10",
+       "72": "118",
+       "73": "28",
+       "74": "3",
+       "75": "#64748b",
+       "76": ".17",
+       "77": "#64748b",
+       "78": "187",
+       "79": "10",
+       "80": "118",
+       "81": "28",
+       "82": "3",
+       "83": "#0d9488",
+       "84": ".13",
+       "85": "#0d9488",
+       "86": "74",
+       "87": "28",
+       "88": "11",
+       "89": "middle",
+       "90": "currentColor",
+       "91": "医療",
+       "92": "246",
+       "93": "28",
+       "94": "11",
+       "95": "middle",
+       "96": "currentColor",
+       "97": "センサー",
+       "98": "M133 24 H187",
+       "99": "currentColor",
+       "100": "160",
+       "101": "19",
+       "102": "9",
+       "103": "middle",
+       "104": "currentColor",
+       "105": "API",
+       "106": "センサーメーカーが販売するのは、センサー本体と、その能力を利用するためのAPI実装。",
+       "107": "その実装を病院内に配置してもよい。クラウドに配置してもよい。物理的配置は、遅延・通信障害・機密性・コストなどの制約に応じて決めればよい。論理的な責務分担から物理的配置を導出する必要はない。",
+       "108": "そして、ここでは三つの構造を独立させることができます。",
+       "109": "論理構造",
+       "110": "：誰が何の責務を担うか。",
+       "111": "物理構造",
+       "112": "：どこで何を実行するか。",
+       "113": "商取引構造",
+       "114": "：誰が誰に何の対価を支払うか。",
+       "115": "APIの実装が病院内で動いていても、利用回数に応じてセンサーメーカーに対価を支払うという商取引は成立する。",
+       "116": "「物理モノリス・論理マイクロ」という設計思想が、個々のシステムの設計原則から、産業全体の構造原則にまで拡張されましたね。",
+       "117": "責務の分離と、物理的な分離と、所有権の分離を混同するな💢",
+       "118": "また一つ、原則ができた（笑）。"
+      },
+      "fallbackMarkdown": "そう。APIサービスという言葉から、インターネットの向こう側にあるサーバーを連想すること自体が、既存の実装形態に囚われていますね。\n\n**APIは論理的な責務の境界であって、物理的な配置の境界ではない。**\n\n論理構造\n\n```svg\n<svg viewBox=\"0 0 320 65\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"125\" height=\"48\" rx=\"5\" stroke=\"currentColor\" fill=\"none\" /><text x=\"67\" y=\"33\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">医療プログラム</text><path d=\"M130 29 H188 l-6 -5 m6 5 l-6 5\" stroke=\"currentColor\" fill=\"none\" /><text x=\"159\" y=\"21\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">API</text><rect x=\"190\" y=\"5\" width=\"125\" height=\"48\" rx=\"5\" stroke=\"currentColor\" fill=\"none\" /><text x=\"252\" y=\"33\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">センサーサービス</text></svg>\n```\n\n---\n\n物理構造（いずれも選択可能）\n\nセンサーメーカーが販売するのは、センサー本体と、その能力を利用するためのAPI実装。\n\nその実装を病院内に配置してもよい。クラウドに配置してもよい。物理的配置は、遅延・通信障害・機密性・コストなどの制約に応じて決めればよい。論理的な責務分担から物理的配置を導出する必要はない。\n\nそして、ここでは三つの構造を独立させることができます。\n\n- **論理構造**：誰が何の責務を担うか。\n- **物理構造**：どこで何を実行するか。\n- **商取引構造**：誰が誰に何の対価を支払うか。\n\nAPIの実装が病院内で動いていても、利用回数に応じてセンサーメーカーに対価を支払うという商取引は成立する。\n\n「物理モノリス・論理マイクロ」という設計思想が、個々のシステムの設計原則から、産業全体の構造原則にまで拡張されましたね。\n\n**責務の分離と、物理的な分離と、所有権の分離を混同するな💢**\n\nまた一つ、原則ができた（笑）。\n\n---\n\nIf you want, I can:\n\n- APIの物理・論理構造を説明\n- 専門家がAPIを活用する方法\n- ソフトウェア産業の将来を展望",
+      "fallbackMarkdownVersion": 1,
+      "appData": {
+       "opGenui": {
+        "componentResults": {},
+        "interactionSurface": "mainline",
+        "modelDataBindings": {}
+       }
+      }
+     },
+     "view_state": {},
+     "resolved_model_slug": "gpt-6-2-instant",
+     "search_result_groups": [],
+     "cot_version": "v5",
+     "conversation_followup_suggestions_eligible": true,
+     "request_id": "be7eba83-fa15-48b3-8c5b-05b58932665b",
+     "message_type": "next",
+     "turn_exchange_id": "f9fa37b8-023c-4b3e-b675-1421932fa687",
+     "working_turn_id": "f9fa37b8-023c-4b3e-b675-1421932fa687",
+     "model_slug": "gpt-6-2-instant",
+     "default_model_slug": "gpt-6-2-instant",
+     "can_save": true,
+     "parent_id": "f1fb2ef3-180d-41b4-bf2e-7c268bae11d8",
+     "turn_id": "c2c0a45f-f112-44f0-9c2a-ed14bcbfb21d",
+     "shared_conversation_id": "6b11b550-32a8-83ee-bf98-912bb930986d"
+    },
+    "recipient": "all",
+    "channel": "final"
+   },
+   "parent": "f1fb2ef3-180d-41b4-bf2e-7c268bae11d8",
+   "children": []
+  }
+ ],
+ "has_user_editable_context": false,
+ "highlighted_message_id": "69b9f656-e432-4245-b9e7-7261ce24b0fd",
+ "continue_conversation_url": "https://chatgpt.com/share/6b11b550-32a8-83ee-bf98-912bb930986d/continue",
+ "moderation_state": {
+  "has_been_moderated": false,
+  "has_been_blocked": false,
+  "has_been_accepted": false,
+  "has_been_auto_blocked": false,
+  "has_been_auto_moderated": false
+ },
+ "is_indexable": false,
+ "is_better_metatags_enabled": true,
+ "backing_conversation_id": "6b119cad-ffe0-83ec-a78d-b148e883c683",
+ "og_image_variant": "conversation_title_cta_v1",
+ "og_image_backend": "resvg",
+ "og_image_renderer": "lightweight",
+ "x_metadata_policy": "complete_x_card_v1",
+ "is_potion_share": false
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="470" font-family="Noto Sans CJK JP" viewBox="0 0 320 235">
+    <rect x="35" y="5" width="250" height="35" rx="6" fill="#eceef1" stroke="#64748b"/>
+    <path d="M160 5 V40" stroke="#64748b"/>
+    <g fill="#1f2937" font-size="13" text-anchor="middle"><text x="97" y="27">同期</text><text x="222" y="27">非同期</text></g>
+    <path d="M160 40 V60" stroke="#8f949b"/>
+    <rect x="70" y="60" width="180" height="30" rx="5" fill="#eceef1" stroke="#64748b"/>
+    <text x="160" y="79" fill="#1f2937" font-size="12" text-anchor="middle">Python：セル分解</text>
+    <path d="M160 90 V100 H80 V115 M160 100 H240 V115" fill="none" stroke="#8f949b"/>
+    <rect x="15" y="115" width="130" height="37" rx="6" fill="#e2f2f1" stroke="#0d9488"/>
+    <rect x="175" y="115" width="130" height="37" rx="6" fill="#e2f2f1" stroke="#0d9488"/>
+    <g font-size="12" fill="#1f2937" text-anchor="middle"><text x="80" y="130">AI：翻訳</text><text x="80" y="144">Synchronous</text><text x="240" y="130">AI：翻訳</text><text x="240" y="144">Asynchronous</text></g>
+    <path d="M80 152 V165 H240 V152 M160 165 V177" fill="none" stroke="#8f949b"/>
+    <rect x="70" y="177" width="180" height="25" rx="5" fill="#eceef1" stroke="#64748b"/>
+    <text x="160" y="193" fill="#1f2937" font-size="12" text-anchor="middle">Python：表の再構築</text>
+    <path d="M160 202 V211" stroke="#8f949b"/>
+    <rect x="15" y="211" width="290" height="23" rx="4" fill="#eceef1" stroke="#64748b"/>
+    <path d="M160 211 V234" stroke="#64748b"/>
+    <g fill="#1f2937" font-size="12" text-anchor="middle"><text x="87" y="226">Synchronous</text><text x="232" y="226">Asynchronous</text></g>
+  </svg>

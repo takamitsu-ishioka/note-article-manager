@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="800" viewBox="0 0 900 800">
+  <rect width="900" height="800" fill="white"/>
+  <g font-family="Noto Sans CJK JP, sans-serif" text-anchor="middle" fill="#172033">
+    <rect x="90" y="20" width="720" height="115" rx="14" fill="#e8f0fe" stroke="#506d9b" stroke-width="2"/>
+    <text x="450" y="66" font-size="30" font-weight="bold">学校</text><text x="450" y="108" font-size="24">与えられた問題を解いて高得点を取る</text>
+    <rect x="90" y="173" width="720" height="115" rx="14" fill="#e8f0fe" stroke="#506d9b" stroke-width="2"/>
+    <text x="450" y="219" font-size="30" font-weight="bold">採用</text><text x="450" y="261" font-size="24">与えられた問題を解く能力で選抜される</text>
+    <rect x="90" y="326" width="720" height="115" rx="14" fill="#e8f0fe" stroke="#506d9b" stroke-width="2"/>
+    <text x="450" y="372" font-size="30" font-weight="bold">組織</text><text x="450" y="414" font-size="24">与えられた責務の範囲内で成果を出す</text>
+    <rect x="90" y="479" width="720" height="115" rx="14" fill="#e8f0fe" stroke="#506d9b" stroke-width="2"/>
+    <text x="450" y="525" font-size="30" font-weight="bold">昇進</text><text x="450" y="567" font-size="24">既存の評価基準で高い評価を得る</text>
+    <rect x="90" y="632" width="720" height="115" rx="14" fill="#e7f5eb" stroke="#548967" stroke-width="2"/>
+    <text x="450" y="700" font-size="30" font-weight="bold">前提を固定した問題解決の専門家</text>
+  </g>
+  <g fill="#59708f"><path d="M450 164 l-13 -17 h26z"/><path d="M450 317 l-13 -17 h26z"/><path d="M450 470 l-13 -17 h26z"/><path d="M450 623 l-13 -17 h26z"/></g>
+</svg>
