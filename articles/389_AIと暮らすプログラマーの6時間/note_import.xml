@@ -1,0 +1,1926 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+  <title>note-article-manager</title>
+  <link>https://note.com/</link>
+  <description>note import package</description>
+  <language>ja</language>
+  <wp:wxr_version>1.2</wp:wxr_version>
+  <wp:base_site_url>https://note.com/</wp:base_site_url>
+  <wp:base_blog_url>https://note.com/</wp:base_blog_url>
+  <item>
+    <title>AIと暮らすプログラマーの6時間</title>
+    <dc:creator><![CDATA[note-article-manager]]></dc:creator>
+    <content:encoded><![CDATA[<p><strong>計画されなかった知的生産の連鎖――情報漏洩から世界モデルのIDEまで</strong></p>
+<p>2026年12月13日、日曜日。ひとりのプログラマーが、Claude Code とともに過ごした朝7時17分から午後1時8分までの約6時間を記録した。</p>
+<p>情報漏洩への対応、メールシステムの改良、記事投稿の自動化、認証の設計、ラジオ番組への提案、そして自然言語の命題と論理構造を可視化する LLint の開発。これらは事前に計画された一連の作業ではなかった。観測した現実に応じて次の行動を選んだ結果である。</p>
+<p>本稿は完成品の紹介ではなく、ヒトとAIの知的生産がどのように進むかを、その対話の流れから観測する試みである。AIの説明や成果報告は当時の発言として掲載し、独立に検証した事実とは区別する。</p>
+<blockquote><p><strong>編集について</strong></p><p>三つのログをバイト列の先頭部分で比較し、最新版に前二版が完全に含まれていることを確認した。最新版の発言を出現順のまま掲載し、同じログを三度掲載しない。文脈再開用の英語要約（重複が大きい部分）および画像ファイルの内部パスだけを掲載対象から外した。元の画像参照番号は残しているが、元画像が提供されていない箇所は復元できない。実際に提供された LLint の画面を後半に掲載した。解説と概念図は ChatGPT による追記であり、原文とは区別している。</p><p>公開にあたり、IP アドレス・回線名と、転載された投稿規約の全文を削った。表は画像にした。</p></blockquote>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/exploration-flow.png" alt="07時から13時までの主要活動の流れ"></p><p>図1　対話に現れた主な活動を時系列で整理した概念図。事前の計画ではなく、観測結果から生じた枝をたどっている。</p>
+
+<h2>07:17–07:57　情報漏洩事故から始まる</h2>
+<p><strong>山田喜三郎</strong>（07:17:47）</p><p>https://note.com/kisaburo_y/n/n6ea2e9b7101c を投稿しました。</p>
+
+<p><strong>Claude Code</strong>（07:18:28）</p><p>記事を読みました（ChatGPT との対話、2026-12-13 07:01 公開）。リポジトリの中には、この記事の下書きも、記事を指す探索ログの項目も見つかりませんでした。今のところ記録は何もしていません。</p>
+<p><strong>記事の筋</strong><br />
+- 「優秀」は人の属性ではなく、関係を表す関数 E(o,h,p,c,a) である。人事評価や採用では、これを E(h) という 1 変数に縮めてしまっている。<br />
+- 「良い組織」も、何を入れて何を出すのかが決まっていない。だから「優秀な人を集めるな。目的を定め、必要な仕事を定めよ」となる。<br />
+- 抽象化そのものが間違いなのではない。抽象化したことを忘れ、概念が公理に格上げされると、探索の幅が狭まって袋小路から出られなくなる。<br />
+- 締めの言葉は「不快が反復するとき、手段ではなく前提を疑え」と「概念は思考のキャッシュであって、現実の SSoT ではない」です。</p>
+<p><strong>このリポジトリとのつながり</strong>（ここからは私の解釈です）<br />
+- 探索ログの 103 行目（求人の必須条件が「Python 3 年以上」のような経験年数になっていて、AI を使いこなす人の力は測れない、という観測）は、記事でいう「E(h) への縮退」の具体例と読めます。<br />
+- CLAUDE.md の大前提0「要求は目的ではない」とも、同じことを別の角度から言っています。</p>
+<p>探索ログに 1 行足すとすれば、次の 2 案があります。<br />
+- A：観測（103 行目）の下に、「この観測を一般化した記事」としてリンク付きで加える。<br />
+- B：記録しない。note の記事は、これまでも LLint の試験対象に使ったとき以外は記録していません。</p>
+<p>私のおすすめは A です。求職の観測から一般的な考えに進んだ経路が、後から辿れるようになるためです。</p>
+<p>探索ログに案 A の 1 行を足して commit しますか？</p>
+
+<p><strong>山田喜三郎</strong>（07:21:29）</p><pre><code>developer@PC-KISABURO:~/note-article-manager$ git push
+Enumerating objects: 1157, done.
+Counting objects: 100% (1157/1157), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (1082/1082), done.
+Writing objects: 100% (1118/1118), 135.84 MiB | 6.73 MiB/s, done.
+Total 1118 (delta 208), reused 3 (delta 0), pack-reused 0
+remote: Resolving deltas: 100% (208/208), completed with 37 local objects.
+To github.com:takamitsu-ishioka/note-article-manager.git
+   3345eff..ee99757  main -&gt; main</code></pre>
+
+<p><strong>Claude Code</strong>（07:21:49）</p><p>公開リポジトリでした。保存した ChatGPT のページにアカウント情報が入っていないか、<code>_</code> で始まるファイルがなぜ入ったのかを確かめます。</p>
+
+<p><strong>Claude Code</strong>（07:22:39）</p><p><strong>今回の push で、ChatGPT にログインした状態の情報（アクセストークン）が公開リポジトリに出ています。</strong> 中身を見せられないので、マスクして確かめました。</p>
+<p><strong>確かめたこと</strong><br />
+- note-article-manager は <strong>PUBLIC</strong> です。今回の push は 1 コミット（<code>ee99757 all</code>）で、1154 ファイル、135 MiB でした。<br />
+- ChatGPT の画面を保存した HTML 6 件に、次の 4 つが入っています。<br />
+- <code>"session":{"accessToken":"eyJ…"}</code>（ログイン中のトークン）<br />
+- メールアドレス<br />
+- 名前（"Kisaburo Yamada"）<br />
+- ChatGPT のユーザー ID<br />
+- 該当する 6 件は次のとおりです。<br />
+- <code>chatgpt_static_htmls/</code> の下（2026-12-11_1、12-11_2、12-12_1、12-12_2、12-13_1）<br />
+- <code>articles/380_…/backup/saved_page/実況風解説.html</code><br />
+- push 前（<code>3345eff</code>）にはトークンは 0 件でした。漏れたのは今回が初めてです。<br />
+- 第三者がこのトークンを使えば、期限が切れるまで ChatGPT のアカウントに入れる恐れがあります（倫理第一条の「危害の恐れ」として知らせます）。<br />
+- 別件で、記事の対話記録に <code>User: y…o@gmail.com</code> が出ています。これは push 前から 355 ファイルにあったもので、今回の問題ではありません。意図して公開しているかどうかは、私にはわかりません。</p>
+<p><strong>対処の案（順番が大事です）</strong><br />
+1. <strong>無効にする（最優先、山田さんの手で）</strong>：ChatGPT の設定の「すべてのデバイスからログアウト」を使います。履歴から消しても、すでに誰かが写しを取っているかもしれません。そのため、トークンを使えなくすることが本当の対処です。トークンの期限が切れるまで効き続ける可能性も残ります（推測です）。<br />
+2. <strong>履歴から消す</strong>：<code>ee99757</code> を作り直して force push します。<br />
+- 6 件の HTML を除くか、トークン・メールアドレス・ID を伏せたものに差し替えます。<br />
+- リモートの先頭は今も <code>ee99757</code> で、ほかの PC からの push はありません。<br />
+- GitHub には古いコミットが SHA で残ることがあります。完全に消すには GitHub サポートへの依頼も要ります。<br />
+3. <strong>再発を防ぐ</strong>：<br />
+- 保存ページの置き場所を <code>_</code> で始まる名前にして、git の管理から外します（<code>.gitignore</code> の <code>/_*</code> はルート直下にしか効きません）。<br />
+- または、保存するときに伏せ字にするスクリプトを通します。</p>
+<p>私のおすすめは、1 を今すぐ行い、2 では 6 件を除いた形でコミットを作り直すことです。記事の HTML 版が要るなら、伏せ字にしたものを後から足せます。</p>
+<p>1 が終わったら、note-article-manager のコミット <code>ee99757</code> から 6 件の HTML を除いて作り直し、GitHub の main に force push してよいですか？</p>
+
+<h3>倫理とセキュリティ――依頼されていない問題の発見</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>冒頭で山田さんは Git の push 結果を貼っただけだった。Claude は公開リポジトリへの境界を越えた成果物に着目し、資格情報の混入を報告した。これは単なる命令実行とは異なる。危害の可能性を観測したら知らせるという AI の行動規範が、その場の目的より優先されている。</p>
+<p>ログが記録しているのは、秘密が含まれたという Claude の検査報告である。第三者による悪用の発生までは確認されていない。</p></blockquote>
+<p><strong>山田喜三郎</strong>（07:25:00）</p><p>ログアウトが見当たりません</p>
+
+<p><strong>Claude Code</strong>（07:25:06）</p><p>ChatGPT の画面は私からは見えません。以下は私が知っている配置で、今の画面とは違うかもしれません（推測です）。</p>
+<p><strong>パソコンのブラウザ版の場合</strong><br />
+1. 左下の自分の名前（アイコン）をクリックする<br />
+2. 「設定」（Settings）を開く<br />
+3. 左の一覧から「セキュリティ」（Security）を選ぶ<br />
+4. 一番下の「すべてのデバイスからログアウトする」（Log out of all devices）を押す</p>
+<p>左下のメニューにある「ログアウト」だけでは足りません。それは今の画面だけを閉じるもので、ほかの場所にあるトークンは生きたままです。</p>
+<p><strong>それでも見つからない場合</strong><br />
+- 設定の画面の中で「セキュリティ」の代わりに「アカウント」や「一般」の一番下を見てください。<br />
+- スマホのアプリなら、「設定」→「セキュリティ」にあるはずです。</p>
+<p>見つからなければ、設定画面の左にある一覧の項目名をそのまま教えてください。どこを開けばよいか、一緒に絞り込みます。</p>
+
+<p><strong>山田喜三郎</strong>（07:26:30）</p><p>[Image #2]<br />
+[Image #3]</p>
+
+<p><strong>Claude Code</strong>（07:26:37）</p><p>今の画面では、1 枚目の上のほうにある <strong>「ログイン中のデバイスを確認」</strong>（「心当たりのないデバイスからログアウトしてください」と書かれた行）が入り口だと思います（推測です）。</p>
+<ol>
+<li>「ログイン中のデバイスを確認」の行をクリックする</li>
+<li>出てきた一覧に「すべてログアウト」や「すべてのデバイスからログアウト」のボタンがあれば、それを押す</li>
+<li>一括のボタンが無ければ、一覧にあるデバイスを 1 つずつ「ログアウト」する。今使っているこのブラウザも対象です。そのあとログインし直してください。</li>
+</ol>
+<p>2 枚の画像の間（スクロールした途中）に「ログイン中のデバイス」という見出しがあるかもしれません。その場合は、そこにも同じボタンがあるはずです。</p>
+<p>押したら、画面がどうなったかを教えてください。そのあと、GitHub の履歴から消す作業に進むかを決めましょう。</p>
+
+<p><strong>山田喜三郎</strong>（07:27:13）</p><p>[Image #4]</p>
+
+<p><strong>Claude Code</strong>（07:27:23）</p><p>右下の赤いボタン <strong>「すべてのデバイスからログアウト」</strong> を押してください。画面の説明どおり、効くまで最大 30 分かかることがあります。</p>
+<p><strong>押すと起きること</strong><br />
+- このブラウザ、スマホ 2 台（moto e32(s)、moto g66j 5G）、Codex のすべてでログアウトされます。使うときにログインし直してください。<br />
+- Codex（CLI）も、次に使うときにログインし直しが要ります。</p>
+<p><strong>一覧を見て気づいたこと</strong><br />
+- 「ChatGPT Web, Codex · 2026年12月6日 9:52 · Kawasaki, 14」だけ場所が神奈川です。ほかは川口・新座（埼玉）です。<br />
+- 日付は今回の push（12/13）より前なので、今回の漏れとは関係ありません。<br />
+- 場所は接続元の IP から推定したもので、よく外れます（推測です）。12/6 の朝に会社や外出先、別の回線で使った覚えがあれば、問題はありません。覚えが無ければ、ログアウトのあとにパスワードの変更もしておくと安心です。<br />
+- 今日の日付のセッションはありません。ただし、盗んだトークンをそのまま使われた場合、この一覧に新しい行として出るかどうかは私にはわかりません。</p>
+<p>ログアウトが済んだら教えてください。</p>
+<p>ログアウトのあと、note-article-manager のコミット <code>ee99757</code> から ChatGPT の保存ページ 6 件を除いて作り直し、GitHub の main に force push してよいですか？</p>
+
+<p><strong>山田喜三郎</strong>（07:27:58）</p><p>[Image #5]</p>
+
+<p><strong>Claude Code</strong>（07:28:13）</p><p>ログアウトは効いています（「セッションの有効期限が切れました」と出ています）。これで漏れたトークンは使えなくなりました。ログインし直して大丈夫です。</p>
+<p><strong>次は GitHub の履歴から消す作業です。案は次のとおりです。</strong><br />
+- ChatGPT の保存ページを、ディスクには残したまま git の管理から外します。<br />
+- <code>chatgpt_static_htmls/</code> 全体（138 ファイル。トークンが入っているのは HTML 5 件だけですが、どれも保存した生のページです）<br />
+- <code>articles/380_…/backup/saved_page/</code>（30 ファイル）<br />
+- これらを読んでいるスクリプトは見当たりませんでした。<br />
+- <code>.gitignore</code> にこの 2 つの場所を足し、同じことが起きないようにします。<br />
+- コミット <code>ee99757 all</code> をこの変更で作り直し、<code>git push --force-with-lease</code> で main を置き換えます。直前の fetch で、リモートの先頭は今も <code>ee99757</code> でした。<br />
+- 残ること：GitHub は古いコミットを SHA を指定すれば見られる状態でしばらく残します。ただ、トークンはもう無効なので、残っても危険は小さいと考えます。完全に消したい場合は、GitHub サポートへの依頼が別に要ります。</p>
+<p>note-article-manager で、ChatGPT の保存ページ 2 か所を git の管理から外してコミット <code>ee99757</code> を作り直し、GitHub の main に force push してよいですか？</p>
+
+<h3>観測と結論の距離</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>ブラウザのログアウトを観測したことと、以前に漏れた個々の資格情報がすべて使えなくなったことは、同一の命題ではない。以下では Claude が無効化を断定する箇所があるが、漏洩したトークンそのものの無効化を独立に試験した証拠はこのログにない。成功事例として編集するのでなく、この推論の飛躍も残しておく。</p></blockquote>
+<p><strong>山田喜三郎</strong>（07:29:17）</p><p>[Image #6]</p>
+
+<p><strong>Claude Code</strong>（07:29:24）</p><p>ログインし直す画面です。届いたメールの検証コードを入れて「続行」を押せば戻れます。</p>
+<ul>
+<li>メールが届かないときは、「メールを再送信」を押すか、下の「パスワードで続行」でも入れます。</li>
+<li>このメールアドレスは、漏れた HTML に入っていたアドレスです（さきほど値を伏せて表示したものです）。トークンは無効になりましたが、アドレスは公開された状態です。しばらくは、ChatGPT や OpenAI を名乗るメール（「検証コードを教えて」「ログインを確認して」など）に気をつけてください。今のように自分でログインしたときに届くコード以外は、入力しないでください。</li>
+</ul>
+<p>ログインが済んだら、前のメッセージの件（履歴から消す作業）に進めます。</p>
+<p>note-article-manager で、ChatGPT の保存ページ 2 か所を git の管理から外してコミット <code>ee99757</code> を作り直し、GitHub の main に force push してよいですか？</p>
+
+<p><strong>山田喜三郎</strong>（07:30:08）</p><p>[Image #7]</p>
+
+<p><strong>Claude Code</strong>（07:30:13）</p><p>ChatGPT の検証コードのメールがまだ一覧に出ていません。最新は 07:09 の Uber Eats です。メールの取り込みが済んでいないのか、迷惑メールなどの印が付いて隠れているのかを確かめます。</p>
+
+<p><strong>Claude Code</strong>（07:30:46）</p><p>取り込みが済み、ChatGPT のログインコードのメールが届いていました。</p>
+<ul>
+<li>件名：「ChatGPT 用の一時ログインコード」（1 分前に着信、未読）</li>
+<li>imc の一覧を開き直すか更新すれば、一番下に出ます。そこからコードを見て、ブラウザに入力してください。</li>
+</ul>
+<p>コードは短い時間しか使えないログイン用の情報なので、私はここに表示していません。</p>
+<p>さきほど見えなかったのは、imc がまだ新しいメールを取り込んでいなかったからです。迷惑メールなどの印が付いて隠れていたわけではありません。</p>
+<p>ログインが済んだら、前の件に進めます。</p>
+<p>note-article-manager で、ChatGPT の保存ページ 2 か所を git の管理から外してコミット <code>ee99757</code> を作り直し、GitHub の main に force push してよいですか？</p>
+
+<p><strong>山田喜三郎</strong>（07:31:49）</p><p>imcを起動すると、自動的に取り込むようにできますか？取り込みコマンドを毎回忘れるので。</p>
+
+<p><strong>Claude Code</strong>（07:31:51）</p><p>imc の設計で、取り込みと起動をどう分けているかを確かめます。</p>
+
+<p><strong>Claude Code</strong>（07:32:12）</p><p>できます。ただ、imc はわざと「取り込み」と「見る」を分けて作っています。</p>
+<ul>
+<li>取り込みは <code>imc_fetch.sh</code> が担当します。</li>
+<li>一覧画面は <code>imc_message_view.sh</code> が担当します。</li>
+<li>design.md 6 章には「imc 自身は何もスケジュールしない」とあります。</li>
+</ul>
+<p>ビューアーの中に取り込みを入れると、CLAUDE.md の「束ねるな」に反します。そこで、次の 3 案を考えました。</p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table1.png" alt="table1.png"></p>
+<p>A なら、今回のように「メールを待っている」場面にもそのまま合います。B は A と一緒に使うこともできます。</p>
+<p>どの案にしますか？ A なら、<code>imc_message_view.sh</code> の引数を確かめてから下書きを作ってお見せします。</p>
+<p>note-article-manager の件（ChatGPT の保存ページ 2 か所を git の管理から外してコミット <code>ee99757</code> を作り直し、GitHub の main に force push する）も、まだお返事を待っています。</p>
+
+<p><strong>山田喜三郎</strong>（07:33:35）</p><p>[Image #8]</p>
+<p>GUIにしないと肝心のコードがどこにあるのかわかりませんね。</p>
+
+<p><strong>Claude Code</strong>（07:33:39）</p><p>コードは右側の下のほう（「この一時検証コードを入力して続行してください」の下の数字）にあります。ただ、生の HTML のままで、とても読みにくいですね。</p>
+<p>GUI にしなくても、ビューアーが HTML を文字に直して表示すれば読めるはずです。ビューアーが本文をどう選んでいるかを確かめます。</p>
+
+<p><strong>Claude Code</strong>（07:34:06）</p><p>試した結果、279 行あった生の HTML が、コードが一目でわかる十数行になりました。</p>
+<pre><code>この一時検証コードを入力して続行してください:
+
+&lt;CODE&gt;          ← 実際は 6 桁の数字（ここでは伏せています）
+
+ChatGPT にログインしようとしていなかった場合は、パスワードをリセット [1] してください。
+よろしくお願いいたします。
+ChatGPT チーム</code></pre>
+<ul>
+<li>試したときはリンクの URL を本文の中にそのまま入れていました。追跡用の URL がとても長く、読みにくかったので、反映するときは本文には <code>[1]</code> だけを書き、URL は末尾にまとめる形にします。</li>
+<li>下書きは /tmp/claude-1001/s/770937713781/scratchpad/htmltext/html_to_text.py にあります。</li>
+</ul>
+<p><strong>imc への反映案</strong><br />
+- <code>imc_message_view.py</code> で本文を組み立てるところ（<code>body_of</code> 付近）に手を入れます。<strong>本文が HTML だけのとき</strong>、この変換をした文字を表示します。<br />
+- <code>text/plain</code> があるメールは、今のままです。<br />
+- 生の HTML を見たいときのために、末尾の「other parts」に <code>text/html (rendered, N bytes)</code> と書き残します。<br />
+- 追加するのは標準ライブラリだけで書いた 40 行ほどです。</p>
+<p>「起動時に取り込む」の件（A：<code>imc_inbox_open.sh</code> を新しく作る、など）は、まだ決まっていません。こちらとは別の変更なので、別のコミットにします。</p>
+<p>imc の <code>imc_message_view.py</code> に HTML だけのメールを文字に直して表示する変更を入れ、imc のリポジトリに commit してよいですか？ push はしません。</p>
+<p>note-article-manager の件（ChatGPT の保存ページを git の管理から外し、コミット <code>ee99757</code> を作り直して GitHub の main に force push する）も、引き続きお返事を待っています。</p>
+
+<p><strong>山田喜三郎</strong>（07:34:57）</p><blockquote>
+<p>imc への反映</p>
+</blockquote>
+<p>やってください</p>
+
+<p><strong>Claude Code</strong>（07:35:06）</p><p>Import の追加と、変換する部分の挿入を行います。</p>
+
+<p><strong>Claude Code</strong>（07:35:18）</p><p>変換後のビューアーの関数を、実際のメールで試します。OpenAI のメール（HTML だけ）と、text/plain があるメールの両方です。</p>
+
+<p><strong>Claude Code</strong>（07:35:23）</p><p>どちらも期待どおりに表示されました。説明の文書に本文の表示の仕方が書かれていないかを確かめます（文書との食い違いを防ぐため）。</p>
+
+<p><strong>Claude Code</strong>（07:35:27）</p><p>文書にもテストにも記述は無いので、コードだけを commit します。</p>
+
+<p><strong>Claude Code</strong>（07:35:36）</p><p>imc のビューアーで、HTML だけのメールが読める文字で表示されるようになりました。imc のリポジトリに commit <code>7e533b1</code> として記録してあります。push はしていません。</p>
+<ul>
+<li><strong>変わったこと</strong>：<code>text/plain</code> が無いメールでは、HTML を文字に直して表示します。リンクは本文中では <code>[1]</code> のような番号だけにし、URL は末尾にまとめて並べます。</li>
+<li><strong>変わらないこと</strong>：<code>text/plain</code> があるメールの表示は今までどおりです。</li>
+<li><strong>確かめたこと</strong>：
+<ul>
+<li>OpenAI のログインコードのメール：数字だけが目立つ十数行になりました。</li>
+<li>note のメール（<code>text/plain</code> あり）：今までどおりの表示でした。</li>
+</ul></li>
+<li><strong>開き直しが要ります</strong>：今開いている imc は古いままです。一度閉じて起動し直すと、新しい表示になります。</li>
+</ul>
+<p>まだ決まっていないことが 2 つあります。</p>
+<ul>
+<li><strong>起動時の自動取り込み</strong>：案 A（取り込んでから一覧を開く <code>imc_inbox_open.sh</code> を足す）がおすすめです。案 B（タスクスケジューラで 10〜15 分ごとに取り込む）や、両方を使う形もあります。</li>
+<li><strong>note-article-manager の force push</strong>：GitHub 上には、ChatGPT の保存ページ（名前とメールアドレス入り）が残ったままです。トークンはもう無効です。</li>
+</ul>
+<p>note-article-manager で、ChatGPT の保存ページ 2 か所を git の管理から外してコミット <code>ee99757</code> を作り直し、GitHub の main に force push してよいですか？</p>
+
+<h3>一つの問題を解きながら、道具を改良する</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>認証情報の事故を解決する途中に、メールの表示形式という別の不便を発見する。通常なら一時的な不便を我慢して本来の作業を続けるところだが、この環境では本人の観測を起点に部品を即座に改良している。</p>
+<p>大切なのは、HTML の処理を追加しても従来の text/plain の扱いを変えず、両方の実例で確認している点だ。局所的な改善と、既存機能の維持を分離している。</p></blockquote>
+<p><strong>山田喜三郎</strong>（07:37:29）</p><p>[Image #9]</p>
+
+<p><strong>Claude Code</strong>（07:37:33）</p><p>入力したコードは「不正確なコード」と言われています。期限が切れたか、もっと新しいコードが届いて古いものが使えなくなった可能性があります。メールを取り込み直して、今日届いた OpenAI のメールの時刻を確かめます。</p>
+
+<p><strong>Claude Code</strong>（07:37:49）</p><p>今日 OpenAI から届いたメールは 1 通だけで、8 分前のものです。入力されたコードは、そのメールのコードと同じでした。それでも通らなかったので、次のどちらかだと思います（推測です）。</p>
+<ul>
+<li>コードの期限が切れた。一時コードは 10 分ほどで切れることが多いです。</li>
+<li>「すべてのデバイスからログアウト」の処理（最大 30 分）がまだ途中で、ログインしかけていた手続きも一緒に無効になった。</li>
+</ul>
+<p><strong>次の手順</strong><br />
+1. ブラウザで「メールを再送信」を押す<br />
+2. 1 分ほど待ってから、ターミナルで <code>~/imc/imc_fetch.sh mail</code> を実行し、imc を開き直す。開き直すと、新しい表示でコードが読めます<br />
+3. すぐに新しいコードを入力する</p>
+<p>それでも通らないときは、「パスワードで続行」を使うか、30 分ほど待ってから同じ手順でやり直してください。</p>
+
+<p><strong>山田喜三郎</strong>（07:38:58）</p><p>その前に、取り込みの自動化か、起動後のコマンド化を実行してください。</p>
+
+<p><strong>Claude Code</strong>（07:39:01）</p><p>案 A（取り込んでから一覧を開くスクリプト）で作ります。ビューアーの起動のしかたを確かめます。</p>
+
+<p><strong>Claude Code</strong>（07:39:19）</p><p>ファイル一覧（design.md・design.en.md の 9 章）に新しいスクリプトの行を足します。</p>
+
+<p><strong>Claude Code</strong>（07:39:31）</p><p>imc に、メールを取り込んでから一覧を開くスクリプト <code>imc_inbox_open.sh</code> を足しました。imc のリポジトリに commit <code>e0c5643</code> として記録してあります。push はしていません。</p>
+<p><strong>使い方</strong>（今回のログインコードもこれで見られます）</p>
+<pre><code>~/imc/imc_inbox_open.sh mail NEW</code></pre>
+<ul>
+<li>取り込み（<code>imc_fetch.sh mail</code>）を済ませてから一覧（<code>imc_message_view.sh NEW</code>）を開きます。中身はこの 2 つを順に呼ぶだけで、どちらのスクリプトにも手を入れていません。</li>
+<li>Gmail と Teams もまとめて取り込みたいときは、<code>mail</code> を <code>all</code> に変えてください。</li>
+<li>取り込みに失敗したときは警告を出し、Enter を押せば手元にあるメールで一覧を開きます。止めたいときは Ctrl+C です。</li>
+<li>design.md・design.en.md のファイル一覧に 1 行ずつ足しました。</li>
+</ul>
+<p><strong>確かめたこと</strong><br />
+- 引数が足りないときや経路の名前が違うときに、使い方が表示されることは確かめました。<br />
+- 取り込みから一覧を開くまでの通しの動きは、私の環境では画面（端末）が無いので試せていません。最初の 1 回は山田さんの手で起動してみてください。</p>
+<p>ログインの続きは、ブラウザで「メールを再送信」を押してから、1 分ほど待って上のコマンドを実行してください。新しいコードが、文字に直った見やすい形で出るはずです。</p>
+
+<h3>合成による自動化</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>「メールの取得」と「表示」は独立した部品のまま残す。起動前に取得する手順だけを新しいスクリプトに置く。機能を巨大なアプリケーションに集約するのではなく、既存部品を合成することで、利用者の記憶に依存する作業を減らしている。</p></blockquote>
+<p><strong>山田喜三郎</strong>（07:42:47）</p><p>再ログインできました。次は？</p>
+
+<p><strong>Claude Code</strong>（07:42:55）</p><p>再ログインできてよかったです。残っていることを、急ぐ順に並べます。</p>
+<ol>
+<li><strong>GitHub の公開リポジトリの後始末</strong>（急ぎ）
+<ul>
+<li>トークンはもう使えませんが、名前・メールアドレス・ChatGPT のユーザー ID が入った保存ページ 6 件が、まだ GitHub で公開されています。</li>
+<li>案：ChatGPT の保存ページ 2 か所をディスクに残したまま git の管理から外し、<code>.gitignore</code> に足します。そのうえでコミット <code>ee99757</code> を作り直し、force push します。</li>
+</ul></li>
+<li><strong>再発防止の記録</strong>
+<ul>
+<li>知識ベース（<code>~/.claude/knowledge/</code>）に、今回の件を 1 件足す案です。内容は「ブラウザの『ページを保存』は、ログイン中のトークンまで保存する。公開リポジトリに入れると漏れる」です。</li>
+<li>2026-09 の AWS の件（KB-000007）と同じ形です。よく知られた置き場所に、使っていない秘密を置いたままにしていました。</li>
+</ul></li>
+<li><strong>imc の 2 つのコミットを push する</strong>（<code>7e533b1</code>、<code>e0c5643</code>）。急ぎではありません。</li>
+<li><strong>ご自身で確かめること</strong>
+<ul>
+<li>12/6 9:52 の「Kawasaki」のセッションに心当たりがあるかどうか。心当たりが無ければ、パスワードを変えてください。</li>
+<li>Codex（CLI）を使うときは、ログインし直しが要ります。</li>
+</ul></li>
+</ol>
+<p>1 から進めるのがおすすめです。</p>
+<p>note-article-manager で、ChatGPT の保存ページ 2 か所を git の管理から外し、コミット <code>ee99757</code> を作り直して GitHub の main に force push してよいですか？</p>
+
+<p><strong>山田喜三郎</strong>（07:44:00）</p><p>はい。</p>
+
+<p><strong>Claude Code</strong>（07:44:09）</p><p>ローカルとリモートの先頭がどちらも <code>ee99757</code> で、作業中の変更もありません。git の管理から外し、<code>.gitignore</code> に足します。</p>
+
+<p><strong>Claude Code</strong>（07:45:07）</p><p>置き換えは済みました。古いコミットが GitHub 上でまだ見えるかを確かめます（読むだけの問い合わせです）。</p>
+
+<p><strong>Claude Code</strong>（07:45:17）</p><p>GitHub の main から、ChatGPT の保存ページを外しました。</p>
+<p><strong>やったこと</strong><br />
+- コミット <code>ee99757 all</code> を作り直して <code>c11d933</code> にし、main を置き換えました。force push は、リモートの先頭が <code>ee99757</code> のままのときだけ通る形で行いました。<br />
+- git の管理から外したのは次の 168 ファイルです。ディスクには残っているので、手元の作業には影響しません。<br />
+- <code>chatgpt_static_htmls/</code>（138 ファイル）<br />
+- <code>articles/380_…/backup/saved_page/</code>（30 ファイル）<br />
+- <code>.gitignore</code> にこの 2 か所を、理由のコメント付きで足しました。</p>
+<p><strong>確かめたこと</strong><br />
+- 新しいコミットに、ログイン中のトークン（<code>accessToken</code>）は 0 件です。<br />
+- GitHub の main で <code>chatgpt_static_htmls</code> を開くと「見つからない」（404）になります。<br />
+- <code>backup/share_page.html</code> 6 件も一致しましたが、ログインしていない状態のページで、メールアドレスは空でした。そのため残しています。</p>
+<p><strong>残っていること</strong><br />
+- 古いコミット <code>ee99757</code> は、SHA を指定すれば今も GitHub で見られます。中のトークンはもう使えませんが、名前・メールアドレス・ユーザー ID は残っています。完全に消すには、GitHub サポートに削除を頼む必要があります。依頼は山田さんの名前で、山田さんの手で出すことになります。<br />
+- 先ほどの一覧の 2〜4 はまだです。<br />
+- 2：知識ベースに今回の件を記録する<br />
+- 3：imc の 2 つのコミットを push する<br />
+- 4：12/6 の「Kawasaki」のセッションを確かめる</p>
+<p>次は 2 の知識ベースへの記録に進むのがおすすめです。</p>
+<p>知識ベース（<code>~/.claude/knowledge/</code>）に今回の件を 1 件足してよいですか？ 内容は「ブラウザの『ページを保存』でトークンが公開リポジトリに漏れた件。原因・対処・再発防止」です。</p>
+
+<p><strong>山田喜三郎</strong>（07:46:09）</p><blockquote>
+<p>名前・メールアドレス・ユーザー ID</p>
+</blockquote>
+<p>ユーザーID とは？</p>
+
+<p><strong>Claude Code</strong>（07:46:15）</p><p>ChatGPT（OpenAI）がアカウントを見分けるために内部で振っている番号です。保存したページの中では、<code>"id":"user-</code> の後ろに 20 文字以上の英数字が続く形で入っていました。</p>
+<ul>
+<li><strong>ログインには使えません。</strong> パスワードやトークンとは違い、これだけではアカウントに入れません。</li>
+<li><strong>画面にはふつう出てきません。</strong> ページを裏で動かすプログラムが、「今見ている人は誰か」を知るために、ページの中に書き込んでいるものです。</li>
+<li><strong>自分では変えられません。</strong> アカウントを作り直さない限り同じです（推測です）。</li>
+<li><strong>漏れたときの影響は小さめです。</strong> 考えられるのは、ほかに漏れた情報と照らし合わせて「同じ人だ」と結び付けられることくらいです。たとえば、OpenAI の内部から漏れたデータや、別の場所に貼られた ChatGPT のページとの照合です。</li>
+</ul>
+<p>GitHub サポートに削除を頼むかどうかを決めるときは、この 3 つの中では<strong>メールアドレスが一番重い</strong>と考えてよいと思います。迷惑メールやなりすましメールの宛先になるからです。</p>
+<p>先ほどの質問はまだ残っています。</p>
+<p>知識ベースに今回の件を 1 件足してよいですか？</p>
+
+<p><strong>山田喜三郎</strong>（07:46:51）</p><p>どのメールアドレスですか？</p>
+
+<p><strong>Claude Code</strong>（07:46:53）</p><p>漏れたページの中のアドレスを、手元のファイルで確かめます。</p>
+
+<p><strong>Claude Code</strong>（07:47:05）</p><p><strong>ishioka@starship.jp</strong> です。6 件とも同じで、さきほど ChatGPT のログイン画面に「検証コードを送りました」と出ていたのと同じアドレスです。</p>
+<p>気をつける点が 2 つあります。</p>
+<ul>
+<li><strong>ChatGPT のログインに使うアドレスです。</strong> 漏れた古いコミットを見た人には、「このアドレスで ChatGPT にログインしている」と分かります。今日のログインのように、パスワードを使わずメールのコードだけで入れる設定だと、このメールボックスがそのまま入口になります。starship.jp のメールサーバーは 2026-09 に侵入を受けた環境の続きなので（推測です）、念のためパスワードでも入れるようにしておくか、パスキーを足しておくと安心です。</li>
+<li><strong>個人の名前（ishioka）と結び付きます。</strong> 公開している「山田喜三郎」と、本名に近い名前がつながります。CLAUDE.md の例でも、<code>takamitsu-ishioka</code> は置き換える対象として挙がっていました。ただ、GitHub のユーザー名がもともと <code>takamitsu-ishioka</code> なので、つながり自体はすでに見える状態です。</li>
+</ul>
+<p>GitHub サポートに古いコミットの削除を頼む理由としては、このアドレスが一番大きいと思います。頼むかどうかは山田さんが決めてください。依頼の文面の下書きは、私が作れます。</p>
+
+<p><strong>山田喜三郎</strong>（07:48:01）</p><p>ishiokaも公開している。むしろy.kisaburoと結びついて欲しい。</p>
+
+<p><strong>Claude Code</strong>（07:48:09）</p><p>わかりました。ishioka という名前もこのアドレスも公開してよい情報で、むしろ y.kisaburo（山田喜三郎）と同じ人だと分かってほしい、ということですね。そうであれば、漏れた情報のうちアドレスと名前は問題ではありません。</p>
+<p><strong>これで変わること</strong><br />
+- GitHub サポートに古いコミットの削除を頼む必要は、ほぼ無くなりました。残っているのは ChatGPT のユーザー ID だけで、これ単体ではログインに使えません。<br />
+- 1 つだけ残る注意点があります。このアドレスは、ChatGPT にメールのコードだけで入れる入口でもあります。誰かのアドレスと分かっていると、OpenAI を名乗る偽のメールが送られてくるかもしれません。今日のように自分からログインしたとき以外に届いたコードやリンクには、反応しないでください。</p>
+<p>この判断は、次からの公開前の確認でも使えるように記録しておきます。</p>
+
+<p><strong>Claude Code</strong>（07:48:22）</p><p>記録しました。次からは、ishioka やこのアドレスを、公開してよいか確認すべきものとしては扱いません。</p>
+<p>1 つ気づいたことがあります。記憶に「ChatGPT の記事は Ctrl+S から」とあり、今回漏れたページはこの <strong>Ctrl+S（ページを保存）で作られたもの</strong>でした。この手順を使い続ける限り、トークン入りのファイルは毎回できます。</p>
+<ul>
+<li>今回 <code>.gitignore</code> に足したので、今の 2 つの置き場所（<code>chatgpt_static_htmls/</code>、<code>articles/*/backup/saved_page/</code>）に置く限り、git には入りません。</li>
+<li>別の場所に置くと、また入ってしまいます。保存したページを読むスクリプトの入口で、トークンを取り除いておくと確実です。</li>
+</ul>
+<p>この手順の話もあわせて、知識ベースに記録しておくのがよいと考えます。</p>
+<p>知識ベース（<code>~/.claude/knowledge/</code>）に今回の件を 1 件足してよいですか？ 内容は「Ctrl+S で保存したページにログイン中のトークンが入り、公開リポジトリに漏れた件。原因・対処・再発防止」です。</p>
+
+<p><strong>山田喜三郎</strong>（07:48:58）</p><p>はい。</p>
+
+<p><strong>Claude Code</strong>（07:49:29）</p><p>知識ベースに 1 件足しました（KB-000013）。</p>
+<p><code>~/.claude/knowledge/2026-12-13_verified_ctrl_s_saved_chatgpt_page_carries_login_access_token_into_public_repo.md</code></p>
+<p><strong>書いた内容</strong><br />
+- <strong>原因</strong>：ChatGPT の画面は、ログイン中の情報（トークン・メールアドレス・ユーザー ID）をページの中に持っています。Ctrl+S で保存すると、それがそのまま HTML に入ります。保存したページを <code>.gitignore</code> の外に置き、「全部入れる」コミットで公開リポジトリに push しました。KB-000007（AWS の件）と同じ形の失敗なので、<code>related</code> でつないでいます。<br />
+- <strong>対処</strong>：今日の順番をそのまま書きました。まずトークンを無効にし（すべてのデバイスからログアウト）、次に git の管理から外し、force push する、という流れです。コピーして実行できるコマンド付きです。ログアウト直後に「不正確なコード」で弾かれ、コードの再送でやり直したら通ったことも書いておきました。<br />
+- <strong>再発防止</strong>：公開リポジトリに push する前に、トークンが無いかを <code>git grep</code> で確かめる 1 行も載せました。</p>
+<p>知識ベースの他のファイルも git の管理に入っていないので、このファイルも commit していません。</p>
+<p><strong>残り</strong><br />
+- imc の 2 つのコミット（<code>7e533b1</code>、<code>e0c5643</code>）が push されていません。<br />
+- 12/6 の「Kawasaki」のセッションは、山田さんの確認が要ります。<br />
+- 最初の記事を探索ログに記録する件（案 A）が、まだ決まっていません。</p>
+
+<h3>事故を知識に変換する</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>リポジトリから対象ファイルを外す処置と、事故の原因・対処を知識として保存する処置は別物である。後者が再発時の探索コストを下げる。過去の具体例と現在の具体例を関連づけるので、抽象的な教訓だけを残す場合より判断の根拠を追いやすい。</p></blockquote>
+<p><strong>山田喜三郎</strong>（07:51:23）</p><p>imc を push して</p>
+
+<p><strong>Claude Code</strong>（07:51:41）</p><p>imc を GitHub に push しました（<code>a21b13b..950a98a</code>）。</p>
+<ul>
+<li>もう 1 台の PC から入っていたコミット <code>a21b13b</code>（Teams のチャネルを足すスクリプト）の上に、私の 2 つのコミットを載せ直してから push しました。ぶつかる変更はありませんでした。</li>
+<li>載せ直したので、コミットの番号が変わりました。
+<ul>
+<li>HTML のメールを文字で表示する変更：<code>8ee9bdb</code></li>
+<li><code>imc_inbox_open.sh</code>：<code>950a98a</code></li>
+</ul></li>
+<li>載せ直したあとも、Python がエラーなく読み込めることを確かめました。</li>
+</ul>
+<p><strong>ついでに気づいたこと</strong>：もう 1 台の PC で足された <code>imc_teams_channel_add.sh</code> が、design.md・design.en.md のファイル一覧に載っていません。一覧と実際のファイルが食い違っています。今回の変更とは別のことなので、手は付けていません。</p>
+
+<p><strong>山田喜三郎</strong>（07:52:16）</p><p>design.md に imc_teams_channel_add.sh を足して push して</p>
+
+<p><strong>Claude Code</strong>（07:52:41）</p><p>design.md と design.en.md のファイル一覧に <code>imc_teams_channel_add.sh</code> を足し、GitHub に push しました（<code>950a98a..72cfb68</code>）。</p>
+<p>ファイル一覧には、ほかにも直したほうがよいところが 2 つ残っています。</p>
+<ul>
+<li><strong>Teams 関係のスクリプトがまだ載っていません。</strong> 一覧に無いのは次の 7 つです。
+<ul>
+<li><code>imc_teams_auth.sh/.py</code></li>
+<li><code>imc_teams_channel_list.sh/.py</code></li>
+<li><code>imc_teams_fetch.sh/.py</code></li>
+<li><code>imc_teams_graph.py</code></li>
+<li><code>imc_teams_message_fetch.sh/.py</code></li>
+<li><code>imc_teams_message_list.sh</code></li>
+<li><code>imc_teams_message_post.sh</code></li>
+</ul></li>
+<li><strong>design.en.md に日本語のままの行があります。</strong> <code>imc_morning_run.sh</code> の行と <code>_var/</code> の下の行です。</li>
+</ul>
+<p>どちらも、それぞれのスクリプトの先頭の説明コメントを読めば、同じ形で書き足せます。</p>
+<p>design.md・design.en.md のファイル一覧に Teams のスクリプト 7 つを足し、英語版の日本語のままの行を訳して、imc に push してよいですか？</p>
+
+<p><strong>山田喜三郎</strong>（07:55:12）</p><p>はい。</p>
+
+<p><strong>Claude Code</strong>（07:55:19）</p><p>英語版には日本語のままの行が 20 行ほどあります。CLAUDE.md では翻訳に <code>~/bin/translate.sh</code> を使う決まりなので、使い方を確かめます。</p>
+
+<p><strong>Claude Code</strong>（07:56:02）</p><p>design.md・design.en.md のファイル一覧（9 章）を直し、GitHub に push しました（<code>72cfb68..9af54d2</code>）。これで、一覧にあるファイルと実際のファイルが揃いました。</p>
+<ul>
+<li><strong>design.md</strong>：一覧に無かった Teams のスクリプト 7 つと、<code>teams_channels.local.tsv(.template)</code> を足しました。説明は、各スクリプトの先頭のコメントを 1 行にまとめたものです。
+<ul>
+<li><code>teams_channels.local.tsv</code> には「チーム名とチャネル名から勤め先が分かるので git の管理外」という理由を添えました。</li>
+</ul></li>
+<li><strong>design.en.md</strong>：9 章のブロックを、日本語版を <code>translate.sh</code> で訳したものに置き換えました。英語版のこのブロックに日本語は 0 行になりました。
+<ul>
+<li>訳では「経路」（mail / gmail / teams）が "channel" になっていました。Teams のチャネルと紛らわしいので、もとの英語版と同じ "route" に直しています。</li>
+</ul></li>
+</ul>
+<p><strong>ついでに気づいたこと</strong>：<code>translate.sh</code> を動かしたときに、<code>claude</code> のログインが <strong>2026-12-19〜22 に切れる</strong>という警告が出ました。それまでに <code>claude auth login</code> をし直さないと、翻訳ができなくなります。翻訳のほかにも <code>claude -p</code> を呼んでいるスクリプトがあれば、それも止まります。</p>
+
+<p><strong>山田喜三郎</strong>（07:56:30）</p><p>探索ログに記事を記録して</p>
+
+<p><strong>Claude Code</strong>（07:56:48）</p><p>これまでの探索ログのコミットも <code>exploration_log.jsonl</code> だけを変えていたので、それにならって README は作り直さずに commit します。</p>
+
+<p><strong>Claude Code</strong>（07:56:55）</p><p>記事を探索ログに記録し、commit しました（<code>6a2eb6b</code>）。push はしていません。</p>
+<ul>
+<li><strong>付けた場所</strong>：観測「求人の必須条件は経験年数。AI を使いこなす人の力は測れない」（<code>s1-observe-years</code>）の子として付けました。この観測のメモは最後が「note 記事の種」で終わっていたので、その種から書いた記事という位置づけです。</li>
+<li><strong>書いた内容</strong>：
+<ul>
+<li>題名と記事の URL</li>
+<li>要点：「優秀」は E(h) に縮められている、目的を定めよ、概念は思考のキャッシュ</li>
+<li>親の観測とのつながり：経験年数の必須条件は、E(h) への縮退の具体例</li>
+</ul></li>
+<li><strong>状態</strong>：「済み」（2026-12-13 07:01 公開）にしました。</li>
+<li>木の形で表示しても、親の下に正しく出ることを確かめました。</li>
+<li>README に埋め込んだ探索ログの木は、これまでどおり作り直していません。</li>
+</ul>
+<p>survival-strategy の今のコミットを GitHub に push しますか？</p>
+
+<p><strong>山田喜三郎</strong>（07:57:08）</p><p>はい。</p>
+
+<p><strong>Claude Code</strong>（07:57:19）</p><p>survival-strategy を GitHub に push しました（<code>e96230f..6a2eb6b</code>）。直前に確かめたところ、もう 1 台の PC からの新しいコミットはありませんでした。</p>
+<p>今日の件で、まだ山田さんに残っていることは次の 2 つです。</p>
+<ul>
+<li><strong>12/6 9:52 の「Kawasaki」のセッション</strong>：心当たりが無ければ、ChatGPT のパスワードを変えてください。</li>
+<li><strong><code>claude</code> のログインの期限（2026-12-19〜22）</strong>：それまでに <code>claude auth login</code> をし直してください。期限が切れると <code>translate.sh</code> などが止まります。</li>
+</ul>
+
+<h3>非同期の協働と権限の境界</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>ここまでに実装、翻訳、記録、同期という異なる活動が交錯している。それでも Claude は push や公開に関する判断を原則として山田さんに求めている。成果物を作る権限と、それを外部へ出す権限を別に扱おうとしている点に注目したい。ただし、これはこのログで観察された運用であり、AI の権限管理が技術的に強制されていることを意味しない。</p></blockquote>
+<h2>07:59–08:24　原因を遡る――画面と鍵をなぜ束ねたか</h2>
+<p><strong>山田喜三郎</strong>（07:59:18）</p><p>さて、この件を総括したい。そもそも普通にアプリを使っているだけで公開してはならない情報が公開されてしまうのか？</p>
+
+<p><strong>Claude Code</strong>（07:59:42）</p><p><strong>短い答え：はい、漏れることはあります。</strong> ただ、正確には「普通に使う」だけでは漏れません。どの手順も一つずつ見れば普通なのに、その組み合わせのどこにも「公開してよいか」を判断する場所が無かった、というのが今回の形です。</p>
+<p><strong>今回の流れ</strong></p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table2.png" alt="table2.png"></p>
+<p>秘密が生まれたのは ①②、公開されたのは ④ です。その間で「これは何か」を判断した人もプログラムもいませんでした。</p>
+<p><strong>なぜ気づけないのか</strong></p>
+<p>番外「段差」の話そのものだと思います。</p>
+<ul>
+<li><strong>「保存したページ」という分類が嘘だった。</strong> 人は「見た目の写し」という分類で考えますが、実際は「ログイン中の状態の写し」です。その差は目に見えません。</li>
+<li><strong>「自分のファイル」と「公開物」の境目を、<code>git add -A</code> は何の判断もせずに越える。</strong> CLAUDE.md には「公開するかどうかは公開の直前に判断する」とありますが、<code>all</code> のコミットにはその直前がありません。</li>
+</ul>
+<p>同じ形の事故は世の中でも起きています。2023 年に Okta のサポート窓口から情報が漏れた件では、利用者が調査のために渡したブラウザの通信記録（HAR ファイル）にセッションのトークンが入っていて、それが盗まれました。「アプリの状態を保存したファイル」はどれも同じ危険を持っています。ページの保存、通信記録、ログ、クラッシュダンプなどです。</p>
+<p><strong>安全保障戦略に当てはめると</strong></p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table3.png" alt="table3.png"></p>
+<p>記憶には「ChatGPT の記事は Ctrl+S から」とあります。共有 URL ではなく Ctrl+S を選んでいる理由は、記録が無いのでわかりません。共有 URL では取れないもの（画像など）があるのかもしれません（推測です）。理由によっては、原則 1 の手の打ち方が変わります。</p>
+<p><strong>原則として抜き出すなら（案）</strong></p>
+<blockquote>
+<p><strong>アプリの状態を保存したものは、資格情報を含むものとして扱え。公開の境界は機械で検査せよ。</strong></p>
+</blockquote>
+<p>AWS の件（KB-000007）から原則を抜き出したときと同じように、CLAUDE.md の安全保障戦略に実例として足すこともできます。</p>
+<p>まず教えてください。記事の材料を、共有 URL ではなく Ctrl+S で取っている理由は何ですか？</p>
+
+<p><strong>山田喜三郎</strong>（08:01:00）</p><p>その前に、存在しない情報は漏れない。そもそもなぜ公開すべきでない情報が存在するのか。そしてどこに？</p>
+
+<p><strong>Claude Code</strong>（08:01:31）</p><p>「存在しない情報は漏れない」から考え直すと、問いは 2 つになります。トークンはなぜ存在するのか、そしてどこに存在してしまったのか、です。</p>
+<p><strong>なぜ存在するのか：ログインした結果を使い回すため</strong></p>
+<ul>
+<li>Web の通信は、一回ごとに相手を覚えていません。クリックのたびにパスワードを入れるのは面倒です。</li>
+<li>そこで、一度ログインして「本人だ」と確かめた結果を、トークンという形で取っておきます。次からはそれを見せるだけで本人として扱われます。</li>
+<li>我々の言葉で言えば、トークンは<strong>認証という計算結果のキャッシュ</strong>、つまり二次情報です。消してもログインし直せば作れます（今朝やったとおりです）。</li>
+<li>このキャッシュには、<strong>持っている人が本人として扱われる</strong>（bearer）という性質があります。中身が写されれば、写した人も本人になります。</li>
+<li>これは<strong>時間軸の共有</strong>でもあります。過去のログインを、期限が切れるまで未来と共有している。CLAUDE.md の「期限のない鍵」と同じ種類のもので、期限があるぶん少しましなだけです。</li>
+</ul>
+<p>つまり、公開してはならない情報が存在する理由は、<strong>便利のために「本人であること」を、写せるデータとして作り置きしたから</strong>です。</p>
+<p><strong>どこに存在したのか：要らない場所に写しがあった</strong></p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table4.png" alt="table4.png"></p>
+<p><strong>最初の写しを要らない場所に置いたのは ChatGPT の作りです。</strong> ページの中で、「人に見せるもの」と「本人の証明」が<strong>束ねられて</strong>いました。Ctrl+S はその束をそのまま写したにすぎません。そこから先の 3 か所は、その写しをさらに写したものです。写すたびに存在する場所が 1 つずつ増え、最後の 1 か所が公開の場所でした。</p>
+<p><strong>そこから言えること</strong></p>
+<ul>
+<li><strong>ChatGPT の作りは変えられません。</strong> ですが、そこから先の写しは自分で選べます。持たない経路（ログインしていない状態で取れる共有 URL）を選ぶか、写すときにその部分を捨てるか、のどちらかです。「守るべきものを持たない」は、<strong>自分の手元に写しを増やさない</strong>ことだと言い換えられます。</li>
+<li>根本の対策は「写しても本人になれない」形の証明です。パスキーのように、秘密が機械の中から出てこないものを指します。さきほどのセキュリティの画面に「パスキーを追加」が勧められていたのは、この方向の話です。ただし、パスキーで守られるのはログインの時点までです。ログインのあとに作られるトークンは、今のところ写せるままです（推測です）。</li>
+</ul>
+<p>この整理で納得できたら、先ほどの質問に戻らせてください。記事の材料を、共有 URL ではなく Ctrl+S で取っている理由は何ですか？</p>
+
+<p><strong>山田喜三郎</strong>（08:02:41）</p><p>つまり、「疑似セッション」を実現するため。</p>
+
+<p><strong>Claude Code</strong>（08:02:50）</p><p>はい、そう言えます。</p>
+<ul>
+<li>HTTP の通信は、一回ごとに相手を忘れます。本当の意味での「つながり続けている状態」（セッション）は存在しません。</li>
+<li>そこで、リクエストのたびに同じトークンを添えることで、つながりが続いているように<strong>見せて</strong>います。トークンは、この疑似セッションの材料です。</li>
+<li><strong>疑似セッションを作るための代償が、写せる秘密</strong>です。続いているように見せるには、どのリクエストにも同じ証拠を添えるしかありません。その証拠を、写せるデータとして持つことになります。</li>
+</ul>
+<p>今日の記事とも重なります。「セッション」というモノは実在しません。あるのは、同じトークンでつながったリクエスト（コト）の束です。人が「ログインしている」と感じるのは、抽象化した結果を実在と取り違えているからで、だから「ページを保存しただけ」のファイルにセッションの実体が入っているとは思わない。疑似セッションという抽象化を忘れたことが、今回の段差でした。</p>
+<p>まとめると、この件の根っこは次の 3 つになります。</p>
+<ol>
+<li>疑似セッションのために、写せる秘密が作られる（ChatGPT の作り）</li>
+<li>その写しが、画面に出す情報と束ねられてページに入っていた（ChatGPT の作り）</li>
+<li>それをさらに写し、公開の境界を判断なしで越えた（こちらの手順）</li>
+</ol>
+<p>自分で変えられるのは 3 だけです。そのために、先ほどの質問の答えが要ります。記事の材料を、共有 URL ではなく Ctrl+S で取っている理由は何ですか？</p>
+
+<h3>安全保障の問いを、実装から目的へ遡らせる</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>「秘密をどう守るか」だけでなく「なぜその場所に秘密が存在するのか」と問い直している。表示したい情報と認証に必要な情報を区別する、責務分離の議論である。個別の漏洩対策から構造上の原因へ遡る探索になっている。なお、ログから観測できるのは保存されたページの挙動であり、サービスの内部設計全体や採用理由は確認されていない。</p></blockquote>
+<p><strong>山田喜三郎</strong>（08:06:08）</p><p>「共有URLには図、絵のデータが含まれていないから」だと思っています。</p>
+
+<p><strong>Claude Code</strong>（08:06:13）</p><p>「思っています」ということなので、手元のファイルで確かめます。同じ会話を、Ctrl+S で保存したものと共有 URL で取ったものの両方で持っている記事があれば、画像の数を比べられます。</p>
+
+<p><strong>Claude Code</strong>（08:06:19）</p><p>両方の形を持っている記事はありませんでした。そこで、それぞれの形に会話の中の画像が入っているかを別々に調べます。</p>
+
+<p><strong>Claude Code</strong>（08:07:10）</p><p><strong>確かめた結果</strong></p>
+<p><strong>「共有 URL では図が取れない」は、その通りでした。</strong><br />
+- 共有 URL から取ったページ 6 件には、画像を指すものが 1 つもありませんでした。<br />
+- Ctrl+S で保存したほうには会話の画像が入っていました。今日の記事の題名の画像（<code>title.png</code>）は、保存したページの中の画像を 1280×670 に縮めたものと、ピクセル単位で一致しました。<br />
+- 表と図（<code>table1/2.png</code>、<code>diagram1.png</code>）は手元で作ったもので、ChatGPT から取ったものではありません。</p>
+<p><strong>漏れの原因がもう一段はっきりしました。</strong><br />
+- 保存した 6 件のうち 5 件は<strong>共有ページ</strong>を保存したものでした。共有ページは誰でも見られるページです。<br />
+- それでも 6 件すべてに <code>"authStatus":"logged_in"</code> が入っていました。<strong>ログインしたままのブラウザで開いた</strong>ので、公開のページにも自分のトークンが埋め込まれていた、ということです。<br />
+- 一方、共有 URL を取得するスクリプトはログインせずに取るので <code>"logged_out"</code> で、トークンは入っていません。</p>
+<p><strong>手順の直し方（案）</strong></p>
+<p>ログインしていない窓で共有ページを開いて Ctrl+S します。たとえば Chrome のシークレットウィンドウ（Ctrl+Shift+N）です。</p>
+<ul>
+<li>こうすれば、保存したファイルにはトークンが<strong>最初から存在しません</strong>。「守るべきものを持たない」そのものです。</li>
+<li>人がブラウザの標準機能で保存する手順はそのままなので、利用規約についての判断も変わりません。</li>
+<li><strong>まだ確かめていないこと</strong>：ログインしていない状態でも、共有ページに生成した画像が表示されるかどうか。次の記事のときに一度試す必要があります。</li>
+<li>念のための二重の守りとして、保存したページを取り込むスクリプトの入口で <code>"logged_in"</code> を見つけたら止める、という検査を足すこともできます。人がうっかり普通の窓で保存しても、そこで止まります。</li>
+</ul>
+<p>記憶「ChatGPT の記事は Ctrl+S から」の手順を、「シークレットウィンドウで共有ページを開いて Ctrl+S」に書き換えてよいですか？ 画像が出るかどうかは未確認、という注記も付けます。</p>
+
+<p><strong>山田喜三郎</strong>（08:08:19）</p><blockquote>
+<p>ログインしていない窓</p>
+</blockquote>
+<p>どうやって作ればいいですか？</p>
+
+<p><strong>Claude Code</strong>（08:08:25）</p><p>Chrome では、<strong>シークレットウィンドウ</strong>がそれに当たります。</p>
+<ol>
+<li>Chrome で <strong>Ctrl+Shift+N</strong> を押す。右上の「︙」メニューから「新しいシークレット ウィンドウ」を選んでも同じです</li>
+<li>黒っぽい窓が開き、「シークレット モードです」と出ます。この窓には、ふだんのログインの情報（Cookie）が引き継がれません</li>
+<li>アドレス欄に ChatGPT の共有 URL を貼って開く</li>
+<li>画像が全部表示されるまで待つ</li>
+<li>Ctrl+S →「ウェブページ、完全」で保存する</li>
+<li>保存が終わったら窓を閉じる。閉じると、その窓で受け取った Cookie も消えます</li>
+</ol>
+<p><strong>気をつける点</strong><br />
+- <strong>シークレットウィンドウの中で ChatGPT にログインしないでください。</strong> ログインすると、元の状態（logged_in）に戻ります。画面に「ログイン」ボタンが出ていれば、ログインしていない状態です。<br />
+- 拡張機能は、ふつうシークレットウィンドウでは動きません。保存には影響しないはずです（推測です）。</p>
+<p><strong>試すときに見てほしいこと</strong><br />
+- 生成した画像が、ログインしていない状態でも表示されるか<br />
+- 長い会話が最後まで表示されるか</p>
+<p>保存したファイルを渡してもらえれば、トークンが無いこと（<code>logged_out</code>）と画像が入っていることを、私が確かめます。</p>
+
+<p><strong>山田喜三郎</strong>（08:10:43）</p><p>こうですか？<br />
+[Image #10]</p>
+
+<p><strong>Claude Code</strong>（08:10:49）</p><p>はい、それで合っています。右上に「シークレット」と出ていて、「ログイン」ボタンも表示されているので、ログインしていない状態です。</p>
+<p>保存する前に、次の 2 つを確かめてください。</p>
+<ol>
+<li><strong>ページの一番上までスクロールする。</strong> ChatGPT は画面の近くにある発言しか HTML に置かないので、一度一番上まで行き、ゆっくり一番下まで戻ってください。今日の観測で、長い会話が途中までしか保存されないことがありました。</li>
+<li><strong>生成した画像が表示されているか見る。</strong> この会話に画像があれば、それがログインしていない状態でも出るかどうかが、今回の確認の要です。</li>
+</ol>
+<p>そのうえで Ctrl+S →「ウェブページ、完全」で保存してください。</p>
+<p><strong>保存先</strong>：これまでどおり <code>note-article-manager/chatgpt_static_htmls/2026-12-13_2/</code> にしてください。そこは <code>.gitignore</code> に入っているので、万一トークンが入っていても git には入りません。</p>
+<p>保存したら、場所を教えてください。私が次の 3 つを確かめます。<br />
+- トークンが入っていないか（<code>logged_out</code> になっているか）<br />
+- 画像が入っているか<br />
+- 会話が最後まで入っているか</p>
+
+<p><strong>山田喜三郎</strong>（08:14:25）</p><p>[Image #11]</p>
+
+<p><strong>Claude Code</strong>（08:14:31）</p><p>ログインしていない状態でも、生成した画像が表示されました。共有 URL を取得するスクリプトでは取れなかったものです。これで「ログインしていない窓で Ctrl+S」の手順でも、画像まで残せる見込みが立ちました。</p>
+<p>なお、1 枚目の画面とは URL が違います（<code>6b1dd44a…</code> → <code>6b1dd51f…</code>）。画像を作ったあとで共有し直したものだと思います（推測です）。こちらの新しいほうを保存してください。</p>
+<p>このまま次の手順で保存してください。</p>
+<ol>
+<li>一度ページの一番上までスクロールし、一番下まで戻る（発言が全部読み込まれるように）</li>
+<li>Ctrl+S →「ウェブページ、完全」</li>
+<li>保存先は <code>note-article-manager/chatgpt_static_htmls/2026-12-13_2/</code></li>
+</ol>
+<p>保存したら教えてください。トークンが無いこと、画像が入っていること、会話が欠けていないことを確かめます。</p>
+
+<p><strong>山田喜三郎</strong>（08:18:10）</p><p>保存しました。</p>
+
+<p><strong>Claude Code</strong>（08:18:43）</p><p>保存したページを確かめました。</p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table5.png" alt="table5.png"></p>
+<p><strong>トークンが入らない保存のしかたはできました。</strong> 画像は Ctrl+S では残らないので、別に取ってください。同じシークレットウィンドウで、画像の右下にある <strong>↓（ダウンロード）ボタン</strong>を押せば保存できます（推測です）。保存先は同じ <code>2026-12-13_2/</code> でよいです。</p>
+<p>なお、記憶の観測にあった「<code>blob:</code> で本体が保存されないことがある」が、今回もそのまま起きた形です。</p>
+<p>これで、手順は次のようになります。</p>
+<ol>
+<li>Ctrl+Shift+N でシークレットウィンドウを開き、共有 URL を開く</li>
+<li>一番上までスクロールしてから戻る</li>
+<li>Ctrl+S →「ウェブページ、完全」で <code>chatgpt_static_htmls/&lt;日付&gt;_&lt;連番&gt;/</code> に保存する</li>
+<li>生成した画像は ↓ ボタンで同じ場所に保存する</li>
+</ol>
+<p>画像を保存したら教えてください。ファイルが正しく取れているかを確かめます。</p>
+<p>この 4 つの手順で、記憶「ChatGPT の記事は Ctrl+S から」の手順を書き換えてよいですか？</p>
+
+<p><strong>山田喜三郎</strong>（08:23:51）</p><p>画像も保存しました。</p>
+
+<p><strong>Claude Code</strong>（08:24:07）</p><p>取れていました。どちらのファイルも問題ありません。</p>
+<ul>
+<li><strong>HTML</strong>（保存し直したもの）：トークン、ログイン中の印、ユーザー ID、メールアドレス、すべて 0 件です。</li>
+<li><strong>画像</strong>（<code>title.png</code>、1536×1024）：同じ 4 つを調べて 0 件でした。画像の中に埋め込まれた情報は <code>caBX</code> が 1 つだけです。これは C2PA という「AI が作った画像だ」と示すための出どころの証明で、個人の情報ではありません（中身までは読んでいないので、推測です）。</li>
+</ul>
+<p><strong>総括：手順を直したことで、トークンはファイルに最初から存在しなくなりました。</strong></p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table6.png" alt="table6.png"></p>
+<p>画像については、前より確実になりました。</p>
+<p>記憶「ChatGPT の記事は Ctrl+S から」の手順を、この 4 つの手順（シークレットウィンドウ → スクロール → Ctrl+S → ↓ で画像）に書き換えてよいですか？</p>
+
+<h3>要求の背後にある目的</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>山田さんが欲しいのはブラウザの保存機能それ自体ではなく、会話の文章と画像を記事にするための素材である。共有 URL では画像を取得できないという問題を実際の保存結果と比較し、手段に無関係な状態情報を持ち込まない経路を探している。</p>
+<p>この事例は『安全か便利か』という二択にせず、入出力と責務を定義し直している点が重要である。</p></blockquote>
+<h2>08:25–09:42　安全な記事作成手順の再設計</h2>
+<p><strong>山田喜三郎</strong>（08:25:26）</p><p>手順が更に煩雑になりました（笑）。画像が10枚あったら10回「名前をつけて保存」しなければならない。</p>
+
+<p><strong>Claude Code</strong>（08:25:44）</p><p>確かに、手間が 1 つ増えました（笑）。ただ、手元の実績を見ると、10 回にはまずなりません。</p>
+<ul>
+<li>これまで Ctrl+S で保存した 5 件の会話で、生成した画像は <strong>どれも 1 枚</strong> でした（もう 1 枚の <code>ky.png</code> はアカウントのアイコンです）。</li>
+<li>記事の表や図は手元で作っていて（<code>table*.png</code>、<code>diagram1.svg</code>）、ChatGPT から取っているのは題名の画像だけです。</li>
+</ul>
+<p>なので、今の作り方なら、増える手間は「↓ を 1 回押す」です。</p>
+<p>それでも画像が多い記事が出てきたときのために、案を並べておきます。</p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table7.png" alt="table7.png"></p>
+<p><strong>おすすめは A のままにし、画像が多い記事が実際に出てきたら考え直すことです。</strong> 「いつか 10 枚になるかも」に備えて仕組みを作るのは、CLAUDE.md の「共通化せざるを得ないものだけを共通化せよ」の時間軸の版に当たると思います。</p>
+<p>どの案にするか決まったら、記憶「ChatGPT の記事は Ctrl+S から」の手順をそれに書き換えます。</p>
+
+<p><strong>山田喜三郎</strong>（08:26:48）</p><p>今の手順の中に、自動化できるものはありますか？</p>
+
+<p><strong>Claude Code</strong>（08:26:55）</p><p>手順の中で、人がやるべきところとスクリプトに任せられるところを分けるために、既にある道具を確かめます。</p>
+
+<p><strong>Claude Code</strong>（08:27:13）</p><p>あります。ただし、次の 2 つの理由で、<strong>ブラウザの中の操作（スクロール、Ctrl+S、↓）は人の手に残ります</strong>。</p>
+<ul>
+<li>利用規約：会話をプログラムで抜き出すことに触れるおそれがあります。人がブラウザの標準機能で保存するから、それと区別できるという前提でした。</li>
+<li>CLAUDE.md：AI がブラウザをクリックなどで操作することは禁止です。</li>
+</ul>
+<p>自動化できるのは、その<strong>前と後</strong>です。CLAUDE.md の「非同期処理モデル」（人の作業をスクリプトが待ち、人の出口を検証してから次へ渡す）の形になります。</p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table8.png" alt="table8.png"></p>
+<p>1〜4 を順に呼ぶまとめのスクリプトを 1 本置けば、人がやることは「コマンドを 1 つ打つ → ブラウザで 3 つの操作 → Enter」になります。</p>
+<p><strong>おすすめの順番</strong><br />
+- まず <strong>4（確かめる道具）</strong> を作るのがよいと思います。今朝の事故は「公開の前に誰も確かめなかった」ことが原因なので、ここを機械にするのが一番効きます。push の前の検査にも同じものを使えます。<br />
+- 次が 1・2 です。<br />
+- 5 は量が多いので、別に考えます。</p>
+<p>別件で 1 つ気づいたことがあります。既にある <code>chatgpt_session_import.sh</code> は、「Windows 側のブラウザ拡張」が書き出したものを読む作りです。その拡張は、ログインした窓のページを読めるはずです（推測です）。今回の話の「秘密を読める者」に当たるので、何の拡張なのかを一度確かめておくとよいと思います。</p>
+<p>note-article-manager の tools/ に、4 の確かめる道具（<code>chatgpt_saved_page_check.sh</code> と <code>.py</code>）を作ってよいですか？</p>
+
+<p><strong>山田喜三郎</strong>（08:33:10）</p><p>はい。</p>
+
+<p><strong>Claude Code</strong>（08:33:25）</p><p>作ります。仕様は次のとおりです。</p>
+<ul>
+<li>呼び方：<code>chatgpt_saved_page_check.sh &lt;保存先のフォルダー&gt; &lt;tsv|json&gt;</code></li>
+<li>出力：1 行に 1 項目の確認結果（項目、ok / ng / info、詳しい内容）を stdout に出します。秘密の<strong>値そのものは出しません</strong>（数だけ）。</li>
+<li>exit code：0 = すべて ok、1 = 使い方の誤り、2 = ng がある</li>
+</ul>
+<p>既存の道具の書き方に合わせるため、先に 1 本読みます。</p>
+
+<p><strong>Claude Code</strong>（08:34:02）</p><p>道具を一覧にした文書はありませんでした。新しい 2 ファイルだけを commit します。</p>
+
+<p><strong>Claude Code</strong>（08:34:14）</p><p>ChatGPT の保存ページを検査する道具 <code>chatgpt_saved_page_check</code> を作り、note-article-manager に commit しました（<code>7fdd738</code>）。push はしていません。</p>
+<p><strong>使い方</strong></p>
+<pre><code>tools/chatgpt_saved_page_check.sh chatgpt_static_htmls/2026-12-13_2 tsv</code></pre>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table9.png" alt="table9.png"></p>
+<p>ng が 1 つでもあれば exit 2 で終わり、stderr に次にやることを出します。今日の 3 件の保存で、それぞれ期待どおりの結果になることを確かめました。</p>
+<p><strong>ついでに気づいたこと</strong>：今日の記事「モノは実在しない」の材料になった保存ページ（<code>2026-12-13_1</code>）には、<code>data-virtualized-turn</code> が 12 件ありました。これは保存されなかった発言の印です。記事が別の経路（ブラウザ拡張の書き出しなど）の材料から作られていれば問題ありません。保存ページだけから作っていた場合は、記事の元になった会話の一部が欠けていたかもしれません（推測です）。</p>
+<p><strong>次の候補</strong><br />
+- 1・2 の準備をする道具：保存先のフォルダーを作り、シークレットウィンドウで共有 URL を開く<br />
+- 1〜4 を順に呼んで人の作業を待つ、まとめのスクリプト<br />
+- 記憶「ChatGPT の記事は Ctrl+S から」の手順の書き換え<br />
+- note-article-manager の push</p>
+
+<p><strong>山田喜三郎</strong>（08:37:02）</p><p>その順番で全部やりましょう。</p>
+
+<p><strong>Claude Code</strong>（08:37:11）</p><p>4 つとも、この順で進めます。まず、ブラウザを開く既存のスクリプトのやり方を確かめます。</p>
+
+<p><strong>Claude Code</strong>（08:38:08）</p><p><strong>3. 記憶の手順の書き換え</strong></p>
+
+<p><strong>Claude Code</strong>（08:38:22）</p><p><strong>4. note-article-manager の push</strong>（公開リポジトリなので、送り出すコミットに秘密が無いことを先に確かめます）</p>
+
+<p><strong>Claude Code</strong>（08:38:45）</p><p>その画面は、私が試しを間違えたときに開いたものです。すみません。</p>
+<ul>
+<li>道具を試すときに、でたらめな共有 URL（<code>share/abc</code>）を渡してしまいました。それが検査を通ってしまい、シークレットウィンドウで開かれました。存在しない共有ページなので、ChatGPT がログイン画面に飛ばしています。</li>
+<li><strong>何も入力せずに、このタブを閉じてください。</strong> ここでログインすると、シークレットウィンドウでもログインした状態になります。</li>
+<li>同じときに、クリップボードの中身が保存先のパスに書き換わっています。直前に何かをコピーしていた場合、それは消えています。</li>
+<li>原因は 2 つで、どちらも直しました。
+<ul>
+<li>URL の検査が甘く、<code>abc</code> のような URL を通していた。今は本物の共有 ID の形（UUID）しか通しません。</li>
+<li>端末があるかの確かめが甘く、準備の道具が先に動いてしまった。今は準備の前に止まります。</li>
+</ul></li>
+<li>作られた空のフォルダーは消してあります。</li>
+</ul>
+<p>ひとつ良い知らせもあります。この画面のおかげで、<strong>シークレットウィンドウで開く部分がちゃんと動く</strong>ことが確かめられました。</p>
+<p><strong>4 つとも済みました</strong></p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table10.png" alt="table10.png"></p>
+<p><strong>次の記事からの手順</strong></p>
+<pre><code>cd ~/note-article-manager
+tools/chatgpt_saved_page_capture.sh https://chatgpt.com/share/&lt;共有ID&gt;</code></pre>
+<p>人がやることは次の 3 つです。</p>
+<ol>
+<li>開いたシークレットウィンドウで、一番上までスクロールして戻る</li>
+<li>Ctrl+S → 保存の画面でパスを貼って保存し、生成した画像は ↓ で保存する</li>
+<li>端末に戻って Enter を押す</li>
+</ol>
+<p><strong>まだ試していないこと</strong>：本物の共有 URL で、ブラウザで保存して Enter を押し、検査が ok になるまでの通しの流れです。次の記事のときに、それが最初の試しになります。</p>
+
+<h3>検査するプログラムもまた検査対象</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>安全性を点検する道具を作っただけでは、正しく点検できるとは限らない。既知の異常例と正常例を使って振る舞いを観測する発想がここにも現れる。一方、試作の副作用という別の問題も生じている。検査対象、検査器、検査結果を同一視しないことが、次の設計判断に必要になる。</p></blockquote>
+<p><strong>山田喜三郎</strong>（08:40:09）</p><p>いまテストに使っている記事を投稿したいと思います。</p>
+
+<p><strong>Claude Code</strong>（08:40:14）</p><p>記事にする流れを確かめます。保存したもの（<code>2026-12-13_2</code>）から記事のフォルダーを作る道具はまだ無いので、前の記事（386）がどう作られたかと、リポジトリの手順書を見ます。</p>
+
+<p><strong>Claude Code</strong>（08:40:20）</p><p>記事を作る手順は <code>instructions_to_ai_agent.md</code> に書かれています。保存したページから記事を始める部分を読みます。</p>
+
+<p><strong>山田喜三郎</strong>（08:40:29）</p><p>[Request interrupted by user]</p>
+
+<p><strong>山田喜三郎</strong>（08:41:21）</p><p>コピー済みのデータは無視してください。邪魔なら消しても構いません。</p>
+
+<p><strong>Claude Code</strong>（08:41:25）</p><p>「コピー済みのデータ」がどれを指すのか、記事のフォルダーや下書きの中に「AIとの責務分界」の写しが無いかを探します。</p>
+
+<p><strong>Claude Code</strong>（08:41:30）</p><p>リポジトリの中には、新しい記事の写しは見当たりませんでした。ブラウザ拡張が書き出す場所（<code>/mnt/c/Temp</code>）と、<code>drafts/</code>・<code>incoming/</code> も見ます。</p>
+
+<p><strong>山田喜三郎</strong>（08:42:16）</p><p>[Request interrupted by user]</p>
+
+<p><strong>山田喜三郎</strong>（08:43:02）</p><p>[Image #13]<br />
+この状態から始めて、1 から note 記事を作成したいのです。新しい手順で。</p>
+
+<p><strong>Claude Code</strong>（08:43:14）</p><p>わかりました。今開いている会話の画面から始めて、新しい手順で通しで作りましょう。さきほど保存した <code>2026-12-13_2</code> は使いません。邪魔にはならないので残しておきます。</p>
+<p><strong>全体の流れ</strong></p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table11.png" alt="table11.png"></p>
+<p><code>capture.sh</code> は端末で Enter を待つ作りですが、今回は私がこの会話の中で 2 と 4 を順に呼びます。山田さんの「保存しました」が、その Enter の代わりです。</p>
+<p><strong>まず 1 をお願いします。</strong></p>
+<ol>
+<li>画面右上の共有のアイコン（四角から上向きの矢印）を押す</li>
+<li>「リンクを作成」（または「リンクをコピー」）を押す</li>
+<li>コピーされた <code>https://chatgpt.com/share/…</code> を、ここに貼ってください</li>
+</ol>
+
+<p><strong>山田喜三郎</strong>（08:43:56）</p><p>https://chatgpt.com/share/6b1ddc2c-c684-83ec-8ae9-dec440cdda69</p>
+
+<p><strong>Claude Code</strong>（08:44:01）</p><p>Chrome のシークレットウィンドウで共有ページを開きました。保存先のパスは、もうクリップボードに入っています。</p>
+<p><strong>3 をお願いします。</strong></p>
+<ol>
+<li>開いたシークレットウィンドウで、一番上までスクロールしてから一番下まで戻る</li>
+<li><strong>Ctrl+S</strong> → 保存の画面で、ファイル名の欄の上にある場所の欄（またはファイル名の欄）に <strong>Ctrl+V</strong> でパスを貼って Enter。そのフォルダーに移動したら、種類を「ウェブページ、完全」にして保存</li>
+<li>生成した画像の <strong>↓</strong> ボタンを押し、同じフォルダーに保存する。画像の保存の画面でも、Ctrl+V でパスを貼れます</li>
+<li>終わったら「保存しました」と教えてください</li>
+</ol>
+<p>保存先：<code>\\wsl.localhost\Ubuntu\home\developer\note-article-manager\chatgpt_static_htmls\2026-12-13_3</code></p>
+
+<p><strong>山田喜三郎</strong>（08:47:43）</p><p>[Image #14]</p>
+
+<p><strong>Claude Code</strong>（08:47:46）</p><p>ダウンロードの一覧に、気になる表示が 2 つあります。</p>
+<ul>
+<li>画像（<code>ChatGPT Image 2026年12月13日 08_47_02.png</code>）が「問題が発生しました」になっています。</li>
+<li><code>AIとの責務分界.html</code> が <strong>10 B</strong> しかありません。ふつうは 700 KB ほどあるはずです。</li>
+</ul>
+<p>保存先のフォルダーを確かめます。</p>
+
+<p><strong>Claude Code</strong>（08:48:04）</p><p>保存はうまくいっていませんでした。</p>
+<ul>
+<li>フォルダーの中にあるのは、空の <code>AIとの責務分界_files/</code> だけです。<strong>HTML 本体はありません</strong>（一覧の「10 B・完了」は、中身が書き込まれなかったということだと思います）。</li>
+<li>画像は「問題が発生しました」で、保存されていません。</li>
+<li>Windows の「ダウンロード」フォルダーにも、今回の時刻のファイルはありません。</li>
+</ul>
+<p>原因はまだわかりません（以下は推測です）。Chrome は保存のとき、いったん一時ファイルに書いてから名前を変えます。保存先が WSL の中（<code>\\wsl.localhost\…</code>）だと、その名前の変更が失敗することがあるのかもしれません。前回の <code>2026-12-13_2</code> はうまくいったので、毎回ではないようです。</p>
+<p><strong>次の順で試してください。</strong></p>
+<ol>
+<li>まず、同じ場所にもう一度保存する
+<ul>
+<li>画像は、ダウンロードの一覧にある「もう一度試す」を押す</li>
+<li>HTML は、もう一度 Ctrl+S で同じフォルダーに保存する（上書きの確認が出たら「はい」）</li>
+</ul></li>
+<li>それでも失敗したら、<strong>Windows の「ダウンロード」フォルダー</strong>（保存の画面で最初に出る場所）に保存してください。そこから <code>2026-12-13_3</code> へは、私が移します。</li>
+</ol>
+<p>前回の <code>2026-12-13_2</code> のときに保存の画面でどこを指定したか覚えていれば、それも教えてください。うまくいった方法に揃えられます。</p>
+
+<p><strong>山田喜三郎</strong>（08:50:39）</p><p>WindowsからWSLへはコピーできないようです。いつも、こうしています。<br />
+developer@PC-KISABURO:foo$ cp -r /mnt/c/Temp/foo.png .</p>
+
+<p><strong>Claude Code</strong>（08:50:51）</p><p>わかりました。Windows から WSL の中へは直接書き込めないので、いつもどおり <strong>Windows 側（<code>C:\Temp</code>）に保存してから WSL へコピーする</strong>形に、道具を合わせます。</p>
+<ul>
+<li><code>prepare</code>：保存先を <code>C:\Temp\chatgpt_static_htmls\&lt;日付&gt;_&lt;連番&gt;\</code> に作り、そのパスをクリップボードに入れる</li>
+<li>新しく <code>collect</code> を足す：その Windows 側のフォルダーを、リポジトリの <code>chatgpt_static_htmls/&lt;日付&gt;_&lt;連番&gt;/</code> にコピーし、コピーが合っていれば Windows 側の写しを消す（写しを残さないため）</li>
+<li><code>capture</code>：<code>prepare</code> → 人の保存を待つ → <code>collect</code> → <code>check</code> の順にする</li>
+</ul>
+<p>先に、今回できた空のフォルダーを片付けます。</p>
+
+<p><strong>Claude Code</strong>（08:51:03）</p><p>次に、Windows 側から WSL へ移す <code>collect</code> を作ります。</p>
+
+<p><strong>Claude Code</strong>（08:51:16）</p><p>Ok, now update capture.sh to insert collect, and test collect with a dummy staging dir (safe: under /mnt/c/Temp, my own test files).</p>
+
+<p><strong>Claude Code</strong>（08:51:35）</p><p>道具の直しが済みました。新しい保存先を作り、もう一度シークレットウィンドウで開きます。</p>
+
+<p><strong>Claude Code</strong>（08:51:40）</p><p>保存先を Windows 側に変えて、もう一度シークレットウィンドウで開きました。</p>
+<p><strong>保存先</strong>（クリップボードに入っています）：<code>C:\Temp\chatgpt_static_htmls\2026-12-13_3</code></p>
+<ol>
+<li>一番上までスクロールしてから戻る</li>
+<li><strong>Ctrl+S</strong> → 場所の欄に Ctrl+V で貼って Enter →「ウェブページ、完全」で保存</li>
+<li>生成した画像の <strong>↓</strong> を押し、同じ場所に保存する</li>
+</ol>
+<p>さっきのシークレットウィンドウが開いたままなら、そちらは閉じてかまいません。終わったら教えてください。WSL へ移して（<code>collect</code>）、検査（<code>check</code>）まで続けて行います。</p>
+
+<p><strong>山田喜三郎</strong>（08:55:38）</p><p>保存しました。</p>
+
+<p><strong>Claude Code</strong>（08:57:35）</p><p>表が 1 つあります。手順書どおり、表を画像（<code>table1.png</code>）にします。</p>
+
+<p><strong>山田喜三郎</strong>（08:57:43）</p><p>[Request interrupted by user]</p>
+
+<p><strong>山田喜三郎</strong>（08:58:16）</p><p>いや、この対話は最後までそのまま投稿したいです。</p>
+
+<h3>前例は目的を知らない</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>AI は既存記事から作業手順を推定したが、山田さんの目的は今回の対話を最後までそのまま残すことだった。ここでは、もっともらしい経験則と個別の要求が衝突した。不要な処理を取りやめ、目的に合う成果物を作り直す。このような訂正も、協働の一部である。</p></blockquote>
+<p><strong>Claude Code</strong>（09:00:10）</p><p>Now open for the user per the fixed procedure (VS Code + Chrome — human-facing).</p>
+
+<p><strong>Claude Code</strong>（09:00:26）</p><p>記事 387「AIを人だと思え💢」の HTML ができました。VS Code と Chrome で開いてあります。ここからは山田さんの編集の番です。</p>
+<p><strong>ここまでの通しの流れ（新しい手順）</strong></p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table12.png" alt="table12.png"></p>
+<p><strong>編集で見てほしいところ</strong><br />
+- <strong>ハッシュタグ</strong>（最後の行）：<code>#シン・対話篇 #AIを人だと思え #仕事の移譲 #AI協働 #マネジメント #ChatGPT</code> は私の仮のものです。<br />
+- <strong>最初の発言</strong>：Codex との対話を貼った部分が <code>```css</code> のコードブロックになっています。「Worked for 1m 42s • 05:41」という行も入っています。そのままにするかどうか決めてください。<br />
+- <strong>題名</strong>：今は「AIを人だと思え💢」だけです。386 のように「——」でサブタイトルをつなげるなら、HTML の <code>&lt;title&gt;</code> を変えてください。<code>sync_article_title.py</code> が、フォルダー名などをそれに合わせます。</p>
+<p><strong>編集が終わったら教えてください。</strong> そのあと私が次の 3 つを行います。<br />
+- <code>sync_article_title.py</code> で題名を揃える<br />
+- <code>note_import.xml</code> を作る<br />
+- 記事を commit する</p>
+<p>note へのインポートと、公開ボタンを押すのは山田さんです。アイキャッチ（題名の画像）は、インポートのあとに note の編集画面で設定します。生成した画像は 1536×1024 で、note の推奨は 1280×670 です。縦横の比が違うので、切り抜くかどうかもあとで決めましょう。</p>
+
+<p><strong>山田喜三郎</strong>（09:09:08）</p><p>校閲しました。OK です。</p>
+
+<p><strong>Claude Code</strong>（09:09:12）</p><p>題名は変わっていなかったので、名前の付け直しはありませんでした。note のインポート用ファイルを作ります。</p>
+
+<p><strong>Claude Code</strong>（09:09:37）</p><p>note にインポートする準備ができました。</p>
+<ul>
+<li><code>note_import.xml</code> を作りました。XML として正しく読めること、題名が「AIを人だと思え💢」であること、本文の画像 2 つ（<code>table1.png</code>、<code>figure1.png</code>）が公開 URL を指していることを確かめました。トークンなどの秘密は 0 件です。</li>
+<li><code>article.html</code> と <code>note_import.xml</code> を commit し、push しました（<code>c670d53..0f5db53</code>）。</li>
+</ul>
+<p><strong>ここからは山田さんの作業です</strong><br />
+1. note で「自分の記事」→「インポート」→ <strong>WXR 形式</strong> を選ぶ<br />
+2. 次のファイルをアップロードする<br />
+<code>\\wsl.localhost\Ubuntu\home\developer\note-article-manager\articles\387_AIを人だと思え💢\note_import.xml</code><br />
+（ファイルを選ぶ画面のアドレス欄に貼れば開けるはずです。開けなければ言ってください。<code>C:\Temp</code> に写します）<br />
+3. 完了のメールが来たら下書きを開き、本文・画像 2 枚・日時を確かめる<br />
+4. アイキャッチを設定して公開する</p>
+<p>インポートは取り消せず、終わるまで次のインポートはできません。</p>
+<p><strong>アイキャッチについて</strong>：生成した画像は 1536×1024（3:2）で、note の推奨は 1280×670（およそ 1.91:1）です。</p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table13.png" alt="table13.png"></p>
+<p>公開したら URL を教えてください。<code>publication.yml</code> と探索ログに記録します。</p>
+
+<p><strong>山田喜三郎</strong>（09:13:28）</p><p>適当な間隔でメールをチェックして、「インポート完了」の通知が来ていたら手順を先へ進めてください。</p>
+
+<p><strong>Claude Code</strong>（09:13:56）</p><p>まだ何も届いていません（「受け付けました」も、まだです）。待つ処理を始めます。</p>
+
+<p><strong>Claude Code</strong>（09:14:08）</p><p>note のインポート結果のメールを待つ処理を、裏で動かしました。</p>
+<ul>
+<li><strong>やり方</strong>：2 分おきに Gmail を取り込み、09:09 以降に届いた件名に「インポート」を含むメールを探します。</li>
+<li><strong>止まる条件</strong>：「完了」「失敗」「エラー」「できません」のどれかが件名に入ったメールが届いたときです。「受け付けました」では止まりません。</li>
+<li><strong>区切り</strong>：6 時間たっても届かなければ止まります。そのときは知らせるので、続けるかどうか決めてください。</li>
+<li><strong>今の状態</strong>：09:09 以降のインポートのメールは、まだ 1 通も届いていません。「受け付けました」も来ていないので、もしアップロードがまだなら、先にお願いします。</li>
+</ul>
+<p><strong>完了のメールが届いたら</strong><br />
+- 私から通知を送ります。<br />
+- 下書きを確かめ、アイキャッチを設定し、公開ボタンを押すのは山田さんです。私は note の画面を操作しないので、ここは代われません。<br />
+- そのあと私が、<code>sync_note_publications.py</code> で note の公開記事の一覧から URL を取り、<code>publication.yml</code> に記録します。</p>
+<p><strong>失敗のメールが届いたら</strong>、本文を読んで原因を報告します。</p>
+<p>アイキャッチの件がまだ決まっていません。A（元の画像のまま、note に任せる）と B（私が 1280×670 の <code>title.png</code> を作る）のどちらにしますか？</p>
+
+<p><strong>山田喜三郎</strong>（09:25:18）</p><p>元の画像のままでいいです</p>
+
+<p><strong>Claude Code</strong>（09:25:22）</p><p>わかりました。アイキャッチは元の画像（<code>figure1.png</code> と同じもの、1536×1024）をそのまま使い、私は <code>title.png</code> を作りません。</p>
+<p>note の編集画面で画像を選ぶときは、Windows 側からこのファイルを開いてください。</p>
+<p><code>\\wsl.localhost\Ubuntu\home\developer\note-article-manager\articles\387_AIを人だと思え💢\figure1.png</code></p>
+<p>インポート結果のメールは、裏で待ち続けています。届いたら知らせます。</p>
+
+<p><strong>山田喜三郎</strong>（09:26:53）</p><p>インポートしました。</p>
+
+<p><strong>Claude Code</strong>（09:26:55）</p><p>Ok. The background poll will catch the mail. Just acknowledge briefly.</p>
+<p>インポートの操作、ありがとうございます。結果のメールは、裏で動いている処理が 2 分おきに確かめています。届いたらすぐ知らせます。</p>
+<p>前回（386）は、受け付けのメールから完了のメールまで 3 分ほどでした。今回も同じくらいなら、まもなく届くはずです。</p>
+
+<p><strong>山田喜三郎</strong>（09:27:50）</p><p>インポート完了してました。</p>
+
+<p><strong>Claude Code</strong>（09:27:51）</p><p>メールで確かめます。</p>
+
+<p><strong>Claude Code</strong>（09:28:15）</p><p>裏の処理は止めました。インポートは成功しています（09:15 受け付け、09:17 完了）。</p>
+<p><strong>次は山田さんの番です</strong><br />
+1. note の下書きで「AIを人だと思え💢」を開き、本文・表の画像・生成した画像・日時を確かめる<br />
+2. アイキャッチに <code>figure1.png</code>（元の画像）を設定する<br />
+3. 公開する</p>
+<p>公開したら教えてください。<code>sync_note_publications.py</code> で note の公開記事の一覧から URL を取り、<code>publication.yml</code> を <code>published</code> にして commit・push します。</p>
+<p><strong>今回の失敗について</strong>：notmuch で日本語の件名を単語として探しても、一致しません。日本語を探すときは、件名の一覧を取ってから grep で絞る必要があります。今後同じ失敗をしないよう、知識ベースに 1 件足しておくのがよいと思います。</p>
+<p>知識ベースに「notmuch の subject 検索は日本語の部分一致に効かない」を 1 件足してよいですか？</p>
+
+<h3>非同期処理と観測可能性</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>人間が編集画面で作業している間に、AI が完了通知を待つ。作業を人間に手渡して終了するのでなく、条件を観測し先へ進める仕組みを試している。ただし今回は、実際には通知が到着していても検索条件が一致しなかった。ゼロ件という計算結果だけでは『メールが無い』とは言えない。既知の事例で検索器を確かめる必要がここで具体化した。</p></blockquote>
+<p><strong>山田喜三郎</strong>（09:30:29）</p><p>あ、やっぱりサイズを合わせてください。</p>
+
+<p><strong>Claude Code</strong>（09:30:32）</p><p>サイズを 1280×670 に合わせます。元の画像は 1536×1024 なので、比を合わせると縦を 804 ピクセルに切り抜き（220 ピクセル分を削る）、それから縮めることになります。どこを削るかを決めるために、画像を見ます。</p>
+
+<p><strong>Claude Code</strong>（09:31:09）</p><p>1280×670 のアイキャッチ用の画像（<code>title.png</code>）を作り、記事のフォルダーに置きました。commit して push してあります（<code>c0f3083</code>）。</p>
+<p><strong>作り方</strong><br />
+- 上を 50、下を 30 ピクセル削り、縦 670 ピクセルに縮めました。<br />
+- 左右に足りない 95 ピクセルずつは、同じ画像をぼかしたもので埋めています。<br />
+- そのため、題名・人物・ロボット・ホワイトボード・字幕の 2 行がすべて残っています。<br />
+- 切り抜くだけの案も試しましたが、下の字幕が半分で切れたのでやめました。<br />
+- 作り方は <code>title_image.md</code> に書き留めました。</p>
+<p><strong>note の編集画面で、アイキャッチに次のファイルを選んでください。</strong></p>
+<p><code>\\wsl.localhost\Ubuntu\home\developer\note-article-manager\articles\387_AIを人だと思え💢\title.png</code></p>
+<p>左右のぼかしが気になる場合は言ってください。別の埋め方（白や黒の単色の帯など）も作れます。</p>
+<p>公開したら教えてください。URL を <code>publication.yml</code> に記録します。</p>
+<p>先ほどの件も残っています。</p>
+<p>知識ベースに「notmuch の subject 検索は日本語の部分一致に効かない」を 1 件足してよいですか？</p>
+
+<p><strong>山田喜三郎</strong>（09:32:09）</p><p>OKです。公開します。</p>
+
+<p><strong>Claude Code</strong>（09:32:11）</p><p>知識ベースに書く前に、notmuch の日本語の検索がどう振る舞うのかを、実際に確かめます。</p>
+
+<p><strong>Claude Code</strong>（09:32:39）</p><p>知識ベースに 1 件足しました（KB-000014）。</p>
+<p><code>~/.claude/knowledge/2026-12-13_verified_notmuch_does_not_split_japanese_so_partial_subject_search_finds_nothing.md</code></p>
+<ul>
+<li><strong>確かめたこと</strong>：notmuch は日本語の一続きの文字を、全体で 1 語として扱います。
+<ul>
+<li><code>subject:インポート</code> → 0 件</li>
+<li><code>subject:記事のインポートが完了しました</code> → 1 件</li>
+</ul></li>
+<li><strong>対処</strong>：差出人や日付など英数字で効く条件で絞り、日本語の部分は <code>grep</code> で絞ります。</li>
+<li><strong>再発防止</strong>：待つ処理を作ったら、すでに届いている同じ種類のメールが一致するかを先に確かめます。一致しないクエリは、「まだ届いていない」と見分けがつかないからです。</li>
+</ul>
+<p><strong>別の問題が見つかりました。</strong> imc のビューアーの <code>/</code> 検索も notmuch に問い合わせています。説明には「日本語も探せる」とありますが、今日の結果からすると、日本語の語の一部では見つからないはずです。ビューアーでは確かめていないので、次に imc を使うときに <code>/</code> で日本語の一部を探してみてください。見つからなければ直しましょう。</p>
+<p>公開したら URL を教えてください。<code>sync_note_publications.py</code> で URL を取って、記録します。</p>
+
+<p><strong>山田喜三郎</strong>（09:41:26）</p><p>公開しました。</p>
+
+<p><strong>Claude Code</strong>（09:42:35）</p><p>387 の公開を記録しました。<code>publication.yml</code> を <code>published</code> にして URL を入れ、commit・push してあります（<code>a622ec5</code>）。</p>
+<p><code>sync_note_publications.py</code> が 387 を見つけられなかった理由は、まだわかっていません。<code>--apply</code> は 387 以外の 27 件も書き換えるので、使いませんでした。</p>
+<hr />
+<p>では、帰納方向の総括です。今日起きたことを並べ、共通する形を探します。</p>
+<p><strong>観測（今日の判例）</strong></p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table14.png" alt="table14.png"></p>
+<p><strong>共通する形</strong></p>
+<p><strong>A. どれも境目で起きている。</strong> 10 件すべてが、2 つの区分の境目で起きました。ログイン中とログインなし、手元と公開、Windows と WSL、日本語と英数字、人と機械、試しと本番、前例と今回、などです。番外「バグは段差に湧く」が、今日 1 日だけで 10 回確かめられたことになります。</p>
+<p><strong>B. 失敗が黙っている。</strong> 2・4・7・8・9 では、失敗が「成功」「まだ」「入力の誤り」「表示の不具合」「正しい文」の顔をしていました。0 件と「無かった」、完了と「書けた」は、違うものです。</p>
+<p><strong>C. 確かめられたのは、陽性の見本と比べたときだけ。</strong> 検査の道具が信用できたのは、漏れた <code>2026-12-13_1</code> を「ng になるはずの見本」として通したからです。変換の道具も、JSON と HTML という 2 つの読み方の結果が揃うことで信用できました。逆に 4 の待つ処理では、すでに届いていたメールで試さなかったので、0 件の意味を取り違えました。</p>
+<p><strong>D. 忘れた人の手順は、スクリプトになった。</strong> 取り込みの忘れは <code>imc_inbox_open.sh</code> に、保存の手順は <code>capture.sh</code> になりました。どちらも、手順の中身は人に残したまま、順番だけを機械が持つ形です。</p>
+<p><strong>E. 前例は目的を知らない。</strong> 10 は、過去の記事（判例）から「三点セットは外すもの」と帰納して外しました。判例が示すのは過去にどうしたかであって、今回どうしたいかではありません。前例に従う編集でも、中身を変えるものは先に聞くべきでした。</p>
+<p><strong>原則の候補</strong></p>
+<ol>
+<li><strong>検査は、陽性の見本で検査してから使え。</strong>（B・C から）「0 件」「ok」が出る前に、「ng になるはずのもの」で一度 ng が出ることを確かめる。</li>
+<li><strong>境目を越える出力は、越えた先で数えよ。</strong>（A・B から）保存したら大きさを、送ったら届いた数を、公開したら公開された中身を、越えた側で確かめる。</li>
+<li><strong>前例による変更は、中身に触れるなら聞け。</strong>（E から）</li>
+</ol>
+<p>1 と 2 は、CLAUDE.md の大前提 3（DJC）と番外「段差」の実例として足せそうです。3 は、私の働き方についての記憶（feedback）にするのが合うと思います。</p><blockquote><p>注：DJC は、山田の CLAUDE.md の「大前提3 - 設計検証哲学：収束性中心主義（DJC）」のこと。原文の要旨は「同一目的を独立に実装した A(x) と B(x) を比較する。A(x) = B(x) なら暫定採用し、A(x) ≠ B(x) なら人間が差分のみを調査する。正解を事前定義しない」。</p></blockquote>
+<p>どれを残しますか？ また、残すなら置き場所をどこにしますか？ 候補は CLAUDE.md、知識ベース、記憶です。</p>
+
+<h3>帰納の材料は成功だけではない</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>この総括は、朝から起きた失敗を共通の構造から眺め直す試みである。Claude が列挙した10件には、観測の失敗、カテゴリの境界、実装上の誤り、AI による意図の読み違いが含まれる。重要なのは件数による証明ではなく、何を見落としたのかを比較できる形で残したことである。</p></blockquote>
+<h2>09:55–10:07　判例と公理、認証の設計</h2>
+<p><strong>山田喜三郎</strong>（09:55:38）</p><p>憲法レベルの知見はないようです。<br />
+カテゴリの本質はウソ。<br />
+だがカテゴリがないと推論ができない。<br />
+推論の失敗は予防できない。<br />
+推論の結果を観測してカテゴリを増やす、変える、減らすしかない。</p>
+
+<p><strong>Claude Code</strong>（09:55:49）</p><p>わかりました。今日の 10 件は判例のままにして、憲法には上げません。</p>
+<p>言われた 4 行で、今日の出来事を読み直すと、直したことはどれも「カテゴリを変えた」ことでした。</p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table15.png" alt="table15.png"></p>
+<p>どれも予防はできず、起きたのを見てから分け直しています。</p>
+<p>私が出した原則の候補 1〜3 は、この失敗を予防しようとするものでした。言われたとおり、それは成り立たないので取り下げます。残すのは、観測した結果と、そのときにどう分け直したかの記録です。それは KB-000013・014 と各コミットに、判例として残っています。</p>
+<p>この考え方は、今朝の記事の「概念は思考のキャッシュであって、現実の SSoT ではない」と同じことを言っています。キャッシュが外れるのは防げないので、外れたことに気づいたら作り直す、ということです。</p>
+
+<h3>認識論――規則を増やさないという判断</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>Claude は観測から新しい一般原則を提案した。山田さんはそれを既存の、より抽象度の高い認識論で説明できると判断し、原則への格上げを採用しなかった。</p>
+<p>「予防できない」という発言は、あらゆる個別事故の予防策が無効だという実証的結論ではなく、現実を抽象化する以上、想定外を完全に排除できないという主張として読むのが適切だろう。規則を増やすより、観測結果と判断を保存し、必要なときに分類を変更するという設計思想である。</p></blockquote>
+<p><strong>山田喜三郎</strong>（09:58:18）</p><p>こちらですぐできることはそこまでですね。<br />
+残るはOpenAI批判（笑）<br />
+「疑似セッションやめろ💢」（笑）</p>
+
+<p><strong>Claude Code</strong>（09:58:28）</p><p>（笑）。ただ、「疑似セッションやめろ💢」は、言われた側が困ると思います。HTTP では、疑似セッションをやめるとログインそのものができません。「HTTP やめろ」と言うのに近いです。</p>
+<p>批判の的を絞るなら、こちらのほうが当たっていると思います（推測を含みます）。</p>
+<p><strong>「画面と鍵を束ねるな💢」</strong><br />
+- 鍵（トークン）は、ブラウザの中の、ページからは読めない場所（HttpOnly の Cookie）に置けば足ります。そうしておけば、Ctrl+S で保存しても入りません。<br />
+- それなのに ChatGPT は、画面を描くための JSON に鍵の写しを入れています。共有ページにまで入れています。<br />
+- ページを動かすプログラムから API を呼びやすくするための作りだと思います。つまり、<strong>便利のために束ねた</strong>ものです。</p>
+<p><strong>「写せる鍵をやめろ💢」</strong><br />
+- 鍵を、端末の中から出てこない秘密に結び付ける方式があります（パスキーと同じ考え方を、ログインのあとのトークンにも使うもの）。そうすれば、鍵を写されても、写した側では使えません。<br />
+- この方式は規格として既にあります。ChatGPT が使っていないかどうかは確かめていません（推測です）。</p>
+<p>どちらも、山田さんの過去の記事「①神を僭称するな💢②束ねるな💢」の続きとして読めそうです。今日の件は、利用者が「ページを保存した」だけで秘密が漏れる実例になっていて、しかも、写しが増えていく経路を順に示せます。記事の種にする場合は、今日の総括（演繹方向と帰納方向）が材料になります。</p>
+
+<p><strong>山田喜三郎</strong>（10:03:42）</p><p>状態の表現をクライアント側プロセス内で完結。<br />
+サーバーはAPIサーバーに徹する。<br />
+サーバーによるクライアント認証はAPIコールのたびに行う。</p>
+<p>これでいいのでは？</p>
+
+<p><strong>Claude Code</strong>（10:03:57）</p><p>はい、成り立つと思います。ただし条件が 1 つあります。<strong>「API コールのたびの認証」に何を使うか</strong>です。</p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table16.png" alt="table16.png"></p>
+<p>後者は、ssh の公開鍵認証と同じ形です。ssh には「セッションのトークン」がありません。接続のたびに、手元の秘密鍵で「本人だ」と示します。ブラウザでも、鍵を「取り出せない」という設定で作れます（WebCrypto の non-extractable 鍵、パスキーの仕組み）。</p>
+<p><strong>今日の件に当てはめると</strong><br />
+- Ctrl+S で保存しても、入るのは画面の状態だけです。鍵は取り出せないので、入りません。<br />
+- 「すべてのデバイスからログアウト」は、サーバーの公開鍵の一覧から消すだけになります。今日の「最大 30 分」は、配ったトークンの期限切れを待つための時間だと思いますが（推測です）、その待ち時間も無くなります。<br />
+- サーバーに残るのは「どの公開鍵が誰のものか」だけです。これはアカウントの情報で、セッションではありません。</p>
+<p><strong>残る弱点</strong><br />
+- ページの中に悪意のあるプログラムが入り込むと（XSS）、鍵は<strong>写せなくても使える</strong>ので、開いている間は本人として API を呼ばれます。「漏れても後から使えない」にはなりますが、「その場で悪用されない」にはなりません。<br />
+- 最初の鍵を作るときのログインと、端末ごとに鍵を登録する手間は残ります。</p>
+<p>山田さんの言い方に合わせるなら、トークンは「認証の結果のキャッシュ」でした。この案は、<strong>キャッシュをやめて毎回計算する</strong>ものです。署名は軽い計算なので、毎回やっても困りません。そのため、キャッシュを持たないという選択が成り立ちます。</p>
+
+<p><strong>山田喜三郎</strong>（10:05:17）</p><p>APOPみたいなことをすればいいのでは？</p>
+
+<p><strong>Claude Code</strong>（10:05:30）</p><p>はい、考え方は同じ系統です。APOP は「チャレンジ・レスポンス」の古典的な例です。</p>
+<p><strong>APOP のしくみ</strong><br />
+1. サーバーが毎回違う文字列（タイムスタンプ）を送る<br />
+2. クライアントは <code>MD5(その文字列 + パスワード)</code> を返す<br />
+3. パスワードそのものは通信に流れない。毎回の文字列が違うので、返事を盗んで使い回すこともできない</p>
+<p>「毎回確かめる」「秘密を流さない」「使い回せない」の 3 つは、さっきの案に必要なものと同じです。ただし、そのまま当てはめると穴が 2 つあります。</p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table17.png" alt="table17.png"></p>
+<p>なので、<strong>「APOP の公開鍵版」にすればよい</strong>、というのが答えになると思います。実はそれが、今のパスキー（WebAuthn）の中身です。サーバーがチャレンジを送り、端末が取り出せない秘密鍵で署名して返します。APOP と同じ形を、共通の秘密ではなく公開鍵でやっているものです。</p>
+<p>ただ、パスキーが使われているのはログインのときだけです。そのあとは、写せるトークンに切り替わります。さっきの案は、<strong>この「ログインのとき」をすべての API コールに広げる</strong>ことです。毎回チャレンジを受け取る往復が増えないように、前の返事に次のチャレンジを入れておく方法があります（DPoP という規格の nonce がこの形です）。</p>
+
+<h3>認証と状態管理を分けて考える</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>この議論で検討されているのは、利用状態の表現と、API 呼出し主体の認証を別々に扱う構想である。古いチャレンジ・レスポンス方式を例に発想を広げているが、ここで語られた方式は実装・検証済みのセキュリティ設計ではない。認証方式には鍵登録・失効・リプレイ対策などの条件が伴う。Claude の内部仕様に関する推測も、現行サービスの保証としては読めない。</p>
+<p>ここでの研究上の価値は、既存の仕組みを所与とせず、事故の原因から代替アーキテクチャを考えた過程にある。</p></blockquote>
+<p><strong>山田喜三郎</strong>（10:07:27）</p><p>なるほど。</p>
+
+<p><strong>Claude Code</strong>（10:07:33）</p><p>今日の分はここで一区切りです。あとで確かめることが、5 つ残っています。</p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table18.png" alt="table18.png"></p>
+<p>上の 2 つは期限があるので、<code>survival-strategy/_todo/</code> にファイルとして置いておくと忘れにくいと思います。</p>
+<p><code>survival-strategy/_todo/</code> に「claude の再ログイン（12/19 期限）」と「Kawasaki のセッションの確認」の 2 件を足してよいですか？</p>
+
+<h2>10:08–10:45　不確実な事象を証拠で絞る</h2>
+<p><strong>山田喜三郎</strong>（10:08:07）</p><p>Kawasakiとは？</p>
+
+<p><strong>Claude Code</strong>（10:08:14）</p><p>ChatGPT の「有効なセッション」の一覧に、1 行だけ場所が違うものがありました。</p>
+<pre><code>ChatGPT Web, Codex
+Computer · windows · 2026年12月6日 9:52 · Kawasaki, 14</code></pre>
+<ul>
+<li><strong>Kawasaki, 14</strong>：接続元の IP アドレスから推定した場所です。「14」は都道府県の番号で、神奈川県を指します。つまり「神奈川県川崎市」の意味です。</li>
+<li>ほかの行は、すべて「Kawaguchi, 11」（埼玉県川口市）か「Niiza, 11」（埼玉県新座市）でした。</li>
+<li>種類は、Windows のパソコンで ChatGPT の Web 版と Codex を使ったセッションです。</li>
+</ul>
+<p><strong>どう読むか</strong><br />
+- IP アドレスから推定した場所は、よく外れます。携帯の回線、会社の回線、VPN などを使うと、実際とは別の地名が出ることがあります（推測です）。<br />
+- 12/6 の朝 9:52 に、会社のパソコンや外出先から ChatGPT か Codex を使った覚えがあれば、それです。<br />
+- 覚えが無くても、今朝の「すべてのデバイスからログアウト」で、このセッションもすでに切れています。残る心配は、もし他人だった場合にパスワードを知られているかどうかです。だから「覚えが無ければパスワードを変える」とお伝えしました。</p>
+<p>12/6 の朝のことを思い出せれば、それで済みます。</p>
+
+<p><strong>山田喜三郎</strong>（10:09:07）</p><p>出先からChatGPTを使えば変わるのでは？</p>
+
+<p><strong>Claude Code</strong>（10:09:15）</p><p>はい、外出先で使えば地名は変わります。その日に川崎あたりで使った覚えがあれば、それで説明がつきます。</p>
+<p>確かめるときの手がかりは、次の 2 つです。</p>
+<ul>
+<li><strong>日時</strong>：2026 年 12 月 6 日（日曜日）の朝 9:52</li>
+<li><strong>端末</strong>：Windows のパソコンで、ChatGPT の Web 版と <strong>Codex</strong> の両方を使っている</li>
+</ul>
+<p>スマホではなく、Codex が入った Windows のパソコンです。持ち歩いているノートパソコンか、会社のパソコンかもしれません（推測です）。その日の朝に、そういうパソコンで ChatGPT か Codex を開いていれば、このセッションはご自身のものです。それならパスワードを変える必要はありません。</p>
+<p>覚えがあれば、この件は済みとし、TODO には足しません。</p>
+
+<p><strong>山田喜三郎</strong>（10:10:08）</p><p>あー、出先でCodexは使いません。</p>
+
+<p><strong>Claude Code</strong>（10:10:25）</p><p>それなら、念のため手を打っておくのがよいと思います。ただ、悪用されたと決まったわけではありません。</p>
+<p><strong>気になる点</strong><br />
+- 同じ日の 9:45、つまり 7 分前に、スマホ（moto g66j）が「Kawaguchi」から接続しています。7 分で川口から川崎へは移動できません。ですから、このパソコンのセッションは、山田さん以外の誰かか、場所の推定が外れた山田さんのパソコンか、のどちらかです。<br />
+- 推定が外れる例としては、自宅のパソコンだけが VPN や別の回線を通っていた、などが考えられます（推測です）。</p>
+<p><strong>すでに済んでいること</strong><br />
+- 今朝の「すべてのデバイスからログアウト」で、このセッションも切れています。</p>
+<p><strong>残る心配と、手の打ち方</strong></p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table19.png" alt="table19.png"></p>
+<p>starship.jp は 9 月に侵入を受けた環境なので、メールの側も確かめる価値があると思います。</p>
+<p>この 3 つと <code>claude auth login</code> の件を、<code>survival-strategy/_todo/</code> に足してよいですか？ 内容は次のとおりです。<br />
+- <code>2026-12-19_claudeに再ログインする.md</code><br />
+- <code>期日なし_ChatGPTのKawasakiセッションの後始末.md</code>（パスワード変更・パスキー追加・会話の確認・starship.jp のメールのパスワード）</p>
+
+<p><strong>山田喜三郎</strong>（10:11:35）</p><p>今やっちゃいましょう。</p>
+
+<p><strong>Claude Code</strong>（10:11:41）</p><p>今やりましょう。ChatGPT の画面の操作は山田さんにお願いし、starship.jp のメールのパスワードの変え方は、その間に私が調べます。</p>
+<p><strong>1. ChatGPT のパスワードを変える</strong><br />
+設定 →「セキュリティとログイン」→「パスワード」の右の「変更する」</p>
+<p><strong>2. パスキーを足す</strong><br />
+同じ画面の「パスキーとセキュリティキー」→「追加」。Windows Hello（PIN や顔・指紋）で作れるはずです。</p>
+<p><strong>3. 覚えのない会話や共有リンクが無いか見る</strong><br />
+- 左の一覧で、12/6 ごろに覚えのない会話が無いか<br />
+- 設定 →「データコントロール」→「共有リンク」の「管理」に、覚えのないリンクが無いか</p>
+<p>1〜3 が済んだら教えてください。</p>
+
+<p><strong>Claude Code</strong>（10:12:10）</p><p>このメールは本物の OpenAI から届いたものです。ただし、宛先は ishioka@starship.jp ではなく <strong>y.kisaburo@gmail.com</strong> でした。内容は「ビジネス用のメールアドレスを確かめるためのコード」で、12/11（金）09:25 に届いています。</p>
+<ul>
+<li>12/11 の朝に、ChatGPT で「仕事用のアドレスを登録する」ような操作をした覚えがあれば、それです。</li>
+<li>覚えが無ければ、誰かが y.kisaburo@gmail.com のアカウントで何かを試みた可能性があります。ただ、コードはメールボックスに届いただけで、使われてはいないはずです（推測です）。</li>
+</ul>
+<p><strong>starship.jp のメールのパスワード（4 の手順）</strong><br />
+メールのパスワードは、新しい VM の OS のユーザー ishioka のパスワードと同じものです。パスワードが私を通らないように、端末で山田さんが打ってください。</p>
+<pre><code>ssh starship-jp
+sudo passwd ishioka</code></pre>
+<p>変えたあとは、このパスワードを使っている所をすべて書き換える必要があります。<br />
+- このパソコンの <code>~/imc/.env</code>（IMAP のパスワード）<br />
+- もう 1 台のパソコンの <code>~/imc/.env</code><br />
+- スマホのメールアプリで starship.jp を読んでいれば、その設定</p>
+<p><strong>もう 1 つ調べられること</strong>：新しい VM の dovecot のログを見れば、12/5 の切り替えのあとに、ishioka のメールボックスへ覚えのない IP からログインが無かったかが分かります。本番のサーバーに入ることになりますが、ログを読むだけで何も変えません。</p>
+<p>12/11 の「ビジネス用アドレスの確認」に覚えはありますか？</p>
+<p>あわせて、starship.jp の新しい VM に ssh で入り、dovecot のログで ishioka へのログイン元の IP を一覧にしてよいですか？（読むだけです）</p>
+
+<p><strong>山田喜三郎</strong>（10:14:28）</p><p>やりますが、その前に感想。<br />
+これはOpenAIによる公害（外部不経済）事件である！💢</p>
+
+<p><strong>Claude Code</strong>（10:14:41）</p><p>（笑）。経済学の言葉で厳密に言うと、少し違う部分と、まさにそのとおりの部分があります。</p>
+<p><strong>少し違う部分</strong><br />
+外部不経済は、取引の<strong>外にいる第三者</strong>に費用がかかることを言います。山田さんは ChatGPT の利用者、つまり取引の<strong>当事者</strong>なので、厳密には「製品に隠れた費用」のほうが近いです。</p>
+<p><strong>まさに公害の形になっている部分</strong></p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table20.png" alt="table20.png"></p>
+<p>それに、もし漏れたトークンで誰かがアカウントを使い、迷惑メールや攻撃の道具にしていたら、その被害は<strong>本当の第三者</strong>に及びます。その部分は、正しい意味で外部不経済です。</p>
+<p><strong>公平に言うと</strong>、公開リポジトリに中身を見ずに push したのはこちらの手順です。公害の裁判でいう「過失相殺」は、こちらにもあります。ただ、その手順の穴は今日ふさぎました。発生源の側は、たぶん何も変わっていません（推測です）。</p>
+<p>「汚染者負担の原則」の観点からまとめると、<strong>「画面と鍵を束ねた者が、後始末の費用を払え💢」</strong> ということになりますね。</p>
+<p>さて、作業に戻ります。12/11 の「ビジネス用アドレスの確認」に覚えはありますか？ それと、dovecot のログを読む件はどうしますか？</p>
+
+<p><strong>山田喜三郎</strong>（10:15:08）</p><p>なるほど。瑕疵担保案件（笑）</p>
+
+<p><strong>Claude Code</strong>（10:15:15）</p><p>（笑）。そちらのほうが近いですね。細かいことを言うと、2020 年 4 月の民法改正で「瑕疵担保責任」は「<strong>契約不適合責任</strong>」に変わっています。</p>
+<p>ただ、この件で責任を問うのは難しいと思います（推測です）。</p>
+<ul>
+<li>トークンをページに入れているのは、壊れているのではなく、<strong>そう作ってある</strong>ものです。「契約の内容に合っていない」と言うには、「保存したページに鍵が入らないこと」が契約の内容になっている必要があります。</li>
+<li>利用規約は、たいてい「現状のまま提供する」「損害の責任は負わない」と書いて、責任の範囲を狭めています。</li>
+</ul>
+<p>なので、法的な責任より、<strong>記事で批判する</strong>ほうが効き目があると思います（笑）。</p>
+<p>作業に戻りましょう。12/11 の「ビジネス用アドレスの確認」（y.kisaburo@gmail.com 宛て）に覚えはありますか？</p>
+<p>starship.jp の新しい VM に ssh で入り、dovecot のログで ishioka へのログイン元の IP を一覧にしてよいですか？（読むだけです）</p>
+
+<p><strong>山田喜三郎</strong>（10:16:03）</p><p>法の文言は変わっても法理は変わらない💢（笑）</p>
+
+<p><strong>Claude Code</strong>（10:16:10）</p><p>（笑）。核の部分はそのとおりです。「売ったものが約束どおりでなければ、売り手が責任を負う」という考えは、昔も今も同じです。</p>
+<p>ただ、2020 年の改正では、法理のほうも少し動いています。</p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table21.png" alt="table21.png"></p>
+<p>今日の件に当てはめると、新しい法理のほうが少しだけ山田さんに有利です。トークンは見えないので「隠れた」瑕疵の条件は満たしていますが、新しい法理ではその条件自体が要らなくなりました。どちらにしても、利用規約の「現状のまま」の壁は越えられません（推測です）（笑）。</p>
+<p>作業に戻りましょう。12/11 の「ビジネス用アドレスの確認」（y.kisaburo@gmail.com 宛て）に覚えはありますか？</p>
+<p>starship.jp の新しい VM に ssh で入り、dovecot のログで ishioka へのログイン元の IP を一覧にしてよいですか？（読むだけです）</p>
+
+<h3>経済学と法学――費用は誰に帰着するのか</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>技術的な束ね方の議論から、利用者に生じる復旧費用と設計者の責任へと視点が移った。『公害』は費用の移転を示す比喩であり、法的な責任の成立を証明するものではない。この対話中の利用規約・法制度に関する見解は、契約内容や適用法令の独立した確認を伴っていない。当事者間の費用と第三者への影響を分けて考えることは、経済学的な問題設定として興味深い。</p></blockquote>
+<p><strong>山田喜三郎</strong>（10:36:36）</p><blockquote>
+<p>12/11 の「ビジネス用アドレスの確認」</p>
+</blockquote>
+<p>解説お願いします</p>
+
+<p><strong>Claude Code</strong>（10:36:45）</p><p>覚えがあるかどうかの手がかりになりそうなものが、TODO の中にあります。「ChatGPT の JibunDev 登録を再開する」という件です。その中身を確かめてから説明します。</p>
+
+<p><strong>Claude Code</strong>（10:36:54）</p><p>手がかりのとおりでした。<strong>このメールは、山田さんご自身の操作で届いたもの</strong>だと考えられます。</p>
+<p><strong>何のメールか</strong><br />
+- 12/11 に、ChatGPT の「ビジネスハブ」（<code>chatgpt.com/business-hub</code>）で、JibunDev のビジネスプロフィールを登録していました。TODO に「2026-12-11 に下書きで止めた」とあります。<br />
+- ビジネスプロフィールを作るときは、連絡先のメールアドレスを本当に受け取れるかを確かめる手順があります。そのためのコードが、このメールです（推測ですが、日付と内容が合っています）。<br />
+- 届いたのは 12/11（金）09:25 です。TODO によれば、同じ登録の流れで、Route 53 に <code>openai-business-profile.jibundev</code> の TXT（ドメインを持っていることの確認）も足しています。<br />
+- 宛先が y.kisaburo@gmail.com なのは、そのときの連絡先にそのアドレスを入れたからでしょう。</p>
+<p><strong>なので</strong><br />
+- 12/6 の「Kawasaki」のセッションとは関係ありません。<br />
+- 対応は要りません。</p>
+<p><strong>一般的な注意</strong>：この種のコードのメールは、誰かが山田さんのアドレスを入力するだけでも届きます。コードを知られなければ先へは進めません。それで「さっき届いたコードを教えて」と聞き出す詐欺があるので、自分で操作していないときに届いたコードは、誰にも伝えないでください。</p>
+<p>これで、ChatGPT 側の確認で残るのは、パスワードの変更、パスキーの追加、覚えのない会話や共有リンクが無いかの確認の 3 つです。</p>
+<p>starship.jp の新しい VM に ssh で入り、dovecot のログで ishioka へのログイン元の IP を一覧にしてよいですか？（読むだけです）</p>
+
+<p><strong>山田喜三郎</strong>（10:37:56）</p><p>はい。</p>
+
+<p><strong>Claude Code</strong>（10:38:47）</p><p>ログイン元の 2 つの IP が、どこのものか分かりました。</p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table22.png" alt="table22.png"></p>
+<p><strong>読み取れること</strong><br />
+- 2 つとも、昼夜を問わず一定の間隔でログインしています。人の操作ではなく、メールを取りに行くプログラム（imc や、メールアプリの定期受信など）の形です。<br />
+- 覚えのない IP からの<strong>成功した</strong>ログインはありません。少なくとも新しい VM に切り替えた 12/5 以降、ishioka のメールボックスを読んだのは、この 2 か所だけです。<br />
+- そのため、「メールのコードを盗み見て ChatGPT に入った」という筋は、メールの記録（12/6 にコードのメールが無い）と合わせて、ほぼ消えました。</p>
+<p><strong>確かめてほしいこと</strong><br />
+（もう 1 台の IP。省略）は、もう 1 台のパソコンの場所（会社など）ですか？ そこの imc かメールアプリが、12/9 の夜に止まった（電源を切った、設定を変えた）覚えがあれば、つじつまが合います。</p>
+<p>なお、12/6 の「Kawasaki」は ChatGPT のセッションの話で、メールとは別です。こちらは引き続き、ChatGPT のパスワードの変更とパスキーの追加で手当てします。</p>
+
+<p><strong>山田喜三郎</strong>（10:39:42）</p><p>RDP で確かめます。</p>
+
+<p><strong>Claude Code</strong>（10:39:52）</p><p>はい、お願いします。もう 1 台のパソコンで、次の 3 つを見てください。</p>
+<ol>
+<li><strong>出口の IP</strong>：WSL で <code>curl -4 -s https://ifconfig.me</code> を実行し、<code>（もう 1 台の IP。省略）</code> と一致するか</li>
+<li><strong>12/9 の夜に止まった理由</strong>：imc の定期実行（タスクスケジューラ）や、メールアプリの状態</li>
+<li><strong>12/6（日）の朝 9:52 ごろ、そのパソコンで ChatGPT か Codex を使ったか</strong></li>
+</ol>
+<p>3 は、今思いついた仮説を確かめるためのものです。</p>
+<ul>
+<li>「Kawasaki」のセッションは、<strong>Windows のパソコンで ChatGPT の Web 版と Codex</strong> を使ったものでした。</li>
+<li>山田さんは出先では Codex を使いません。ですが、自宅から <strong>RDP でもう 1 台のパソコンを操作して</strong> Codex を使えば、ChatGPT からは、そのパソコンの回線から接続したように見えます。</li>
+<li>その 7 分前、スマホは自宅（Kawaguchi）から接続していました。自宅にいながら、もう 1 台のパソコンを遠隔で使っていたなら、2 つの記録は矛盾しません。</li>
+<li>回線の場所の推定は、サービスによって違います。逆引きの名前は「東京」でしたが、ChatGPT が「川崎」と出しても不思議ではありません（推測です）。</li>
+</ul>
+<p>もう 1 台のパソコンの出口が （もう 1 台の IP。省略） で、12/6 の朝にそこで Codex を使った覚えがあれば、「Kawasaki」は山田さんご自身です。</p>
+
+<p><strong>山田喜三郎</strong>（10:42:11）</p><p>[Image #15]</p>
+
+<p><strong>Claude Code</strong>（10:42:20）</p><p>もう 1 台のパソコンの出口は <strong>（もう 1 台の IP。省略）</strong> で、メールボックスにログインしていた 2 つ目の IP と一致しました。</p>
+<p>同じ IP なのに、場所の推定がサービスごとに違うことも分かりました。</p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table23.png" alt="table23.png"></p>
+<p>IP から推定した場所は、この程度の幅で外れます。ですから「Kawasaki」は、<strong>もう 1 台のパソコンから ChatGPT と Codex を使ったセッション</strong>と見るのが自然です。12/6 の朝に RDP でそのパソコンの Codex を使っていたなら、確定です。</p>
+<p><strong>結論</strong><br />
+- メールボックスにログインしたのは、山田さんの 2 台だけでした。<br />
+- 「Kawasaki」は、ほぼ確実にもう 1 台のパソコンです。<br />
+- そのため、<strong>パスワードを変える必要は、もうありません。</strong> 今朝漏れたのはパスワードではなくトークンで、それは「すべてのデバイスからログアウト」で無効になっています。<br />
+- パスキーの追加は、急ぎではありませんが、していれば今後の守りになります。</p>
+<p>そのパソコンの imc が 12/9 の 20:43 で止まっている理由も、ついでに見ておくとよいと思います（タスクスケジューラ、電源、<code>.env</code> の変更など）。メールを取れていないかもしれません。</p>
+
+<p><strong>山田喜三郎</strong>（10:43:06）</p><p>向こうでもCodexを使うことはあると思います。</p>
+
+<p><strong>Claude Code</strong>（10:43:11）</p><p>それなら、「Kawasaki」は山田さんご自身のセッションと見てよいと思います。この件は済みにします。</p>
+<p><strong>今日の調べの結果</strong><br />
+- 漏れたのはトークンだけで、すでに無効にしてあります。<br />
+- メールボックスにログインしたのは、山田さんの 2 台だけでした。<br />
+- 12/6 のセッションも、もう 1 台のパソコンのものと考えてよさそうです。<br />
+- パスワードを変える必要はありません。</p>
+<p><strong>残っていること</strong><br />
+- <code>claude auth login</code> のし直し：12/19 まで<br />
+- もう 1 台のパソコンの imc が、12/9 の 20:43 からメールを取りに来ていない：理由を見る<br />
+- imc の <code>/</code> 検索で日本語の一部が見つかるか：次に使うとき<br />
+- パスキーの追加：急がない</p>
+<p><code>survival-strategy/_todo/</code> に「claude の再ログイン（12/19 期限）」と「もう 1 台の PC の imc が 12/9 から止まっている」の 2 件を足してよいですか？</p>
+
+<h3>仮説は証拠に応じて更新する</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>見覚えのない地名から出発した調査は、メールの記録、別端末の回線、利用者の記憶を照合して進んだ。Claude は当人の利用である可能性が高いと判断したが、同じ接続元情報の一致だけで ChatGPT のセッションの主体を完全に証明できるわけではない。疑いを持つことと、断定することを分ける必要がある。</p></blockquote>
+<p><strong>山田喜三郎</strong>（10:44:36）</p><blockquote>
+<p>claude auth login</p>
+</blockquote>
+<p>これは claude code を起動して「再ログインしろ💢」と言われてからでいいですか？</p>
+
+<p><strong>Claude Code</strong>（10:44:40）</p><p>対話で使う分には、それで構いません。困るのは、<strong>人が見ていないところで <code>claude -p</code> を呼んでいるスクリプト</strong>です。それらはログインが切れると黙って失敗します。そういうものがあるかを確かめます。</p>
+
+<p><strong>Claude Code</strong>（10:44:50）</p><p>はい、それで大丈夫です。</p>
+<p><code>claude -p</code> を呼んでいるのは <code>translate.sh</code> と <code>claude_usage_report.sh</code> の 2 つだけでした。どちらも cron には入っておらず、人が手で動かすものです。ログインが切れていても、使ったその場でエラーが見えるので、黙って失敗することはありません。「再ログインしろ」と言われてからで構いません。この件は TODO にも足しません。</p>
+<p><strong>ついでに見つけたこと</strong>：このパソコンの cron は、もともと imc の取り込みを動かしていました。</p>
+<pre><code>3-59/10 * * * *  imc_fetch.sh mail     （10 分おき）
+5-59/10 * * * *  imc_fetch.sh gmail    （10 分おき）
+* * * * *        imc_fetch.sh teams    （1 分おき）</code></pre>
+<p>今朝ログインコードのメールが一覧に出なかったのは、次の取り込みまでの最大 10 分の間だったからです。「取り込みを忘れる」のではなく、「10 分待てない」が本当の不便でした。私は cron を確かめないまま <code>imc_inbox_open.sh</code> を作りました。開いた瞬間に最新のメールが取れるので無駄にはなりませんが、確かめてから作るべきでした。</p>
+<p>もう 1 台のパソコンの imc が 12/9 の夜から止まっている件は、そちらの cron が動いているかを見れば分かりそうです。</p>
+<p><code>survival-strategy/_todo/</code> に「もう 1 台の PC の imc が 12/9 20:43 から止まっている」の 1 件を足してよいですか？</p>
+
+<p><strong>山田喜三郎</strong>（10:45:47）</p><p>向こうはshutdownしてました。今もしました。</p>
+
+<p><strong>Claude Code</strong>（10:45:51）</p><p>わかりました。もう 1 台のパソコンは 12/9 の夜から電源が切れていたので、imc が止まっていたのは当然でした。今また電源を切ったのであれば、この件も済みです。TODO には足しません。</p>
+<p>これで、今日の件はすべて片付きました。</p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table24.png" alt="table24.png"></p>
+<p>残っているのは、次の 3 つだけです。どれも急ぎません。<br />
+- <code>claude auth login</code>：言われてから<br />
+- imc の <code>/</code> 検索で、日本語の一部が見つかるか：次に使うとき<br />
+- パスキーの追加：任意</p>
+
+<h3>探索経路は計画されていない</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>朝の本来の目的が、復旧と派生した改善の後でようやく話題に戻る。ここまでのおよそ3時間半は、事前に立てた工程を消化していたのではない。観測して生まれた問題に対応し、その途中で新しい問題を発見した結果である。</p>
+<p>知的活動の過程が、計画表ではなく探索の枝として形成される様子が読み取れる。</p></blockquote>
+<h2>10:48–11:21　本来の目的へ戻る――番組への提案</h2>
+<p><strong>山田喜三郎</strong>（10:48:26）</p><p>実は、今日最初にこのセッションを開始したとき、荻上チキさんに@tweetする文面を考えてもらおう、それが済んだらllintの続きをやろう、と思っていたような気がします。</p>
+
+<p><strong>Claude Code</strong>（10:48:29）</p><p>今日のいきさつで、すっかり後回しになっていましたね。手がかりを探します。</p>
+
+<p><strong>Claude Code</strong>（10:48:37）</p><p>記録には、荻上チキさんの件は何も残っていませんでした。@ツイートは「安野貴博さんに頻繁にする」という戦術の一つとして記憶にあり、12/9 に 1 本投稿済み、とあるだけです。</p>
+<p>文面を考えるために、次の 3 つを教えてください。</p>
+<ol>
+<li><strong>きっかけ</strong>：荻上さんの何に返すのか。たとえば、特定の投稿への返信、ラジオ（Session）で話していたこと、それとも特にきっかけは無く、こちらから話しかけるのか</li>
+<li><strong>渡したいもの</strong>：今日の記事（「モノは実在しない💢」「AIを人だと思え💢」）か、別の記事か、JibunDev か</li>
+<li><strong>狙い</strong>：読んでもらう、番組で取り上げてもらう、名前を知ってもらう、など</li>
+</ol>
+<p>当てがあれば、荻上さんの投稿の URL を貼ってもらえると、それに合わせて書けます。</p>
+<p>文面は、日本語で 140 字（X の上限）以内の案を 2〜3 本作ります。投稿するのは山田さんです。それが済んだら LLint の続きに移りましょう。</p>
+
+<p><strong>山田喜三郎</strong>（10:51:16）</p><ol>
+<li>常設コーナー「哲学対話」というのがあります。note 記事を書いていて、「あ、これは哲学を重視しているあの番組にぴったり」と思いました。</li>
+<li>昨日か今日のやつです。</li>
+<li>読んでもらう、番組で取り上げてもらう、名前を知ってもらう。の全部です。</li>
+</ol>
+
+<p><strong>Claude Code</strong>（10:51:26）</p><p>「哲学対話」に合わせるなら、3 本のうち <strong>386「モノは実在しない💢」</strong> が一番合うと思います。「優秀」や「組織」というモノは実在せず、関係の束にすぎない、という存在論と認識論の話だからです。</p>
+<ul>
+<li>385「社会の振動」は歴史と社会の話です。</li>
+<li>387「AIを人だと思え💢」は仕事術の話です。</li>
+</ul>
+<p>386 で 3 本の案を作り、X の字数（全角は 2、URL は 23 と数えて、上限 280）で測ります。</p>
+
+<p><strong>Claude Code</strong>（10:51:38）</p><p>3 本とも、X の上限（280）に収まっています。</p>
+<p><strong>A 問い型</strong>（242／280）<br />
+&gt; @torakare 「なぜ優秀な人が集まっても、良い組織にならないのか？」をAIと考えたら、「優秀」というモノは存在しない、という所に着きました。概念は思考のキャッシュであって、現実の原本ではない。哲学対話のネタにいかがでしょう。 https://note.com/kisaburo_y/n/n6ea2e9b7101c</p>
+<p><strong>B 箴言型</strong>（197／280）<br />
+&gt; @torakare 抽象化が悪いのではない。抽象化したことを忘れるのが悪い。AIとの対話で「モノは実在しない」と考えてみました。Sessionの「哲学対話」で取り上げていただけたら嬉しいです。 https://note.com/kisaburo_y/n/n6ea2e9b7101c</p>
+<p><strong>C 自己紹介型</strong>（216／280）<br />
+&gt; @torakare 69歳のプログラマーです。AIと哲学対話をして、noteに書いています。今朝の回は「モノは実在しない——なぜ人は袋小路にいることに気づかないのか」。番組の「哲学対話」にぴったりだと思いました。 https://note.com/kisaburo_y/n/n6ea2e9b7101c</p>
+<p><strong>3 つの狙いとの対応</strong></p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table25.png" alt="table25.png"></p>
+<p>私のおすすめは <strong>A</strong> です。番組の哲学対話は「問い」から始まる形だと思うので（推測です）、そのまま題材として使える問いを先頭に置きました。</p>
+<p><strong>投稿の前に確かめてください</strong><br />
+- 荻上さんのアカウントが <strong>@torakare</strong> で合っているか。私の知っている範囲ではそうですが、確かめていません。番組のアカウントを並べるかどうかも、山田さんの判断です。<br />
+- コーナーの名前が「哲学対話」で合っているか。山田さんから聞いたとおりに書いています。</p>
+<p>どれかを選ぶか、手直しの方向を教えてください。</p>
+
+<p><strong>山田喜三郎</strong>（10:54:58）</p><p>それはヒトのアカウントですね。番組のアカウントは https://x.com/Session_1530<br />
+どっちがいいでしょうか？</p>
+
+<p><strong>Claude Code</strong>（10:55:09）</p><p>「番組で取り上げてもらう」が一番の狙いなら、<strong>番組のアカウント（@Session_1530）</strong> をおすすめします。以下は推測を含みます。</p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table26.png" alt="table26.png"></p>
+<p>両方を 1 本の投稿に並べるのは、宣伝に見えやすいのでおすすめしません。</p>
+<p><strong>さらに確実な道</strong>：多くのラジオ番組は、メールや投稿フォームで題材を受け付けています。Session にもあれば、X と並べてそちらにも送るのが、題材を選ぶ人に一番確実に届く方法です。受け付けの窓口があるかどうかは確かめていません。</p>
+<p>案 A を番組のアカウントに向けると、こうなります（246／280）。</p>
+<blockquote>
+<p>@Session_1530 「なぜ優秀な人が集まっても、良い組織にならないのか？」をAIと考えたら、「優秀」というモノは存在しない、という所に着きました。概念は思考のキャッシュであって、現実の原本ではない。哲学対話のネタにいかがでしょう。 https://note.com/kisaburo_y/n/n6ea2e9b7101c</p>
+</blockquote>
+<p>番組の投稿フォームが見つかれば、そちらに送る文面も作れます。フォームは字数に余裕があるので、もう少し長く書けます。</p>
+
+<p><strong>山田喜三郎</strong>（10:56:06）</p><p>番組の投稿フォームがあるんですか？</p>
+
+<p><strong>Claude Code</strong>（10:56:08）</p><p>わかりません。確かめずに言っていました。調べます。</p>
+
+<p><strong>Claude Code</strong>（10:56:54）</p><p>投稿フォームがあるかどうかは、<strong>まだ確かめられていません</strong>。先ほど「多くの番組はフォームで受け付けている」と書いたのは、確かめないまま言ったことでした。すみません。</p>
+<p><strong>調べて分かったこと</strong><br />
+- 検索結果の要約には、番組のメールアドレス <code>ss954@tbs.co.jp</code> とハッシュタグ <code>#ss954</code> が出てきました。ただ、元とされたページ（ポッドキャストの紹介ページ）には、どちらも載っていませんでした。根拠は確かめられていません。<br />
+- 「哲学対話」のコーナーについての情報は、どこにも見つかりませんでした。<br />
+- 番組の公式ページ（tbsradio.jp）は、私の側からは開けませんでした。</p>
+<p><strong>番組の公式ページを Chrome で開きました。</strong> 次の 3 つを見てもらえますか。<br />
+1. メッセージや題材を送る方法（メールアドレス、投稿フォーム、ハッシュタグ）<br />
+2. 「哲学対話」のコーナーの案内と、題材を受け付けているか<br />
+3. 公式の X アカウント（@Session_1530 で合っているか）</p>
+<p>送り先が分かれば、そこに合わせた文面を作ります。</p>
+<p>Sources:<br />
+- <a href="https://podnews.net/podcast/i4mgf" target="_blank">荻上チキ・Session～発信型ニュース・プロジェクト（Podnews）</a><br />
+- <a href="https://www.podbean.com/pu/dir-truz4-e5a37" target="_blank">荻上チキ・Session（Podbean）</a></p>
+
+<h3>AI による探索にも検証が必要</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>投稿フォームがあるという想定を山田さんが問い直すと、Claude は未確認であったことを認めた。生成された説明を事実と同じ扱いにせず、観測可能な情報に戻る。これは AI の失敗を排除した記録ではなく、失敗を検知し修正する協働の記録である。</p></blockquote>
+<p><strong>山田喜三郎</strong>（11:06:23）</p><p>投稿フォームへの道が長い長い（笑）</p>
+<p>（TBSラジオのサイトから、投稿規約のページの全文を貼り付けた。転載は省略する）</p>
+
+<p><strong>Claude Code</strong>（11:06:40）</p><p>規約を読みました。投稿する前に知っておいたほうがよい点が 3 つあります。どれも私の読み方で、法律の専門家の判断ではありません。</p>
+<p><strong>1. 送った文章は、TBS ラジオが自由に使える（第 7 条）</strong><br />
+- 著作権は山田さんに残ります。ただし TBS ラジオは、送った文章を、編集したうえで、期間・地域・対価の制限なく使えます。放送、配信、出版、イベントなどの二次利用も含みます。<br />
+- 著作者人格権（勝手に直されない権利など）は行使しない、という約束になります。<br />
+- <strong>対策</strong>：記事の本文をフォームに貼らないでください。短い紹介と note の URL だけを送れば、TBS が自由に使えるのはその紹介文だけになります（推測です。リンク先の記事まで「投稿」に含まれるとは読みにくいと思います）。</p>
+<p><strong>2. 営業や宣伝の目的の投稿は禁止（第 8 条第 1 項第 2 号）</strong><br />
+- 「名前を知ってもらう」は狙いの一つですが、JibunDev やサービスメニューの宣伝を書くと、これに触れるおそれがあります。<br />
+- <strong>対策</strong>：題材の提案だけにして、売り物には触れないでください。note のプロフィールからサービスメニューにたどれるのは、構わないと思います（推測です）。</p>
+<p><strong>3. その他</strong><br />
+- 採用されるかどうかは番組の判断で、理由を問い合わせることはできません（第 6 条）。<br />
+- 放送で名前を出すときは、筆名を指定できます（第 7 条）。「山田喜三郎」をラジオネームにすれば、名前を知ってもらう狙いに合います。</p>
+<p><strong>フォームに送る文面の案</strong>（字数に余裕があるので、少し長めにしました）</p>
+<blockquote>
+<p>ラジオネーム：山田喜三郎</p>
+<p>「哲学対話」の題材の提案です。</p>
+<p>問い：「なぜ優秀な人が集まっても、良い組織にならないのか？」</p>
+<p>AI と対話しながら考えたところ、「優秀」というモノは実在しない、という所に着きました。「優秀」は人の属性ではなく、誰が・何の目的で・どんな条件で見るかによって決まる関係です。それを一つの言葉にまとめたとたん、私たちはそれを実在するモノのように扱い始めます。抽象化そのものは悪くない。悪いのは、抽象化したことを忘れることではないか。概念は思考のキャッシュであって、現実の原本ではない――。</p>
+<p>この問いを、番組の哲学対話で皆さんと考えてみたいです。対話の全文は note に置いています。<br />
+https://note.com/kisaburo_y/n/n6ea2e9b7101c</p>
+</blockquote>
+<p>フォームまでの道は長そうですね（笑）。たどり着いたら、入力欄（題名、本文、字数の上限など）を教えてください。それに合わせて整えます。</p>
+
+<p><strong>山田喜三郎</strong>（11:09:33）</p><p>で、肝心の投稿フォームがどこにあるのか、さっぱり分かりません💢</p>
+
+<p><strong>Claude Code</strong>（11:09:34）</p><p>探してみます。</p>
+
+<p><strong>Claude Code</strong>（11:09:43）</p><p>今回は「複数のページに同じ案内がある」という要約でした。前回は要約が外れていたので、元のページで確かめます。</p>
+
+<p><strong>Claude Code</strong>（11:10:12）</p><p>フォームは見つかりませんでしたが、<strong>番組のメールアドレスは確かめられました。</strong></p>
+<ul>
+<li><strong><code>ss954@tbs.co.jp</code></strong></li>
+<li>根拠：番組自身のポッドキャストの各回の説明に「番組メールアドレス：ss954@tbs.co.jp」とあります。2026 年 12 月 11 日（金）の回の説明にも載っていて、今も使われているものです。</li>
+<li>投稿規約の第 6 条にも「当社が指定する方法（投稿フォーム及び<strong>電子メール</strong>等…）」とあります。メールで送るのは、規約の上でも正規の方法です。</li>
+</ul>
+<p>フォームを探さなくても、メールで送れます（笑）。</p>
+<p><strong>メールの案</strong></p>
+<p>件名：<br />
+&gt; 「哲学対話」題材の提案：なぜ優秀な人が集まっても、良い組織にならないのか？</p>
+<p>本文：<br />
+&gt; 荻上チキ・Session ご担当者様<br />
+&gt;<br />
+&gt; ラジオネーム：山田喜三郎<br />
+&gt;<br />
+&gt; 「哲学対話」の題材の提案です。<br />
+&gt;<br />
+&gt; 問い：「なぜ優秀な人が集まっても、良い組織にならないのか？」<br />
+&gt;<br />
+&gt; AI と対話しながら考えたところ、「優秀」というモノは実在しない、という所に着きました。「優秀」は人の属性ではなく、誰が・何の目的で・どんな条件で見るかによって決まる関係です。それを一つの言葉にまとめたとたん、私たちはそれを実在するモノのように扱い始めます。抽象化そのものは悪くない。悪いのは、抽象化したことを忘れることではないか。概念は思考のキャッシュであって、現実の原本ではない――。<br />
+&gt;<br />
+&gt; この問いを、番組の哲学対話で皆さんと考えてみたいです。対話の全文は note に置いています。<br />
+&gt; https://note.com/kisaburo_y/n/n6ea2e9b7101c<br />
+&gt;<br />
+&gt; 山田喜三郎</p>
+<p><strong>送る前に決めること</strong><br />
+- 送信元のアドレス：y.kisaburo@gmail.com（山田喜三郎の名前で使っているもの）が、狙いの「名前を知ってもらう」に合うと思います。<br />
+- 同時に X に投稿するか：@Session_1530 宛ての案 A と、両方送ってもよいと思います。X は人目に触れ、メールは題材を選ぶ人に届く、という役割分担です。</p>
+<p>メールは山田さんが送ってください。私からは送りません。</p>
+<p>Sources:<br />
+- <a href="https://rephonic.com/podcasts/tbsraziosession" target="_blank">荻上チキ・Session（Rephonic）</a><br />
+- <a href="https://mytuner-radio.com/ms/podcast/tbsraziosession-1532201544" target="_blank">荻上チキ・Session（myTuner）</a><br />
+- <a href="https://podnews.net/podcast/i4mgf" target="_blank">荻上チキ・Session（Podnews）</a></p>
+
+<p><strong>山田喜三郎</strong>（11:12:34）</p><p>なんだろう。「投稿」「番組SNS」と言っているのに実体が無い（または極度に見つけにくい）。<br />
+このデザインにGOを出したやつ。出てこいや～💢</p>
+<p>というテーマでもう一本書けそう（笑）</p>
+
+<p><strong>Claude Code</strong>（11:12:46）</p><p>（笑）。書けると思います。しかも、今日の 2 本とつながります。</p>
+<p><strong>切り口の案</strong></p>
+<ol>
+<li><p><strong>「投稿フォーム」は実在しない</strong>（「モノは実在しない💢」の続編）<br />
+規約は「投稿フォーム」「電子メール」という言葉を定義しています。ところが、その言葉が指す実物へは、たどり着けません。言葉（カテゴリ）だけがあって、指す先が無い。今朝の記事の「概念を実在と取り違える」を、組織が自分でやっている例です。</p></li>
+<li><p><strong>入口の持ち主がいない</strong>（「AIを人だと思え💢」の続き、責務分界）</p>
+<ul>
+<li>規約を書いたのは法務</li>
+<li>サイトを作ったのは Web の担当</li>
+<li>X に投稿しているのは番組のスタッフ</li>
+<li>メールアドレスが載っているのは、ポッドキャストの各回の説明文（それも外部の集約サイトで見つかった）</li>
+</ul>
+<p>「リスナーから番組へ」という道を、端から端まで持っている人がいません。目的（リスナーの声を番組に届ける）が、部署ごとの手段に分割されて、誰の責務でもなくなった形です。</p></li>
+<li><p><strong>わざと見つけにくくしている？</strong><br />
+投稿が多すぎると困るので、入口を狭めている、という読み方もできます（推測です）。もしそうなら、それは「要求の品質を、出す側に保証させる」ための篩です。記事 354「リクエストの品質は、リクエストを出す者が保証せよ！💢」と正反対の立場から読める、という面白さがあります。</p></li>
+</ol>
+<p><strong>題名の案</strong>（三点セットの練習として）<br />
+- 入口のない「窓口」💢——投稿規約はあるのに、投稿フォームが見つからない<br />
+- このデザインに GO を出したやつ、出てこいや～💢</p>
+<p>素材は今日の会話にそろっています。規約の全文、検索の空振り、最後にポッドキャストの説明文でアドレスにたどり着いた経緯です。ChatGPT で対話して記事にするなら、今日作った手順（<code>capture.sh</code>）で取り込めます。</p>
+<p>それで、メールと X はどうしますか？ 送ったら、LLint の続きに移りましょう。</p>
+
+<p><strong>山田喜三郎</strong>（11:14:40）</p><p>メール送ります。文面をもう一度。</p>
+
+<p><strong>Claude Code</strong>（11:14:44）</p><p>メールの文面です。</p>
+<p><strong>宛先</strong></p>
+<pre><code>ss954@tbs.co.jp</code></pre>
+<p><strong>件名</strong></p>
+<pre><code>「哲学対話」題材の提案：なぜ優秀な人が集まっても、良い組織にならないのか？</code></pre>
+<p><strong>本文</strong></p>
+<pre><code>荻上チキ・Session ご担当者様
+
+ラジオネーム：山田喜三郎
+
+「哲学対話」の題材の提案です。
+
+問い：「なぜ優秀な人が集まっても、良い組織にならないのか？」
+
+AI と対話しながら考えたところ、「優秀」というモノは実在しない、という所に着きました。「優秀」は人の属性ではなく、誰が・何の目的で・どんな条件で見るかによって決まる関係です。それを一つの言葉にまとめたとたん、私たちはそれを実在するモノのように扱い始めます。抽象化そのものは悪くない。悪いのは、抽象化したことを忘れることではないか。概念は思考のキャッシュであって、現実の原本ではない――。
+
+この問いを、番組の哲学対話で皆さんと考えてみたいです。対話の全文は note に置いています。
+https://note.com/kisaburo_y/n/n6ea2e9b7101c
+
+山田喜三郎</code></pre>
+<p>送ったら教えてください。</p>
+
+<p><strong>山田喜三郎</strong>（11:15:48）</p><p>gmail の作成画面を開いてください。</p>
+
+<p><strong>Claude Code</strong>（11:15:56）</p><p>Gmail の作成画面を Chrome で開きました。宛先・件名・本文は入れてあります。</p>
+<p>送る前に、次の 2 つを確かめてください。<br />
+- <strong>送信元</strong>：右上のアカウントが、使いたいもの（y.kisaburo@gmail.com など）になっているか。違う場合は「差出人」の欄で切り替えられます。<br />
+- <strong>本文</strong>：改行がくずれていないか。</p>
+<p>送信ボタンを押すのは山田さんです。送ったら教えてください。LLint の続きに移りましょう。</p>
+
+<p><strong>山田喜三郎</strong>（11:19:38）</p><p>送信しました。</p>
+
+<p><strong>Claude Code</strong>（11:19:44）</p><p>送信ありがとうございます。採用されるかは番組しだいですが、題材を選ぶ人に届く道で送れました。</p>
+<p>これまでの宣伝の動き（12/9 の @ツイート、JibunDev の案内）は探索ログに記録してきたので、今回も同じように 1 行足しておくのがよいと思います。</p>
+<p><strong>LLint の続き</strong><br />
+探索ログの最後の状態はこうなっています。<br />
+- 決まったこと（12/12）：LLint を、S 式の処理系として C++ で作り直す。ファイルに書くときの共有は、ハッシュコンシングで表す。<br />
+- 次の一歩：「C++ の最初の一歩（セル・reader・printer）の案」</p>
+<p>ですから、ここからは C++ の最初の一歩の案を作るところから始めます。llint のリポジトリの今の状態を読んでから、案を出します。</p>
+<p>探索ログに「荻上チキ・Session に哲学対話の題材をメールで提案した（記事 386）」を足して、commit・push してよいですか？</p>
+
+<p><strong>山田喜三郎</strong>（11:20:10）</p><p>はい。</p>
+
+<p><strong>Claude Code</strong>（11:20:22）</p><p>「営業: 店番と御用聞き」（<code>sales</code>）の下に付けます。</p>
+
+<p><strong>Claude Code</strong>（11:20:35）</p><p>ログに「y.kisaburo の Gmail から送信」と書きましたが、送信元は確かめていませんでした。取り込んだメールで確かめます。</p>
+
+<blockquote><p>ここで Claude の文脈上限に達し、セッション再開用の英語要約が挿入された。すでに掲載した発言との重複が大きいため、本稿では要約本体を省略する（原ログでは 10:39:33 と記録されている）。発言の並び順は変更していない。</p></blockquote>
+<p><strong>Claude Code</strong>（11:21:31）</p><p>探索ログに 2 件を記録し、push しました。</p>
+<ul>
+<li><strong>ac6cb09</strong>：荻上チキ・Session の「哲学対話」に、記事 386 の問いをメールで提案した記録です。<code>営業: 店番と御用聞き</code> の下に付けました。</li>
+<li><strong>8bd0a6e</strong>：1 件目の訂正です。1 件目に「y.kisaburo の Gmail から送信」と書きましたが、確かめていない推測でした。取り込んだメールを探しても見つからなかったので、確かな「Gmail の作成画面から山田さんが送信した」に直しました。</li>
+</ul>
+<p><strong>LLint の続き</strong></p>
+<p>読み直したところ、探索ログの「次の一歩：C++ の最初の一歩（セル・reader・printer）」は、<strong>もう済んでいました</strong>。12/12 17:48 の commit <code>6600fef</code> です。探索ログには、まだ書かれていません。<br />
+- 同じ中身のセルは 1 つだけ作るハッシュコンシング、reader、printer があります。<br />
+- 今も、<code>examples/*.sexpr</code> の 2 本とも、Python の整形と 1 バイトも違いません（今、確かめ直しました）。</p>
+<p>ですから、次は 2 歩目です。今の .wm（<code>examples/*.wm.jsonl</code>）は、まだ JSON Lines のままです。私のおすすめは <strong>A</strong> です。</p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table27.png" alt="table27.png"></p>
+<p>順番は A → B → C が自然だと思います。A は、私が書き直した案を出し、山田さんが形を直す、という進め方になります。</p>
+<p>1 つ目は、探索ログに「C++ の最初の一歩は済んだ（commit 6600fef）」と記録して push することです。2 つ目は、案 A として、<code>consultation_wait.wm.jsonl</code> を S 式に書き直した下書きを作ることです（ファイルにはせず、画面に出すだけ）。この 2 つを進めてよいですか？</p>
+
+<h3>営業活動にも探索ログを適用する</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>送信そのものは本人が行い、AI は文章の準備と記録を担う。送信元について記録した推測も、確認できなかったため修正している。『AI ができること』の範囲より、誰が何を決め、何を実行し、何が観測できたかという分担が見える。なお、番組側での採用・反応はこの時点では観測されていない。</p></blockquote>
+<h2>11:21–11:55　人間の休息と、次の探索</h2>
+<p><strong>山田喜三郎</strong>（11:21:56）</p><p>朝飯も朝の薬も忘れていました。いまからブランチにします。</p>
+
+<p><strong>Claude Code</strong>（11:21:59）</p><p>朝ごはんもお薬もまだでしたか。今朝はトークンの漏れから始まって、ずっと立て続けでしたからね。どうぞゆっくり召し上がってください。</p>
+<p>途中のものはありません。commit も push も済んでいます。戻ってきたら、最後にお聞きした 2 つにお返事をください。</p>
+<ul>
+<li>探索ログに「C++ の最初の一歩は済んだ（6600fef）」と記録して push する</li>
+<li>案 A として、<code>consultation_wait.wm.jsonl</code> を S 式に書き直した下書きを画面に出す</li>
+</ul>
+<p>いってらっしゃい。</p>
+
+<h3>人間の注意資源は有限</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>一連の活動では、ひとつの成果物が次の着想を生み、次の着想がまた作業を生んでいる。探索の周期が短くなる一方、生活上の必要な行動を忘れたことも記録されている。システムのスループットだけではなく、利用者の注意、休息、判断能力を含めた設計が求められる場面である。</p></blockquote>
+<h2>11:55–12:19　命題をこの目で見る――LLint の設計</h2>
+<p><strong>山田喜三郎</strong>（11:55:09）</p><p>とりあえず、命題をこの目で見たいです。</p>
+
+<p><strong>Claude Code</strong>（11:55:28）</p><p>今ある命題は、例として置いてある 3 つの .wm（全部で 41）です。中身は次のとおりです。</p>
+<p><strong>1. 診察待ち</strong>（<code>consultation_wait.wm.jsonl</code>：記事 082 の前提、山田さんが与えたもの、関係は無し）</p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table28.png" alt="table28.png"></p>
+<p><strong>2. FFmpeg の入れ方</strong>（<code>software_install.wm.jsonl</code>：AI が作ったもの。関係のある命題グラフはこれだけです）</p>
+<pre><code>graph LR
+  w1[&quot;w1 FFmpegを依存関係の問題なしに使いたい&quot;]
+  w2[&quot;w2 静的リンク版を1本ダウンロードして実行する&quot;] --&gt;|supports| w3[&quot;w3 静的リンク版は共有ライブラリに依存しない&quot;]
+  w3 --&gt;|supports| w4[&quot;w4 依存関係の問題が起きない&quot;]
+  w5[&quot;w5 パッケージマネージャーでインストールする&quot;] --&gt;|requires| w6[&quot;w6 管理者権限がある&quot;]
+  w5 --&gt;|supports| w7[&quot;w7 依存関係の問題が起きることがある&quot;]
+  w7 -.-&gt;|contradicts| w4
+  w8[&quot;w8 コンテナで動かす&quot;] --&gt;|supports| w4
+  w8 --&gt;|requires| w9[&quot;w9 コンテナランタイムがインストールされている&quot;]
+  w10[&quot;w10 aptはパッケージマネージャーだ&quot;]</code></pre>
+<p>w1（目的）と w10 は、どの関係にもつながっていません。</p>
+<p><strong>3. 診察待ちの常識</strong>（<code>consultation_wait.commonsense.wm.jsonl</code>：AI（Sonnet）が提案した 25 本、確信度はすべて 0.8）<br />
+- 例：c4「診察の順番は前の患者の進み具合に左右されるため、呼ばれる時刻を正確に予測しにくい」、c7「そのため患者は待合室を離れにくい」<br />
+- 全文は上の出力のとおりです。</p>
+<p><strong>見て気づいたこと</strong>（S 式の形を決めるときの材料です）<br />
+- 関係の型が、12/12 に決めた結合（IF・AND・OR・NOT・XOR）にまだなっていません。<code>requires</code> と <code>contradicts</code> が残っています。S 式に移すなら、たとえば <code>contradicts</code> は <code>(IF w7 (NOT w4))</code>、<code>w5 requires w6</code> は <code>(IF w5 w6)</code> と読めます（私の読み方です）。<br />
+- c4 や c7 のように、「ため」「そのため」で 1 つの文の中に関係を抱えた命題があります。分けるかどうかは、まだ決まっていません。</p>
+<p>ここから S 式の下書きに進むなら、関係を持つ 2 の FFmpeg を題材にするのがよいと思います。</p>
+
+<h3>世界モデルの入口</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>LLint は論理の飛躍を調べるために、自然言語の命題と命題間の関係を明示的に表現しようとしている。ここで表示される FFmpeg の命題は AI が作った例であり、それ自体が真であるとの検証結果ではない。「依存関係が起きない」のような一般化には適用条件がある。</p>
+<p>重要なのは、言語による主張を編集・比較・観測しうる構造に変換しようとしていることだ。</p></blockquote>
+<p><strong>山田喜三郎</strong>（11:55:52）</p><p>つまりエディタかな？GUIの。D&amp;Dとかできるやつ。</p>
+
+<p><strong>Claude Code</strong>（11:56:07）</p><p>はい。命題を「この目で見て、手で動かす」なら、GUI のエディタが自然です。CLAUDE.md でも、ヒトが見て入力する接点としての GUI は認められています。ただ、作り始める前に決めておきたいことが 3 つあります。</p>
+<p><strong>1. 何を手で動かすか</strong><br />
+- <strong>配置だけ</strong>（ノードを D&amp;D で並べ替えて見やすくする）：意味は変わりません。<br />
+- <strong>意味も</strong>（線を引いて関係を足す、命題を書き換える、確信度を変える）：これは .wm（SSoT）の編集です。</p>
+<p><strong>2. 配置をどこに保存するか</strong><br />
+- ノードの位置は意味ではありません。.wm に書くと「プロパティを持たない、意味は位置で決まる」に反します。<br />
+- 案：保存しない（開くたびに自動で並べる）か、別のファイル（例 <code>foo.layout.tsv</code>）に置く。</p>
+<p><strong>3. 書き戻しの道</strong><br />
+- 今朝わかったとおり、Windows の Chrome からは WSL のファイルに直接書けません。<br />
+- 案 (a)：WSL で小さなサーバーを <code>localhost</code> で動かし、エディタはそこに保存を頼む。<br />
+- 案 (b)：エディタは「編集の命令」を出すだけにして、それを CLI（既存の <code>llint_proposition_edit.sh</code> など）が適用する。作業の流れは CLI に残るので、CLAUDE.md の「GUI は末端」に一番素直です。</p>
+<p><strong>私のおすすめ：2 段階で進める</strong><br />
+1. <strong>まず見るだけのビューア</strong>：<code>.wm</code> → 1 枚の HTML を作るスクリプトを作り、<code>chrome.sh</code> で開きます。D&amp;D で並べ替えはできますが、保存はしません。命題・関係の型・確信度が見えます。今の「この目で見たい」には、これで足ります。<br />
+2. <strong>使ってみて、編集が欲しくなったら</strong>、1〜3 を決めて編集機能を足します。</p>
+<p>1 は副作用の無い道具（読んで HTML を出すだけ）なので、すぐ作れます。</p>
+<p>ビューア（.wm から HTML を作るスクリプト）を llint に作り、FFmpeg の例を Chrome で開いてお見せしてよいですか？</p>
+
+<p><strong>山田喜三郎</strong>（11:59:27）</p><p>線は欲しいですね。<br />
+プロパティは持たない：線もノードにしてラベルを見せればいいのでは？<br />
+WLS を X クライアント、Windows を X サーバーにするとか。X じゃなく専用プロトコルの方がいいかも</p>
+
+<p><strong>Claude Code</strong>（11:59:49）</p><p>どちらも筋が良いと思います。順に答えます。</p>
+<p><strong>1. 線もノードにする：賛成です。もう決まっていることと同じ形です</strong><br />
+- 12/12 に「関係が関係を支えられるようにする」（commit <code>e2115bd</code>）と決めました。関係（IF・AND・NOT…）は、もともと命題グラフのノードです。<br />
+- 画面では、命題を四角、関係を丸（<code>IF</code>・<code>AND</code> のラベル付き）にします。その間をつなぐ線は、ただの線でラベルを持ちません。どちらが前提でどちらが結論かは、S 式の中の位置で決まり、画面では矢印の向きで見せます。<br />
+- これで、線にプロパティを持たせずに済みます。</p>
+<p><strong>2. X の案：実は、もう入っていました</strong><br />
+今、確かめたところです。</p>
+<pre><code>DISPLAY=:0  WAYLAND_DISPLAY=wayland-0  /mnt/wslg あり  Tk 8.6 あり</code></pre>
+<ul>
+<li>Windows 11 の WSL には <strong>WSLg</strong> があり、WSL の GUI アプリが、そのまま Windows の画面に窓を出せます。Windows 側が X（Wayland）サーバー、WSL 側がクライアントで、山田さんの案そのものです。</li>
+<li>アプリは WSL の中で動くので、<strong>ファイルを直接読み書きできます</strong>。今朝の「Windows から WSL に書けない」問題は起きません。</li>
+</ul>
+<p><strong>3. 専用プロトコル：これも賛成です。理由は、CLAUDE.md の「GUI は末端」にぴったり合うからです</strong><br />
+- 芯（LLint）を、S 式の命令を受けて S 式で答えるプロセスにします。例：<code>(LINK IF w5 w6)</code> → <code>(OK g8)</code>。<br />
+- GUI は、その命令を送るクライアントの 1 つにすぎません。同じ命令を、CLI からも AI からも送れます。作業の流れは CLI に残り、GUI は「見る・D&amp;D する」だけの末端になります。<br />
+- Emacs と Lisp 処理系の関係（SLIME）や、エディタと言語サーバー（LSP）と同じ形です。LLint は S 式の処理系なので、プロトコルも S 式にするのが自然です。</p>
+<p><strong>組み合わせると、こうなります</strong>（推測を含みます）</p>
+<pre><code>[GUI: WSLg の窓]  ──S式の命令──▶  [芯: LLint（C++）]  ──▶ .wm（S式、SSoT）
+[CLI / AI]       ──S式の命令──▶        ↑ 同じ入口</code></pre>
+<p><strong>進め方の案</strong><br />
+1. 芯の命令を最小限決める（<code>LOAD</code>・<code>SHOW</code>・<code>LINK</code>・<code>SAVE</code> くらい）。まず Python で作り、あとで C++ に移します。<br />
+2. 見るだけの GUI（Tk、WSLg）：命題と関係のノード、矢印、D&amp;D での並べ替え。<br />
+3. 線を引く（<code>LINK</code>）と、命題の書き換え。</p>
+<p>ただし、1 の命令を決めるには、先に .wm の S 式の形（案 A）が決まっている必要があります。プロトコルとファイルが同じ S 式になるからです。</p>
+<p>次の一歩として、FFmpeg の例を S 式の .wm に書き直した下書きと、最小限の命令の案を並べて、画面にお見せしてよいですか？（ファイルは作りません）</p>
+
+<p><strong>山田喜三郎</strong>（12:01:19）</p><p>お願いします。</p>
+
+<p><strong>Claude Code</strong>（12:01:56）</p><p>下書きです。ファイルは作っていません。</p>
+<p><strong>1. FFmpeg の例を S 式の .wm にした下書き</strong></p>
+<p>読みやすくするため、命題の中身は文 1 つ（<code>("…")</code>）で書きました。本物では、ここが語のまとまりの木（<code>PHRASE …</code>）になります。主張の度合いは、<code>consultation_wait.sonnet.sexpr</code> の前例に合わせて <code>(ASSERT ("1"))</code> にしました。</p>
+<pre><code>(WM
+  (NAME (&quot;software_install&quot;))
+  (BY (&quot;AI (Claude Code)&quot;))
+  (DOC
+    ;; 結びつきの無い命題
+    (PROP (ASSERT (&quot;1&quot;)) (&quot;FFmpegを依存関係の問題なしに使いたい&quot;))
+    (PROP (ASSERT (&quot;1&quot;)) (&quot;aptはパッケージマネージャーだ&quot;))
+    ;; wg1 supports
+    (IF (PROP (ASSERT (&quot;1&quot;)) (&quot;静的リンク版のFFmpegバイナリを1本ダウンロードして実行する&quot;))
+        (PROP (ASSERT (&quot;1&quot;)) (&quot;静的リンク版のバイナリは共有ライブラリに依存しない&quot;)))
+    ;; wg2 supports
+    (IF (PROP (ASSERT (&quot;1&quot;)) (&quot;静的リンク版のバイナリは共有ライブラリに依存しない&quot;))
+        (PROP (ASSERT (&quot;1&quot;)) (&quot;依存関係の問題が起きない&quot;)))
+    ;; wg3 requires（w5 には w6 が要る）→ 下の「問い 1」
+    (IF (NOT (PROP (ASSERT (&quot;1&quot;)) (&quot;管理者権限がある&quot;)))
+        (NOT (PROP (ASSERT (&quot;1&quot;)) (&quot;パッケージマネージャーでFFmpegをインストールする&quot;))))
+    ;; wg4 supports
+    (IF (PROP (ASSERT (&quot;1&quot;)) (&quot;パッケージマネージャーでFFmpegをインストールする&quot;))
+        (PROP (ASSERT (&quot;1&quot;)) (&quot;依存関係の問題が起きることがある&quot;)))
+    ;; wg5 contradicts
+    (IF (PROP (ASSERT (&quot;1&quot;)) (&quot;依存関係の問題が起きることがある&quot;))
+        (NOT (PROP (ASSERT (&quot;1&quot;)) (&quot;依存関係の問題が起きない&quot;))))
+    ;; wg6 supports
+    (IF (PROP (ASSERT (&quot;1&quot;)) (&quot;コンテナでFFmpegを動かす&quot;))
+        (PROP (ASSERT (&quot;1&quot;)) (&quot;依存関係の問題が起きない&quot;)))
+    ;; wg7 requires
+    (IF (NOT (PROP (ASSERT (&quot;1&quot;)) (&quot;コンテナランタイムがインストールされている&quot;)))
+        (NOT (PROP (ASSERT (&quot;1&quot;)) (&quot;コンテナでFFmpegを動かす&quot;))))))</code></pre>
+<p><strong>id がありません。</strong> 「依存関係の問題が起きない」は 3 回書いてありますが、ハッシュコンシングで読み込むと、3 つとも同じセルになります。ファイルの上では同じ文を繰り返し書き、メモリの上では 1 つになる、という 12/12 の決定どおりの形です。</p>
+<p><strong>この形で決めてほしいこと（問い）</strong><br />
+1. <strong>requires の書き方</strong>：「w5 には w6 が要る」を <code>(IF (NOT w6) (NOT w5))</code>（w6 が無ければ w5 は無い）と書きました。<code>(IF w6 w5)</code>（w6 が w5 を支える）とは意味が違います。どちらにしますか？<br />
+2. <strong>同じ命題の繰り返し</strong>：繰り返しが長く、1 文字違うだけで別の命題になってしまいます。見つけるのは、エディタや lint の仕事にしますか？<br />
+3. <strong><code>NAME</code> や <code>BY</code> は「プロパティ」か</strong>：型の名前を持つノードとして書きましたが、キーと値に近く見えます。それとも、位置で表しますか（たとえば <code>(WM ("software_install") ("AI (Claude Code)") (DOC …))</code>）？<br />
+4. <strong>数</strong>：原子は「シンボル」と「文字列」の 2 種類だけなので、度合いは <code>("1")</code> や <code>("0.8")</code> という文字列になります。それで良いですか？</p>
+<p><strong>2. 芯の命令（プロトコル）の最小案</strong></p>
+<p>1 行に 1 つの S 式を送り、1 つの S 式で答えます。GUI も CLI も AI も、同じ入口を使います。</p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table29.png" alt="table29.png"></p>
+<p><strong>ここでも決めてほしいこと</strong><br />
+5. <strong>ハンドル（<code>n1</code> など）</strong>：ファイルには id がないので、GUI が「このノード」と指すための番号が要ります。番号は<strong>その会話の間だけ有効で、ファイルには書きません</strong>（ファイル記述子と同じ扱い）。これで良いですか？<br />
+6. <strong>配置（D&amp;D の位置）</strong>：意味ではないので、芯は持たないことにして、GUI の側で <code>foo.wm.layout</code> のような別ファイルに置く案です。保存しない、という手もあります。</p>
+<p>答えやすいものからで構いません。1 と 3 が決まれば、残りは私の案で進められます。</p>
+
+<p><strong>山田喜三郎</strong>（12:13:22）</p><ol>
+<li>requires は (IF (NOT w6) (NOT w5)) でいいです</li>
+<li>同一の命題と見なす工程（LLM が候補を作り、ヒトが判断する）</li>
+<li>位置で。</li>
+<li>はい。</li>
+</ol>
+
+<p><strong>Claude Code</strong>（12:13:32）</p><p>4 つとも決まりました。まとめると、こうなります。</p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table30.png" alt="table30.png"></p>
+<p>2 は、常識の提案（<code>llint_commonsense_propose.sh</code>：AI が提案し、署名で区別する）と同じ形です。「AI が案を出し、ヒトが確かめる」工程が、もう 1 つ増えることになります。</p>
+<p>5（ハンドルはその会話の間だけ）と 6（配置は別ファイル）は、お返事がなかったので、私の案のまま進めます。違っていたら、いつでも止めてください。</p>
+<p><strong>次にすること</strong><br />
+1. <strong>決定を記録する</strong><br />
+- llint の README の「.wm の形式」の節に、1〜6 を書きます。<br />
+- 探索ログ（survival-strategy）に、「C++ の最初の一歩は済んだ（6600fef）」と今日の決定を書きます。<br />
+2. <strong>見本を作る</strong>：<code>examples/software_install.wm</code>（S 式）を作ります。今の JSON Lines は、移行が終わるまで残します。<code>llint_sexpr_canon.sh</code> で読めて、共有が効くことを確かめます（「依存関係の問題が起きない」が 1 つのセルになる、など）。<br />
+3. その次に、芯の命令の試作（Python）、Tk の GUI の順に進みます。</p>
+<p>llint の README と探索ログに決定を書き、見本の <code>software_install.wm</code> を作って、llint と survival-strategy の両方を commit・push してよいですか？</p>
+
+<h3>知識表現――関係を再びノードにする</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>S 式は値と結合の階層を直接表す。関係そのものも式として扱えば、関係を別の関係の引数にできる。命題の一意性を永続 ID で管理するのでなく、同じ構造を共有するという発想も示されている。</p>
+<p>文字列や構造の一致と、意味の同一性は別問題である。後者について LLM が候補を生成し人間が判断する方針は、記号処理と非決定論的推論の責務を分ける設計である。なお (IF (NOT w6) (NOT w5)) は、古典命題論理で w5 が w6 を必要条件とする場合の対偶に対応する。自然言語の「ことがある」「支える」等まで単純な含意と同じに扱えるかは、別途検討が必要である。</p></blockquote>
+<p><strong>山田喜三郎</strong>（12:14:13）</p><p>はい。</p>
+
+<p><strong>Claude Code</strong>（12:14:33）</p><p>セルの数は、439 から 216 に減りました（223 が共有）。同じ命題を何度書いても、1 つのセルになっています。次は README です。</p>
+
+<p><strong>Claude Code</strong>（12:15:14）</p><p>llint と探索ログの両方に記録して、push しました。</p>
+<p><strong>llint <code>d54ed2e</code></strong><br />
+- <code>examples/software_install.wm</code> を新しく作りました。S 式の .wm の見本で、今の JSON Lines を、今日決めた形に機械的に移したものです。<br />
+- 278 行です。命題の中身は、語のまとまりの木のままです。<br />
+- 芯（C++）で読み、同じ整形で書き戻すと、1 バイトも違いませんでした。<br />
+- 共有も効いています。セルは 439 個分が 216 個になりました。「依存関係の問題が起きない」などの繰り返しは、1 つのセルになっています。<br />
+- README に「4.1 S 式の .wm」の節を足しました。<br />
+- 決まったこと：1〜4（requires の書き方、位置で表す、度合いは文字列、同じ命題と見なす工程）、id を書かないこと。<br />
+- 案（未決）：芯の命令、ハンドル、配置、WSLg の GUI。</p>
+<p><strong>survival-strategy <code>1ba9c92</code></strong><br />
+探索ログに 2 行足しました。<br />
+- C++ の最初の一歩は 12/12 に済んでいたこと<br />
+- 今日の決定と、「命題をこの目で見たい」から GUI の案に至った流れ（山田さんの案も、そのまま書きました）</p>
+<p><strong>まだ決めていないこと</strong><br />
+署名の書き方です。今の形は <code>(WM ("名前") ("提案者") (DOC …))</code> で、署名者を入れる場所がありません。見本は署名なしなので、今は困りません。ヒトの前提（<code>consultation_wait.wm.jsonl</code>）を移すときに必要になります。</p>
+<p><strong>次の一歩</strong>は、芯の命令の試作（Python）です。最初は <code>LOAD</code> と <code>SHOW</code> だけにして、見るだけの GUI（Tk）とつなぎます。これで、「この目で見る」までが最短になります。</p>
+
+<h3>データ表現と比較による検証</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>報告では、セルの出現数439に対して実際に生成したセル数は216となり、同じ表現の構造共有が働いた。読み書きした結果が元の表現と1バイトも違わないことも確かめたという。これは構造の保存に関する検証であり、命題の真実性や論理検査の精度を証明するものではない。</p></blockquote>
+<p><strong>山田喜三郎</strong>（12:17:20）</p><p>その方針で進めてください。</p>
+
+<p><strong>Claude Code</strong>（12:18:22）</p><p>命題は 10（重複がまとまりました）、IF は 7、NOT は 5 で、元の JSON Lines と合っています。次は GUI です。</p>
+
+<p><strong>Claude Code</strong>（12:19:18）</p><p>Windows の画面に窓が開いているはずです（プロセス 165319）。FFmpeg の例を表示しています。</p>
+<p><strong>見えるもの</strong><br />
+- 青い四角：命題（10 個）。度合いが 1 でないものだけ、<code>[0.8]</code> のように添えます。<br />
+- オレンジの丸 <code>IF</code>（7 個）：前提 → IF → 結論の矢印でつながります。<br />
+- 灰色の丸 <code>NOT</code>（5 個）：否定する命題と、矢印の無い線でつながります。<br />
+- 左から右へ、前提から結論の順に自動で並べています。ノードはドラッグで動かせます。位置は保存しません。</p>
+<p><strong>作ったもの</strong>（llint/bin、まだ commit していません）</p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table31.png" alt="table31.png"></p>
+<p>CLI からは、こう使えます。</p>
+<pre><code>printf &#39;(LOAD (&quot;examples/software_install.wm&quot;))\n(SHOW)\n&#39; | bin/llint_wm_serve.sh</code></pre>
+<p><strong>気になっている点</strong><br />
+- 自動配置は簡単なものです。NOT のノードが右端に寄って、線が長くなる所があります（例：「依存関係の問題が起きない」の NOT）。<br />
+- 日本語のフォントは、入っていた Noto Sans Mono CJK JP にしました。</p>
+<p>見てみて、見やすさや、見たいものとの違いを教えてください。良ければ、README に足して commit・push します。</p>
+
+<h3>目的を限定した最初の実装</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>最初の目的は「この目で見る」こと。編集、保存、真偽判定まで一度に作ろうとはせず、LOAD と SHOW を備えた芯、グラフを表示する末端、両者をつなぐスクリプトという最小構成で実物を出した。これにより次の判断の材料が生まれる。</p></blockquote>
+<h2>12:30–12:47　作って、観測して、設計を変える</h2>
+<p><strong>山田喜三郎</strong>（12:30:29）</p><p>llintにおける「木」のGUIの原則<br />
+天辺中央にroot<br />
+左から右へleafを拾うと原文を概ね復元できる</p>
+
+<p><strong>Claude Code</strong>（12:31:46）</p><p>木の原則に合わせて GUI を作り直し、窓を開き直しました（プロセス 168629）。</p>
+<p><strong>変えたこと</strong><br />
+- 天辺の中央に、根（<code>software_install</code>）を置きます。<br />
+- 葉（命題）を左から右へ読むと、文書の順に並びます。<br />
+- 例：「静的リンク版の…を実行する」→「…共有ライブラリに依存しない」<br />
+- IF の前提と結論は、矢印ではなく左と右の位置で表します。<br />
+- 同じ命題が何か所に出ても、出てくる場所ごとに描きます。描くノードは 22 個から、木の上では 28 か所になりました。<br />
+- 2 か所以上に出るノードは、枠を太くしています。<br />
+- マウスを載せると、同じノードがすべて赤く光ります。<br />
+- 葉の左から右の順を、画面を使わずに確かめました。9 本の根から 16 枚の葉が、元の順に出てきます。</p>
+<p><strong>作業の途中で起きたこと</strong><br />
+古い窓を止めるとき、名前でプロセスを探して止めたため、私の作業用のシェルまで巻き込んで止めてしまいました。今は番号で止めるようにしています。被害は、説明のコメントが 1 行消えたことだけで、もう直しました。</p>
+<hr />
+<blockquote>
+<p>そのまんまのGUIを昔作りました。</p>
+</blockquote>
+<p>それは見てみたいです。昔の GUI のことを教えてください。<br />
+- どこにありますか（リポジトリ、ファイル、記事）<br />
+- 何で作りましたか（言語、ライブラリ）<br />
+- 何の木を表示していましたか</p>
+<p>ソースが残っていれば、まず読みます。そのうえで、選ぶ道は 2 つあります。<br />
+- 使い回す：昔の GUI を元にする。<br />
+- 別々に作って比べる（DJC）：今の試作と昔の GUI に同じ木を描かせ、違う所だけを見る。</p>
+<p>試作はまだ commit していません。昔の GUI の話を聞いてから、どちらにするか決めましょう。</p>
+
+<p><strong>山田喜三郎</strong>（12:36:47）</p><p>ソースはなくなってないと思いますが、私は持っていません。あるのは記憶だけ。<br />
+描画領域全体を矩形と見る。<br />
+ルートノードはてっぺんに張り付いた横長の矩形<br />
+その下に縦長の子矩形が並ぶ<br />
+子矩形の中はルート木の再帰</p>
+
+<p><strong>Claude Code</strong>（12:36:59）</p><p>昔の GUI は、枠の中に枠を入れていく形ですね（入れ子の矩形）。<br />
+- 描画領域の全体が根の矩形で、その天辺に、根の名前の横長の帯が張り付きます。<br />
+- 帯の下に、子の縦長の矩形が左から右に並びます。<br />
+- 子の矩形の中も、同じ形の繰り返しです。</p>
+<p>線が要らず、「含む」ことがそのまま構造になります。葉は左から右の順なので、原文をたどる原則も満たします。</p>
+<p>今の「線でつなぐ木」と比べられるように、別の部品として作ります。入力は同じ <code>(GRAPH …)</code> です。</p>
+
+<p><strong>Claude Code</strong>（12:37:39）</p><p>入れ子の矩形の窓を開きました（プロセス 170303）。線でつなぐ木の窓（168629）も開いたままなので、並べて比べられます。</p>
+<p><strong>入れ子の矩形の見え方</strong><br />
+- 窓の全体が、根 <code>software_install</code> の矩形です。その天辺に、名前の帯があります。<br />
+- 帯の下に、9 本の根の子（命題 2 つと IF 7 つ）が縦長の矩形で左から並びます。<br />
+- IF の矩形の中では、帯に「IF」、その下の左に前提、右に結論が入ります。NOT も同じで、矩形の中に否定される命題が入ります。<br />
+- 矩形の幅は、中身（葉の文の長さ）に合わせて分けます。高さは下の端まで伸ばします。<br />
+- 深さごとに色を変えています。2 か所以上に出るノードは枠が太く、マウスを載せると同じものが全部赤くなります。</p>
+<p><strong>使い方</strong>（見せ方は 2 つ目の引数で選びます）</p>
+<pre><code>bin/llint_wm_show.sh examples/software_install.wm nest   # 入れ子の矩形
+bin/llint_wm_show.sh examples/software_install.wm tree   # 線でつなぐ木</code></pre>
+<p>記憶と違う所を教えてください。たとえば、子の幅の分け方（均等か、中身に比例か）、葉の高さ、色などです。</p>
+<p>どちらの見せ方を残すか（両方か片方か）が決まったら、README に足して commit・push します。</p>
+
+<p><strong>山田喜三郎</strong>（12:37:49）</p><p>あとからラベルを線でつなぐ</p>
+
+<p><strong>Claude Code</strong>（12:37:55）</p><p>「あとから」と言うのは、入れ子の矩形を描いたあとで、その上に線を重ねる、という意味だと受け取りました。木でつながりきらない部分を線で見せる、ということだと思います。ここでは「同じノード（共有）」がそれに当たるので、出現どうしのラベルを線でつなぎます。違っていたら言ってください。</p>
+
+<p><strong>Claude Code</strong>（12:38:14）</p><p>入れ子の矩形の窓を、線を足して開き直しました（プロセス 170553）。</p>
+<p><strong>足したこと</strong><br />
+- 矩形を描いたあとで、同じノードの出現のラベルどうしを、赤い点線の弧で左から右へ順につなぎます。<br />
+- 例：「依存関係の問題が起きない」の 3 か所、「パッケージマネージャーでFFmpegをインストールする」の 2 か所。<br />
+- 木（入れ子）に収まらない「共有」が、線で見えます。<br />
+- 線が邪魔なときは、窓を選んで <strong>L</strong> キーを押すと、消したり出したりできます。</p>
+<p>（stderr の「Terminated」は、古い窓を止めたときのメッセージです。）</p>
+<p><strong>確かめてほしいこと</strong><br />
+「あとからラベルを線でつなぐ」が指していたのが、次のどれかを教えてください。<br />
+- 今の実装：同じノード（共有）をつなぐ<br />
+- 関係そのもの：IF の前提と結論を、入れ子とは別に線でつなぐ<br />
+- そのほか：昔の GUI での線の使い方</p>
+<p>違っていれば、そちらに直します。</p>
+
+<p><strong>山田喜三郎</strong>（12:41:03）</p><p>いや、矩形（木）の描画が終わったあとに、矩形のてっぺんのラベル（文字列）の中央の点同士をつなぐ線分を描画する</p>
+
+<p><strong>Claude Code</strong>（12:41:22）</p><p>わかりました。その形に直して、窓を開き直しました（プロセス 171407）。</p>
+<ul>
+<li>まず、入れ子の矩形（木）を描き終えます。</li>
+<li>そのあとで、親の矩形の天辺にあるラベルの中央の点と、子のラベルの中央の点を、線分でつなぎます。
+<ul>
+<li>根 <code>software_install</code> → 各 <code>IF</code> → 前提・結論の命題、<code>IF</code> → <code>NOT</code> → 命題、という線です。</li>
+</ul></li>
+<li>文字は線の上に重ねて描くので、線に隠れません。</li>
+<li>線は <strong>L</strong> キーで消したり出したりできます。</li>
+<li>共有の弧はやめました。共有は、太い枠と、マウスを載せたときの赤い光りで見えます。</li>
+</ul>
+<p>これで、入れ子の矩形と線の木が 1 枚に重なりました。記憶の GUI に近づいたか、見てください。</p>
+
+<p><strong>山田喜三郎</strong>（12:43:15）</p><p>うお～、正しいけど見づらい（笑）</p>
+
+<h3>仕様どおりに実装されたことが、設計の問題を露呈させる</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>以前の開発経験を覚えていた人間が描画のアルゴリズムを伝え、AI がそれを数十秒で試作する。意図の読み違いを訂正した後、指定どおりの図が実際に現れた。しかし結果は「正しいけど見づらい」だった。</p>
+<p>仕様への適合と、利用目的への適合が違うことを示す鮮明な例である。事前仕様を増やすより、実際に描画し観測して判断する方が、この場面では低コストだった。</p></blockquote>
+<p><strong>Claude Code</strong>（12:43:20）</p><p>（笑）見づらい原因は、たぶん次の 3 つだと思います。<br />
+- 葉の文字が、縦に伸びた矩形の真ん中にあるので、線が長い。<br />
+- 線が中央から中央へ引かれるので、文字の上を横切る。<br />
+- 赤い線が太く、色付きの矩形と競い合う。</p>
+<p>この 3 つを直してみます。</p>
+
+<p><strong>Claude Code</strong>（12:43:37）</p><p>見やすくする方向で直して、開き直しました（プロセス 172094）。</p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table32.png" alt="table32.png"></p>
+<p>線の端を「中央どうし」から「下端と上端」にずらしたのは、文字を横切らないようにするためです。山田さんの記憶の原則から少し外れるので、コードのコメントにもそう書きました。</p>
+<p>まだ見づらければ、どこが見づらいか教えてください。たとえば、横に長すぎてスクロールが要る、文字が多すぎる、などです。</p>
+
+<p><strong>山田喜三郎</strong>（12:46:39）</p><p>こうしましょう。<br />
+命題の木は縦に並べる（エクスプローラーの左ペイン）<br />
+命題の中身はクリックすると（右ペイン）</p>
+
+<p><strong>Claude Code</strong>（12:46:50）</p><p>エクスプローラーの形ですね。左のペインに命題の木を縦に並べ、右のペインに、クリックした命題の中身を出します。</p>
+<p>命題の中身は「語のまとまりの木」なので、右のペインはさっきの入れ子の矩形が生きる場所だと思います。葉（語）を左から右に読むと、命題の文がそのまま復元できます。新しい部品として作ります。</p>
+
+<p><strong>Claude Code</strong>（12:47:33）</p><p>エクスプローラーの形の窓を開きました（プロセス 173253）。前の 2 つの窓は閉じました。</p>
+<p><strong>左のペイン</strong>：命題の木を縦に並べています。</p>
+<pre><code>software_install
+├ FFmpegを依存関係の問題なしに使いたい
+├ aptはパッケージマネージャーだ
+├ IF
+│ ├ 静的リンク版のFFmpegバイナリを1本ダウンロードして実行する
+│ └ ◆ 静的リンク版のバイナリは共有ライブラリに依存しない
+├ IF
+│ ├ ◆ NOT
+│ │ └ 管理者権限がある
+…</code></pre>
+<ul>
+<li>上から下へ読むと、文書の順になります。IF の子は、上が前提、下が結論です。</li>
+<li><code>◆</code> は、木の中の 2 か所以上に出るノードです。</li>
+<li>三角をクリックすると、枝を畳めます。</li>
+</ul>
+<p><strong>右のペイン</strong>：左でクリックしたものの中身を出します。<br />
+- <strong>命題</strong>：大きな字で文、その下に「主張の度合い」「ハンドル」「木の中に何か所出るか」を出します。さらにその下に、語のまとまりの木を入れ子の矩形で描きます。語を左から右へ読むと、元の文になります。<br />
+- <strong>IF や NOT</strong>：子を読み下した文を出します。例：「「パッケージマネージャーで…」 が 「依存関係の問題が起きることがある」 を支える」。</p>
+<p>使い方は <code>bin/llint_wm_show.sh examples/software_install.wm explore</code> です。</p>
+<p>見てみて、どうでしょうか。良ければ、残す見せ方（explore だけか、tree・nest も残すか）を決めて、README に足して commit・push します。</p>
+
+<h3>二種類の木を別のペインに</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>左は命題と論理結合の構造。右は選択した命題の内部、すなわち言語表現の構造である。同じ命題を接点として、異なる抽象度の情報を別の視点で表示する。以下は山田さんが共有した実際の画面である。見える内容から、右ペインを最終調整する前のエクスプローラーの状態と判断できる。</p></blockquote>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/llint-explorer.png" alt="LLint エクスプローラーのスクリーンショット"></p><p>図2　実際の LLint エクスプローラー。左で命題間の構造を選び、右に語のまとまりを表示する（提供画像・改変なし。13:01以降の最終調整前）。</p>
+<h2>13:01–13:08　実装の収束と、不要なものの廃棄</h2>
+<p><strong>山田喜三郎</strong>（13:01:57）</p><p>右ペインはさっき説明した私のアルゴリズムを使ってください。</p>
+
+<p><strong>Claude Code</strong>（13:02:49）</p><p>右のペインを、山田さんのアルゴリズムで描くように直して、開き直しました（プロセス 177188）。</p>
+<p><strong>右のペインの描き方</strong>（コードのコメントにも 1〜4 の手順で書きました）<br />
+1. 描画領域の全体を、根の矩形にします。窓の大きさを変えると、描き直します。<br />
+2. 根の天辺に、ラベルの横長の帯が張り付きます。その下に、子の縦長の矩形が左から右に並びます。<br />
+3. 子の矩形の中も、同じ形の繰り返しです。<br />
+4. 描き終えたあとで、親のラベルの中央と、子のラベルの中央を線分でつなぎます。</p>
+<p><strong>何が描かれるか</strong><br />
+- 命題をクリックしたとき：<br />
+<code>PROP → PHRASE → PHRASE → 語 …</code><br />
+- 根の帯は <code>PROP</code>、その下に語のまとまり（<code>PHRASE</code>）、いちばん下の葉が語です。<br />
+- 葉を左から右に読むと、命題の文になります。<br />
+- IF をクリックしたとき：<code>IF</code> の下に前提と結論の <code>PROP</code> が並び、それぞれの中に語の木が入ります。<br />
+- ペインの上には、文（IF なら読み下した文）、主張の度合い、木の中に何か所出るか、を出します。</p>
+<p><strong>私が決めたこと</strong><br />
+- 語の木の途中のノードは、ラベルを <code>PHRASE</code> にしました。S 式のシンボルそのままです。<br />
+- 葉のラベルも、矩形の天辺に置きました。</p>
+<p><code>PHRASE</code> の帯が多くて邪魔なら、帯に「その句がまとめている文字列」を出す手もあります。</p>
+
+<p><strong>山田喜三郎</strong>（13:04:41）</p><p>線は文字の後ろに描画<br />
+子矩形の高さは文字列の高さに合わせる</p>
+
+<p><strong>Claude Code</strong>（13:04:59）</p><p>2 点を直して、開き直しました（プロセス 177877）。</p>
+<ul>
+<li><strong>線は文字の後ろに描く</strong>：線を引いたあとで、文字の下に矩形と同じ色の下地を敷き、その上に文字を出します。線は、文字のところで途切れて見えます。</li>
+<li><strong>子の矩形の高さは、文字列の高さに合わせる</strong>：子の矩形は下の端まで伸ばさず、中身の高さで止まります。葉は、文字 1 行分の高さです。描画領域の全体を使うのは、根だけです。</li>
+</ul>
+<p>左でノードをクリックして、見てください。</p>
+
+<p><strong>山田喜三郎</strong>（13:05:41）</p><p>完璧です。あとは見た目の細かい調整だけ。それは後回し。</p>
+
+<h3>仕様が観測結果に対する差分として生成される</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>13:04:41 の二行の指示から、13:04:59 の修正版起動報告までは18秒。山田さんは設計の全体をあらかじめ文章にしたのではなく、画面を見て、その時点で目的に合わない箇所だけを伝えた。仕様と観測の間を非常に短い周期で往復する、帰納的な開発過程である。</p></blockquote>
+<p><strong>Claude Code</strong>（13:05:49）</p><p>ありがとうございます。見た目の細かい調整は後回しにします。</p>
+<p>commit の前に、1 つ決めてほしいことがあります。途中で作った<strong>線でつなぐ木（tree）</strong>と<strong>入れ子の矩形（nest）</strong>の 2 つの見せ方を、どうするかです。</p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/table33.png" alt="table33.png"></p>
+<p>A をおすすめするのは、CLAUDE.md の「共有せざるを得ない間だけ共有せよ」に合うからです。使わない見せ方を「いつか使うかも」で残すと、時間方向の共有になります。消しても、今日の流れは探索ログに残せます。</p>
+<p>A なら、次の順に進めます。<br />
+1. tree と nest を消し、共通の部分を <code>llint_wm_graph.py</code> に移す。<br />
+2. README に、芯の命令（<code>LOAD</code>・<code>SHOW</code>）、explore の使い方、山田さんの木の描き方（1〜4）と木の原則を書く。<br />
+3. 探索ログに、今日の GUI の決定の流れを書く。<br />
+- 線もノードに → 天辺中央に根 → 入れ子の矩形 → 線を後から → エクスプローラー<br />
+4. llint と survival-strategy を commit・push する。</p>
+<p>案 A で、tree と nest を消して共通部分を <code>llint_wm_graph.py</code> に移し、README と探索ログに書いて、llint と survival-strategy の両方を commit・push してよいですか？</p>
+
+<p><strong>山田喜三郎</strong>（13:06:11）</p><p>Aで</p>
+
+<p><strong>Claude Code</strong>（13:06:48）</p><p>README に、芯と GUI の説明を書き足しているところです。直す行の形が予想と少し違っていたので、合わせ直します。</p>
+
+<p><strong>Claude Code</strong>（13:07:21）</p><p>命題のエクスプローラーを、llint に残しました。commit・push も済んでいます。</p>
+<p><strong>llint <code>7ac3cbe</code></strong><br />
+- <code>llint_wm_serve.sh/.py</code>：芯の試作です。<code>LOAD</code> と <code>SHOW</code> の 2 つの命令を受けます。<br />
+- <code>llint_wm_explore.sh/.py</code>：エクスプローラーです。<br />
+- 左のペインに命題の木を出します。<br />
+- 右のペインには、山田さんの木の描き方で中身を描きます。<br />
+- <code>llint_wm_graph.py</code>：上の 2 つに共通する部分です。<code>(GRAPH …)</code> を読み、木を展開します。<br />
+- <code>llint_wm_show.sh &lt;wm_file&gt;</code>：上の 2 つを、パイプでつなぐ手順です。<br />
+- tree と nest の見せ方は消しました。<br />
+- README には次のことを書きました。<br />
+- 9〜11 の道具の説明<br />
+- 山田さんの木の描き方（1〜4）と、木の原則<br />
+- 「見た目の細かい調整は後回し」</p>
+<p><strong>survival-strategy <code>b64a11f</code></strong><br />
+探索ログに、「命題をこの目で見たい」から「完璧」までの流れを書きました。山田さんの言葉をそのまま並べ、捨てた見せ方 2 つも残しています。</p>
+<p>エクスプローラーの窓は、開いたままです（プロセス 178487）。閉じれば終わります。</p>
+<p>次の候補は 2 つです。<br />
+- <strong>書き戻し</strong>：GUI や CLI から命題や関係を足す（<code>ADD</code>・<code>LINK</code> など）。<br />
+- <strong>残りの .wm を S 式に移す</strong>：ヒトの前提（<code>consultation_wait.wm.jsonl</code>）を移します。その前に、署名の書き方を決める必要があります。</p>
+<p>どちらに進むか、あるいは今日はここまでにするか、決めてください。</p>
+
+<h3>採用した実装と、探索の記録を分離する</h3><blockquote><p><strong>解説（ChatGPT）</strong></p><p>途中で作った tree と nest は廃棄され、採用した explore と共通の処理部品は保持された。廃棄された案を試した事実と棄却の理由は探索ログに残った。使わない実装を抱え続けない一方、判断の根拠は消さない。CLAUDE.md がコードの書式だけでなく設計判断の生成に使われたことも、この箇所から読み取れる。</p>
+<p>構成上は、GUI は芯の出力を受け取る末端である。命題の構造を扱う処理と表示を分離し、CLI でも同じ入口を使えるようにする設計思想が、報告されたファイル構成に反映されている。</p></blockquote>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/389/llint-pipeline.png" alt="S式の世界モデルを読み込み、パイプを介してGUIに出力する構成図"></p><p>図3　ログの実装報告から作成した概念図。芯の命令・パイプ・二つの表示を分離する。ソースコードの独立検証は行っていない。</p>
+<p><strong>山田喜三郎</strong>（13:07:59）</p><p>ちょっと休憩します。</p>
+
+<p><strong>Claude Code</strong>（13:08:02）</p><p>どうぞ、ゆっくり休んでください。今日は朝から、トークンの漏れの手当て、記事 387、番組への提案、LLint のエクスプローラーと、ずいぶん進みました。</p>
+<p>途中の作業は残っていません。commit も push も済んでいます。エクスプローラーの窓（プロセス 178487）は開いたままなので、要らなければ閉じてください。</p>
+<p>戻ったら、次のどちらかから始めましょう。<br />
+- <strong>書き戻し</strong>：<code>ADD</code>・<code>LINK</code> など<br />
+- <strong>ヒトの前提の .wm を S 式に移す</strong>：その前に、署名の書き方を決めます。</p>
+
+
+<h2>総括――この記録が何を観測可能にしたか</h2>
+
+<p>このログには、AIの性能だけでなく、AIが存在する環境の中で人間の知的活動がどう変わるかが記録されている。</p>
+<h3>1. 問題解決と問題解決能力の改善が、同じ活動の中に存在する</h3>
+<p>情報漏洩の対応中にメールシステムが改良され、記事投稿の過程で自動化の道具が生まれ、いずれも将来の作業に再利用できる形に保存された。単に一回の作業を速くするだけではなく、次回以降の作業のコストも変えている。</p>
+<h3>2. 人間の判断とAIの実装が短い周期で接続される</h3>
+<p>LLintのGUIでは、実装前に完全な仕様を確定させるのではなく、試作を観測し、初めて明らかになった要求を伝えて作り直している。「正しいけど見づらい」という言葉は、実装の正しさと目的への適合を区別する。</p>
+<h3>3. 完成品だけでなく、棄却した枝に情報がある</h3>
+<p>実際に試して採用しなかった表示方式、AIが誤って推測した事項、検査に失敗した検索条件、前例に従って間違えた編集。これらを省くと、なぜ最終的にその設計に収束したのかが見えなくなる。失敗も含む時系列の記録に一次資料としての価値がある。</p>
+<h3>4. 何がまだ観測されていないか</h3>
+<p>この一日の記録から、AIの一般的な生産性倍率や、LLintによる論理検査の精度を結論づけることはできない。別の利用者・別の開発領域で同じ現象が生じるかも未検証である。また、クリック操作による命題の書き戻し機能は次の候補であって、この時点の完成機能ではない。</p>
+<p>しかし、ヒトの観測と判断、AIによる候補生成・実装・検証、実行可能な知識の保存という協働が、日常の活動の中で反復されていることは、この記録から具体的に読み取れる。</p>
+<p><strong>AIが何を作ったかだけではなく、AIとともに人間がどのように探索したか。</strong>――それが、この約6時間を貫くテーマである。</p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>389</wp:post_id>
+    <wp:post_date>2026-12-13 13:24:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-13 13:24:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>article-389</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>post</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+  </item>
+</channel>
+</rss>

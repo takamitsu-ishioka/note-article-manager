@@ -1,0 +1,4 @@
+platform: note  # note または zenn
+status: draft
+slug: ""         # Zennの場合に記入
+url: ""
