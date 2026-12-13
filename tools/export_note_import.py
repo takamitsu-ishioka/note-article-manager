@@ -372,6 +372,35 @@ def plain_text(fragment: str) -> str:
     return "".join(parser.parts).strip()
 
 
+STRONG_LINK_TAG_RE = re.compile(r"<(/?)(strong|b|a)\b[^>]*>", re.IGNORECASE)
+
+
+def find_strong_wrapped_links(body: str) -> list[str]:
+    """<strong>(<b>)とリンク(<a>)が入れ子になっている箇所の文字列を返す。
+
+    note の WXR インポーターは <strong> に包まれたリンクを落とす(知識ベース KB-000015、
+    2026-12-13 記事 388)。逆の入れ子(<a><strong>…</strong></a>)が落ちるかは未確認だが、
+    同じく止める。
+    """
+    found = []
+    stack: list[tuple[str, int]] = []
+    for m in STRONG_LINK_TAG_RE.finditer(body):
+        closing, name = m.group(1) == "/", m.group(2).lower()
+        kind = "a" if name == "a" else "strong"
+        if not closing:
+            if any(k != kind for k, _ in stack):
+                start = next(pos for k, pos in stack if k != kind)
+                end = body.find("</", m.end())
+                found.append(plain_text(body[start:end if end >= 0 else m.end()]))
+            stack.append((kind, m.start()))
+        else:
+            for i in range(len(stack) - 1, -1, -1):
+                if stack[i][0] == kind:
+                    del stack[i]
+                    break
+    return found
+
+
 def editable_html_parts(path: Path) -> tuple[str, str]:
     source = path.read_text(encoding="utf-8")
     title_match = TITLE_MARKER_RE.search(source)
@@ -382,6 +411,11 @@ def editable_html_parts(path: Path) -> tuple[str, str]:
     body = body_match.group(1).strip()
     if not title or not body:
         raise ValueError("編集HTMLのタイトルまたは本文が空です。")
+    wrapped = find_strong_wrapped_links(body)
+    if wrapped:
+        raise ValueError(
+            "リンクを<strong>で包むと、noteのインポーターがリンクを落とします。"
+            "<strong>を外してください: " + " / ".join(wrapped))
     for _, src in IMAGE_SRC_RE.findall(body):
         if not re.fullmatch(r"https?://[^\s]+", html.unescape(src), re.IGNORECASE):
             raise ValueError(f"本文画像は公開HTTP(S) URLにしてください: {src}")

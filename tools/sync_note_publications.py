@@ -19,7 +19,10 @@ from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 INDEX_RE = re.compile(r"^\d+\. (\d{4}-\d\d-\d\d \d\d:\d\d:\d\d) — \[.*\]\(<(articles/[^>]+/article\.md)>\)$")
-URL_RE = re.compile(r'^url: (?:"([^"]*)"|([^\s]+))$', re.MULTILINE)
+# 値の後ろの「# 公開後に記入」のようなコメントを許す(手順書の見本どおりに作ると付く)。
+COMMENT = r"[ \t]*(?:#.*)?$"
+URL_RE = re.compile(r'^url: (?:"([^"]*)"|([^\s#]+))' + COMMENT, re.MULTILINE)
+STATUS_RE = re.compile(r"^status: (\w+)" + COMMENT, re.MULTILINE)
 TITLE_SUFFIXES = ("―", "—", "-", "（", "(")
 
 
@@ -102,7 +105,7 @@ def main() -> int:
     unresolved = []
     for path in sorted((ROOT / "articles").glob("*/publication.yml")):
         source = path.read_text(encoding="utf-8")
-        if not re.search(r"^platform: note$", source, re.MULTILINE):
+        if not re.search(r"^platform: note" + COMMENT, source, re.MULTILINE):
             continue
         title = path.parent.name.split("_", 1)[1]
         item, method = match_article(title, dates.get(str(path.parent)), public)
@@ -121,11 +124,11 @@ def main() -> int:
         if existing and existing != url:
             unresolved.append((path.parent.name, f"existing URL differs: {existing}"))
             continue
-        if existing == url and re.search(r"^status: published$", source, re.MULTILINE):
+        if existing == url and (STATUS_RE.search(source) or [None, None])[1] == "published":
             continue
         print(f"{method}: {path.parent.name} -> {url}")
         if args.apply:
-            source = re.sub(r"^status: \w+$", "status: published", source, count=1, flags=re.MULTILINE)
+            source = STATUS_RE.sub("status: published", source, count=1)
             source = URL_RE.sub(f'url: "{url}"', source, count=1)
             path.write_text(source, encoding="utf-8")
         updated += 1

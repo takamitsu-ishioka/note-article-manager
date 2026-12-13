@@ -6,7 +6,13 @@ from __future__ import annotations
 import argparse
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+# ImageMagick は currentColor・fill-opacity を解さず、既定のフォントでは日本語が消える。
+# 共有ページの変換と同じ下ごしらえ(色の合成・フォント・2 倍の寸法)を通してから描く。
+from chatgpt_share_convert import normalize_svg  # noqa: E402
 
 
 def convert(article: Path) -> int:
@@ -33,9 +39,11 @@ def convert(article: Path) -> int:
         if svg_path.exists() or png_path.exists():
             raise ValueError(f"既存の図を上書きしません: {svg_path.name} / {png_path.name}")
         svg_path.write_text(svg + "\n", encoding="utf-8", newline="\n")
+        with tempfile.NamedTemporaryFile("w", suffix=".svg", encoding="utf-8", delete=False) as tmp:
+            tmp.write(normalize_svg(svg))
         try:
             subprocess.run(
-                ["convert", "-background", "white", str(svg_path), str(png_path)],
+                ["convert", "-background", "white", tmp.name, str(png_path)],
                 check=True,
                 stdout=subprocess.PIPE,
                 stderr=subprocess.PIPE,
@@ -46,6 +54,8 @@ def convert(article: Path) -> int:
         except subprocess.CalledProcessError as exc:
             png_path.unlink(missing_ok=True)
             raise ValueError(f"{svg_path.name} のPNG変換に失敗しました: {exc.stderr.strip()}") from exc
+        finally:
+            Path(tmp.name).unlink(missing_ok=True)
         result.append(f"TODO: figure{number}.png")
         index = end + 1
     article.write_text("\n".join(result) + "\n", encoding="utf-8", newline="\n")

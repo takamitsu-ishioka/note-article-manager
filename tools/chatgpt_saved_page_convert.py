@@ -9,6 +9,10 @@ written). The same assistant messages appear up to three times; the first
 occurrence of each messageId is kept. An assistant message without Markdown
 is a generated image and becomes "TODO: <saved image file>".
 
+A figure can live only in the message's DIL program ("code" and "constants"),
+not in its fallbackMarkdown. chatgpt_dil_svg.py reads such figures without
+running the program and inserts them as ```svg blocks (2026-12-13, article 388).
+
 As a second, independent reading, the <li data-message-role> elements of the
 rendered HTML are counted per role. If the two readings disagree, nothing is
 written and the exit code is 2.
@@ -19,8 +23,12 @@ import os
 import re
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from chatgpt_dil_svg import add_missing_svgs  # noqa: E402
+
 BASENAME = "chatgpt_saved_page_convert.sh"
-TOKEN_RE = re.compile(r'"(role|messageId|text|fallbackMarkdown)":("(?:[^"\\]|\\.)*")')
+TOKEN_RE = re.compile(r'"(role|messageId|text|fallbackMarkdown|code)":("(?:[^"\\]|\\.)*")|"(constants)":(?=\{)')
+DECODER = json.JSONDecoder()
 IMAGE_EXT = (".png", ".jpg", ".jpeg", ".webp", ".gif")
 
 
@@ -32,9 +40,12 @@ def read_messages(page):
     """Messages from the embedded JSON, in page order, duplicates dropped."""
     raw, cur = [], None
     for m in TOKEN_RE.finditer(page):
-        key = m.group(1)
+        key = m.group(1) or m.group(3)
         try:
-            value = json.loads(m.group(2))
+            if key == "constants":
+                value = DECODER.raw_decode(page, m.end())[0]
+            else:
+                value = json.loads(m.group(2))
         except ValueError:
             continue
         if key == "role":
@@ -53,7 +64,12 @@ def read_messages(page):
         if not mid or mid in seen:
             continue  # the composer (no id) or a repeated message
         seen.add(mid)
-        messages.append({"role": "assistant", "body": msg.get("fallbackMarkdown", "")})
+        body = msg.get("fallbackMarkdown", "")
+        if body and isinstance(msg.get("code"), str) and isinstance(msg.get("constants"), dict):
+            body, warnings = add_missing_svgs(body, msg["code"], msg["constants"])
+            for w in warnings:
+                log("message %s: %s" % (mid[:8], w))
+        messages.append({"role": "assistant", "body": body})
     # A user message whose text equals an earlier one is the repeated copy.
     out, user_seen = [], set()
     for msg in messages:

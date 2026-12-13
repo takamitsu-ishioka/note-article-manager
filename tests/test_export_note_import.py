@@ -107,6 +107,12 @@ class NoteImportExportTest(unittest.TestCase):
         self.assertEqual(title, "編集後の題名")
         self.assertEqual(content.text, "<p>編集後の本文</p>")
 
+    def test_finds_links_nested_with_strong(self):
+        body = ('<p>言う<strong><a href="https://x/1">演繹一辺倒</a></strong>が</p>'
+                '<p><a href="https://x/2"><b>逆</b></a></p>'
+                '<p><strong>太字</strong>と<a href="https://x/3">リンク</a></p>')
+        self.assertEqual(MODULE.find_strong_wrapped_links(body), ["演繹一辺倒", "逆"])
+
     def test_keeps_single_blank_separated_prose_in_one_compact_paragraph(self):
         _, body = MODULE.markdown_to_html(
             "# 題名\n\n一行目。\n\n二行目。\n\n\n別段落。\n",
