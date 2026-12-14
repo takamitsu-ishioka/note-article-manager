@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PLATON - 推論の「動くビュー」</title>
+
+    <style>
+        body { background: #f7f7f5; color: #222; font-family: -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif; line-height: 1.9; margin: 0; }
+        article { box-sizing: border-box; max-width: 760px; margin: 0 auto; padding: 48px 28px 96px; background: #fff; min-height: 100vh; }
+        h1 { font-size: 2rem; line-height: 1.45; margin: 0 0 2.5rem; }
+        h2 { font-size: 1.4rem; line-height: 1.5; margin: 3rem 0 1rem; }
+        p { margin: 0 0 1.4rem; }
+        blockquote { border-left: 4px solid #ddd; color: #555; margin: 1.6rem 0; padding: .2rem 1.2rem; }
+        img { display: block; height: auto; margin: 1.5rem auto; max-width: 100%; }
+        pre { background: #f3f4f6; overflow-x: auto; padding: 1rem; }
+        code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+        hr { border: 0; border-top: 1px solid #ddd; margin: 3rem 0; }
+    </style>
+</head>
+<body>
+
+    <article>
+        <!-- NOTE_TITLE_START -->
+        <h1>PLATON - 推論の「動くビュー」</h1>
+        <!-- NOTE_TITLE_END -->
+
+        <!-- NOTE_BODY_START -->
+        <h1>デモサイトを考えていたら、デモサイトに要るものが一つずつ消えていった</h1>
+        <p>
+            PLATON は、対話のログを文字のまま流し、要所で止めて、フキダシで解説を出す静的な Web ページです。<br>
+            動画も、サーバーも、AI 同士をつなぐ仕組みも使いません。ブラウザで開くだけで動きます。<br>
+            まず、動いているところを見てください。<br>
+            <a href="https://takamitsu-ishioka.github.io/survival-strategy/platon/" target="_blank"><strong>PLATON のデモサイトはこちら</strong></a><br>
+            本稿は、PLATON が生まれた 2026年12月15日の ChatGPT との対話を、PLATON 自身が再生した記録をもとに書いています。山田喜三郎の発言は原文、ChatGPT の発言は編集要約です。<br>
+        </p>
+        <hr>
+        <h2>最初の案は「公開実験場」だった</h2>
+        <p>
+            発端は、自作の知的生産環境 <a href="https://jibundev.starship.jp/" target="_blank">JibunDev（自分デブ）</a>のデモサイトです。<br>
+        </p>
+        <p>
+        <blockquote>
+        自分デブ
+        </blockquote>
+        </p>
+        <p>
+            ところが、名前で検索しても製品が出てきません。<br>
+        </p>
+        <p>
+        <blockquote>
+        「自分デブ」を検索すると、ダイエットの話が出てくる（笑）
+        </blockquote>
+        </p>
+        <p>
+            作る速さに、知られる速さが追いついていない。だからデモサイトが要る。ここまでは素直な話です。<br>
+            ChatGPT の最初の案は、<strong>訪問者が自分の仕事を持ち込んで、その場で JibunDev を動かせる公開実験場</strong>でした。隔離には gVisor を使い、API キーを分け、ネットワーク・CPU・メモリ・時間・料金に上限を置く。真面目に作れば、それだけで一つの製品です。<br>
+        </p>
+        <h2>「ユーザーのマシンじゃないから」</h2>
+        <p>
+            この案を、山田の一言が消しました。<br>
+        </p>
+        <p>
+        <blockquote>
+        実際に役に立つ道具は作れません。なぜならユーザーのマシンじゃないから。
+        <br>
+        私の作業の画面をそのまま垂れ流すとか（笑）
+        <br>
+        いや、何かを作る過程を流し、大事なところでChatGPTが画面を止めて解説するとか。
+        </blockquote>
+        </p>
+        <p>
+            隔離された環境で動かしても、それは訪問者の本当の仕事場ではありません。デモの目的は「動くことを見せる」ことではなく、<strong>この道具で、ヒトと AI がどう仕事を進めるのかを見せる</strong>ことでした。それなら、普段の作業の記録を流せばよい。<br>
+        </p>
+        <p>
+        <blockquote>
+        文字列を流す
+        <br>
+        要所で停める
+        <br>
+        フキダシで解説？
+        </blockquote>
+        </p>
+        <p>
+            <strong>目的を確かめ直したら、隔離実行環境・セッション管理・API の中継・動的な Web サーバーが、まとめて要らなくなりました。</strong><br>
+        </p>
+        <h2>生中継にも、遅延がある</h2>
+        <p>
+            作業ログをそのまま流すなら、機密情報が混ざる心配があります。ここで山田はこう続けました。<br>
+        </p>
+        <p>
+        <blockquote>
+        それなら機密情報のフィルタリングもできる
+        <br>
+        いま、「生中継」と呼ばれている地上波の放送も、実はタイムラグがあって検閲とかできるのでは？
+        </blockquote>
+        </p>
+        <p>
+            録画を流すのですから、公開の前に検査を挟めます。生ログ、公開用のログ、解説、再生画面を分けておけば、<strong>公開の判断をヒトが下してから流す</strong>ことができます。生中継と録画の違いは、公開までの遅延の長さの違いにすぎません。<br>
+        </p>
+        <h2>AI 同士をつなぐ仕組みも要らなかった</h2>
+        <p>
+            ログの要約と解説とページ作りは ChatGPT、ファイルの展開と公開は Claude Code が受け持つ。では、二つの AI をどうつなぐか。<br>
+        </p>
+        <p>
+        <blockquote>
+        どうもこうもない。
+        <br>
+        私の手作業（笑）
+        </blockquote>
+        </p>
+        <p>
+            ヒトがファイルを渡せば済みます。手作業が本当に問題になってから、自動化を考えればよい。<br>
+        </p>
+        <h2>30 歳より前から、要求を疑っていた</h2>
+        <p>
+            この流れの途中で、山田は昔の話を思い出しました。<br>
+        </p>
+        <p>
+        <blockquote>
+        昔、所属していた翻訳会社が作業効率化のために形態素解析システムを作ろうとして開発会社を呼んで会議をした。その席で
+        <br>
+        ワイ「その目的なら文字種の境目で分割するだけでいいのでは？」
+        <br>
+        一同「………」
+        <br>
+        その話は消えた（笑）
+        </blockquote>
+        </p>
+        <p>
+            デモサイトで起きたことと同じ構造です。<strong>要求をそのまま仕様にせず、要求の背後にある目的を辿ると、作るはずだったものが消える。</strong><br>
+            消えた仕事は、成果として目に見えにくいものです。だからこそ、結論だけでなく、<strong>前提を疑った過程と、捨てた案を見せる道具</strong>が要ります。<br>
+        </p>
+        <hr>
+        <h2>PLATON = 推論の「動くビュー」</h2>
+        <p>
+        <blockquote>
+        このシステムを「PLATON」と呼びましょう。
+        </blockquote>
+        </p>
+        <p>
+            対話篇を書いたプラトンを思わせる名前です。そして、定義はこうなりました。<br>
+        </p>
+        <p>
+        <blockquote>
+        PLATON=推論の「動くビュー」
+        <br>
+        llintのビューのひとつ
+        </blockquote>
+        </p>
+        <p>
+            LLint は、自然言語の命題と、その論理構造を扱う道具です（開発中）。命題や、それらの間の関係を記録する「モデル」があり、その見せ方の一つが PLATON です。モデルは記録であり、PLATON はそれを時間の流れに沿って広げたものです。<br>
+            PLATON は情報を伝える道具ではありません。教育や販促は用途であって、定義ではない。<strong>採用した案だけでなく、捨てた案、前提が覆った瞬間、引き返した道まで観測できるようにする</strong>のが PLATON の仕事です。<br>
+            さらにもう一歩進みました。<br>
+        </p>
+        <p>
+        <blockquote>
+        これは言わば「動くnote」（笑）
+        <br>
+        note=スタティックPLATON
+        </blockquote>
+        </p>
+        <p>
+            同じ推論の記録から、静的に読む note も、時間に沿って再生する PLATON も、命題の関係を描いたグラフも作れます。<strong>文書と番組を別々に作る必要はありません。</strong><br>
+            見せ方は閲覧者が選びます。<br>
+        </p>
+        <ul>
+        <li>オート：最後まで流れる</li>
+        <li>セミオート：解説の箇所で止まる</li>
+        <li>手動：一発言ずつ進める</li>
+        <li>速度、解説の表示・非表示、シーク</li>
+        </ul>
+        <p>
+            なお、文字を読むのが苦手な人は、優秀な人の中にも意外なほど多くいます。文章に時間の流れと注意の誘導を加えて、読む人が自分の速さで理解できるようにする――これは以前に書いた記事「図解の次は『動解』だ！」で考えた方式を、実際に使える形にしたものでもあります。<br>
+        </p>
+        <hr>
+        <h2>一度の成功と、繰り返しの成功</h2>
+        <p>
+            最初の試作を、山田は自分で再生してみました。<br>
+        </p>
+        <p>
+        <blockquote>
+        見事なり！これ、手作りしたら何日かかるかな？
+        </blockquote>
+        </p>
+        <p>
+            ここで問題が変わります。<br>
+        </p>
+        <p>
+        <blockquote>
+        問題はPLATONの再現性です。別のセッションで「この対話をPLATON化して」と言ったら、この品質のものが作れますか？
+        </blockquote>
+        </p>
+        <p>
+            一度うまくいくことと、何度でもうまくいくことは別物です。そこで責務を分けました。<br>
+        </p>
+        <ul>
+        <li><strong>AI がやること</strong>：要約、転換点の選択、解説。ここは推論でしかできない</li>
+        <li><strong>固定した部品がやること</strong>：再生エンジン、見た目、HTML と ZIP の組み立て、データの形式検査</li>
+        </ul>
+        <p>
+            固定した部品は、ChatGPT のスキルとして登録しました。こうしておけば、どのセッションから呼んでも同じエンジンが使われます。<br>
+            実際、これまでに作られた PLATON 3 本の再生エンジン（<code>replay.js</code>）と見た目（<code>style.css</code>）は、<strong>バイト単位で同一でした</strong>。これは ChatGPT の自己申告ではなく、Claude Code が手元で 3 本を比べて確かめた結果です。揺らぐのは、AI が書く要約と解説だけです。<br>
+        </p>
+        <hr>
+        <h2>もう一つの例：「企画を持って行くな。目的を持って行け💢」</h2>
+        <p>
+            PLATON は、もう一本の対話も再生しています。こちらは「バイタルを測る腕時計型デバイスってありますか？」という素朴な質問から始まります。<br>
+            <br>
+            <a href="https://takamitsu-ishioka.github.io/survival-strategy/platon/purpose_before_plan/" target="_blank">「企画を持って行くな。目的を持って行け💢」</a><br>
+            <br>
+            この対話では、AI が先回りして手段を提案し、山田が目的に引き戻す場面が 3 回あります。<br>
+        </p>
+        <p>
+            AI：「医師が Viewer を作るなら、センサーのドライバーは専門家が先に用意しておく」<br>
+            山田：「デバイスのプログラムも含めて全部丸投げでは無理ですか？」
+        </p>
+        <p>
+            AI：「営業担当者との交渉が要らない広告媒体を優先しよう」<br>
+            山田：「いや、旧世界とのインタフェース（面談）からは逃げられない。」
+        </p>
+        <p>
+            AI：「出版社に持ち込む取材企画を固めておこう」<br>
+            山田：「企画を固めず『これ売りたいんです』と言うのがいいのでは？」
+        </p>            
+        <p>
+            結論だけを読めば「出版社に相談に行く」の一行です。しかし PLATON で再生すると、<strong>どの前提がどこで外れたのか</strong>が見えます。PLATON が見せたいのは、この部分です。<br>
+        </p>
+        <hr>
+        <h2>まだ決まっていないこと</h2>
+        <ul>
+        <li>正式なライセンスと、クレジットの表示条件（無償配布・山田喜三郎のクレジット、という方針までは決めた）</li>
+        <li>LLint の記録から PLATON を作るための、正式なデータの受け渡し形式</li>
+        <li>「推論の公開サイト」――note が思考の成果を公開する場所なら、思考の過程を公開する場所。まず山田自身の推論を公開し、投稿や SNS の機能は需要を観測してから考える</li>
+        </ul>
+        <p>
+            PLATON は、デモサイトの部品として、いま GitHub Pages で動いています。<br>
+            https://takamitsu-ishioka.github.io/survival-strategy/platon/<br>
+        </p>
+        <!-- NOTE_BODY_END -->
+    </article>
+</body>
+</html>

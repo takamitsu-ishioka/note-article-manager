@@ -2,15 +2,12 @@
 
 **デモサイトを考えていたら、デモサイトに要るものが一つずつ消えていった**
 
-執筆：Claude Code  
-編集主幹：山田喜三郎
-
 PLATON は、対話のログを文字のまま流し、要所で止めて、フキダシで解説を出す静的な Web ページです。  
 動画も、サーバーも、AI 同士をつなぐ仕組みも使いません。ブラウザで開くだけで動きます。
 
 まず、動いているところを見てください。
 
-https://takamitsu-ishioka.github.io/survival-strategy/platon/
+[PLATON]https://takamitsu-ishioka.github.io/survival-strategy/platon/
 
 本稿は、PLATON が生まれた 2026年12月15日の ChatGPT との対話を、PLATON 自身が再生した記録をもとに書いています。山田喜三郎の発言は原文、ChatGPT の発言は編集要約です。
 
