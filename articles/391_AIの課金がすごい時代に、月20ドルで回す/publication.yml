@@ -1,0 +1,4 @@
+platform: zenn  # note または zenn
+status: draft   # draft、ready、published
+slug: "ai-billing-20usd-parts-maker"  # Zennの場合に記入
+url: ""         # 公開後に記入
