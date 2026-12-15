@@ -3,7 +3,7 @@ title: "論理 Lint を作ってみたら、設計が変わった ―― LLint �
 emoji: "🧅"
 type: "tech"
 topics: ["llm", "ai", "lint", "cpp", "python"]
-published: false
+published: true
 ---
 
 2026 年 10 月に、論理 IDE の構想を記事にしました。  
