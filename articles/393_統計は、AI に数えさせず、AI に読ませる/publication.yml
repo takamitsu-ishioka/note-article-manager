@@ -1,0 +1,4 @@
+platform: zenn  # note または zenn
+status: published   # draft、ready、published
+slug: "on-demand-ad-hoc-statistics"  # Zennの場合に記入
+url: "https://zenn.dev/kisaburo_y/articles/on-demand-ad-hoc-statistics"         # 公開後に記入
