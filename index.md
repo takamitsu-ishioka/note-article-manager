@@ -391,3 +391,4 @@ note のエクスポートから tools/note_export_import.sh で生成。手で�
 388. 2026-12-13 18:30:02 — [AIの使い分けは、性能ではなく認識論で💢——実況中継・山田喜三郎の知的総合格闘技（第五部）](<articles/388_AIの使い分けは、性能ではなく認識論で💢——実況中継・山田喜三郎の知的総合格闘技（第五部）/article.md>)
 389. 2026-12-13 13:24:00 — [AIと暮らすプログラマーの6時間](<articles/389_AIと暮らすプログラマーの6時間/article.md>)
 395. 2026-12-21 06:47:00 — [自己増殖する思想](<articles/395_自己増殖する思想/article.md>)
+396. 2026-12-21 08:01:37 — [Self-Replicating Ideas](<articles/396_Self-Replicating Ideas/article.md>)
