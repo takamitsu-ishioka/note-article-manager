@@ -1,0 +1,4 @@
+platform: note  # note または zenn
+status: published   # draft、ready、published
+slug: ""         # Zennの場合に記入
+url: "https://note.com/kisaburo_y/n/nf6804d946cc7"
