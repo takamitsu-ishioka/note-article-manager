@@ -11,7 +11,7 @@ fallbackMarkdown だけを読むと、図が黙って消える。
   呼び出しを 1 つずつ切り出し、式の小さな部分集合だけを、この部品の中で評価する。
   対応するのは、数・文字列・テンプレート文字列・配列・オブジェクト・`__dilConstants[..]`・
   `__dil.jsx(...)`・`__dil.Fragment`・`__dilSafe(() => (...), ...)`・`(x) => 式`・
-  `.map(...)`・`a.b`・`+ - * /`。それ以外が出たら Unsupported を投げ、呼び出し側が
+  `.map(...)`(要素と番号を渡す)・`a.b`・`+ - * / %`・`Math.floor`。それ以外が出たら Unsupported を投げ、呼び出し側が
   TODO 行にする(推測で描き直さない)。
 - 座標・文字列・色は、プログラムに書かれた値をそのまま写す。
 """
@@ -19,6 +19,7 @@ fallbackMarkdown だけを読むと、図が黙って消える。
 from __future__ import annotations
 
 import json
+import math
 import re
 
 # JSX のプロパティ名のうち、SVG でもキャメルケースのまま使う名前
@@ -40,7 +41,7 @@ TOKEN_RE = re.compile(r"""\s*(?:
   | (?P<str>"(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*')
   | (?P<tpl>`(?:[^`\\]|\\.)*`)
   | (?P<id>[A-Za-z_$][\w$]*)
-  | (?P<op>=>|[-+*/\[\](){},.:])
+  | (?P<op>=>|[-+*/%\[\](){},.:])
 )""", re.X)
 
 
@@ -118,10 +119,10 @@ class Parser:
 
     def term(self):
         v = self.unary()
-        while self.peek() in ("*", "/"):
+        while self.peek() in ("*", "/", "%"):
             op = self.take()[1]
             r = self.unary()
-            v = v * r if op == "*" else v / r
+            v = v * r if op == "*" else v / r if op == "/" else math.fmod(v, r)
         return v
 
     def unary(self):
@@ -156,7 +157,7 @@ class Parser:
                     v = v[name]
                 elif isinstance(v, list) and name == "map":
                     lst = v
-                    v = lambda f, lst=lst: [f(x) for x in lst]
+                    v = lambda f, lst=lst: [f(x, i) for i, x in enumerate(lst)]
                 else:
                     raise Unsupported(f"未対応のプロパティ .{name}")
             else:
@@ -332,6 +333,7 @@ def dil_svgs(code: str, constants: dict) -> list[str]:
             "Fragment": FRAGMENT,
         },
         "__dilSafe": lambda f, fallback=None: f(),
+        "Math": {"floor": lambda x: int(math.floor(x))},
     }
     out = []
     for m in re.finditer(r'__dil\.jsx\("svg"', code):

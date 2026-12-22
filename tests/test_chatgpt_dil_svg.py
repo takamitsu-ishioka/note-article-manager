@@ -51,3 +51,15 @@ class DilSvgTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class GridLayoutTest(unittest.TestCase):
+    # 記事 398 の図と同じ形: map の番号 i と、% ・ Math.floor で格子に並べる
+    def test_index_modulo_floor(self):
+        code = ('__dil.jsx("svg",{"viewBox":"0 0 10 10"},'
+                '(["a","b","c","d"]).map((t,i)=>__dil.jsx("text",'
+                '{"x":4+(i%3)*10,"y":8+Math.floor(i/3)*5},t)))')
+        svg = MODULE.dil_svgs(code, {})[0]
+        self.assertIn('<text x="4" y="8">a</text>', svg)
+        self.assertIn('<text x="24" y="8">c</text>', svg)
+        self.assertIn('<text x="4" y="13">d</text>', svg)
