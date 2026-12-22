@@ -392,3 +392,4 @@ note のエクスポートから tools/note_export_import.sh で生成。手で�
 389. 2026-12-13 13:24:00 — [AIと暮らすプログラマーの6時間](<articles/389_AIと暮らすプログラマーの6時間/article.md>)
 395. 2026-12-21 06:47:00 — [自己増殖する思想](<articles/395_自己増殖する思想/article.md>)
 396. 2026-12-21 08:01:37 — [Self-Replicating Ideas](<articles/396_Self-Replicating Ideas/article.md>)
+397. 2026-12-22 11:16:10 — [かかりつけ医に見せるバイタルモニターを、朝の 2 時間で作るまで](<articles/397_かかりつけ医に見せるバイタルモニターを、朝の 2 時間で作るまで/article.md>)

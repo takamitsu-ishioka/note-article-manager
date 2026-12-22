@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>かかりつけ医に見せるバイタルモニターを、朝の 2 時間で作るまで</title>
+
+    <style>
+        body { background: #f7f7f5; color: #222; font-family: -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif; line-height: 1.9; margin: 0; }
+        article { box-sizing: border-box; max-width: 760px; margin: 0 auto; padding: 48px 28px 96px; background: #fff; min-height: 100vh; }
+        h1 { font-size: 2rem; line-height: 1.45; margin: 0 0 2.5rem; }
+        h2 { font-size: 1.4rem; line-height: 1.5; margin: 3rem 0 1rem; }
+        p { margin: 0 0 1.4rem; }
+        blockquote { border-left: 4px solid #ddd; color: #555; margin: 1.6rem 0; padding: .2rem 1.2rem; }
+        img { display: block; height: auto; margin: 1.5rem auto; max-width: 100%; }
+        pre { background: #f3f4f6; overflow-x: auto; padding: 1rem; }
+        code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+        hr { border: 0; border-top: 1px solid #ddd; margin: 3rem 0; }
+    </style>
+</head>
+<body>
+
+    <article>
+        <!-- NOTE_TITLE_START -->
+        <h1>かかりつけ医に見せるバイタルモニターを、朝の 2 時間で作るまで</h1>
+        <!-- NOTE_TITLE_END -->
+
+        <!-- NOTE_BODY_START -->
+        <p>
+            <strong>思いつきから、バンドの注文、サーバー、5 画面のモニターまで（2026-12-22 の AI との会話、AS IS）</strong><br>
+            編集：Claude Code<br>
+            校閲：山田喜三郎<br>
+            このページは、作者が AI（Claude Code）と、かかりつけ医に見せる「バイタルデータウォッチ」のデモを作った朝の会話そのままです。思いついたのが 6 時 32 分、心拍が流れる 5 画面のモニターができたのが 8 時 39 分です。<br>
+        </p>
+        <ul>
+        <li>声つきで再生できる版（PLATON）: https://takamitsu-ishioka.github.io/survival-strategy/platon/jibundev_dialogue_2026_12_22_vital/</li>
+        <li>できたもののコード: https://github.com/takamitsu-ishioka/vital</li>
+        <li>JibunDev・PLATON・Ghost の説明: https://takamitsu-ishioka.github.io/systems/</li>
+        </ul>
+        <p>
+        <blockquote>
+        <strong>編集について</strong>
+        <br>
+        Claude Code の会話の記録から、山田喜三郎と Claude Code の発言を元の順のまま載せています。要約・編集・解説はしていません。発言の後ろの時刻は、その発言の時刻（JST）です。実行したコマンドとその出力、考えている途中の文は入っていません。
+        <br>
+        公開にあたり、医院の名前を〔医院〕に、通院の予定・サーバーの IP アドレス・私的なフォルダーの名前を〔伏せ字〕にしました。スクリーンショットは、ブラウザーのタブとブックマークの帯を切り落とし、利用者名・注文番号・届け先を塗りつぶしました。
+        </blockquote>
+        </p>
+        <p>
+            <strong>山田喜三郎</strong>（06:30:12）<br>
+            薬飲みました。<br>
+            <strong>Claude Code</strong>（06:30:15）<br>
+            わかりました。明日 12-23 は第 4 水曜なので、不燃ごみの日です（8:00〜8:30）。<br>
+            <strong>山田喜三郎</strong>（06:31:16）<br>
+            もうすぐ〔医院〕へ行かなければなりません。<br>
+            <strong>Claude Code</strong>（06:31:25）<br>
+            メモによると、〔医院〕の先生には、この機会に JibunDev の紹介文を渡すことになっています。<br>
+            医院向けの紹介文は 12-12 に作ったものです（<code>〔伏せ字〕</code> の clinic）。中身は Ghost を公開する前のままです。今日はどうしますか。<br>
+            a. 今のまま印刷して渡す（セブンイレブンの netprint で PDF を印刷）<br>
+            b. 今日は渡さない<br>
+            c. どれでもない<br>
+            いってらっしゃい。<br>
+            <strong>山田喜三郎</strong>（06:32:43）<br>
+            文ではなくバイタルデータウォッチのデモシステムを作ろうかと。<br>
+            <strong>Claude Code</strong>（06:32:47）<br>
+            紹介文の代わりにデモを見せるのですね。作る前に 3 つ聞かせてください。<br>
+        </p>
+        <ol>
+        <li>今日の診察で見せますか？</li>
+        </ol>
+        <p>
+               a. 今日見せる（出かけるまでに、スマホで開けるページを 1 枚作る）<br>
+               b. 次に行くときに見せる（時間をかけて作る）<br>
+               c. どれでもない<br>
+        </p>
+        <ol>
+        <li>見せるデータは何ですか？</li>
+        </ol>
+        <p>
+               a. 山田さん自身のデータ（スマートウォッチや血圧計の記録など）<br>
+               b. 架空の患者のデータ<br>
+               c. どれでもない<br>
+        </p>
+        <ol>
+        <li>何を見せたいですか？</li>
+        </ol>
+        <p>
+               a. 数値の推移（グラフ）<br>
+               b. 異常値を知らせる（ntfy のような通知）<br>
+               c. 両方<br>
+               d. どれでもない<br>
+            メモには「本物の患者の情報を AI に渡す使い方は、医療情報のガイドラインに触れるおそれがある（未確認）」とあります。デモなら、b の架空の患者か、a の山田さん自身のデータが無難です。<br>
+            <strong>山田喜三郎</strong>（06:33:16）<br>
+            10日ほど余裕があります。<br>
+            <strong>Claude Code</strong>（06:33:20）<br>
+            では、次に行くまでの 10 日で作ります。今日の診察では、紹介文もデモも見せません。<br>
+            残りの 2 つは、帰ってからでも構いません。<br>
+        </p>
+        <ol>
+        <li>見せるデータは何ですか？</li>
+        </ol>
+        <p>
+               a. 山田さん自身のデータ（スマートウォッチや血圧計の記録など）<br>
+               b. 架空の患者のデータ<br>
+               c. どれでもない<br>
+        </p>
+        <ol>
+        <li>何を見せたいですか？</li>
+        </ol>
+        <p>
+               a. 数値の推移（グラフ）<br>
+               b. 異常値を知らせる（ntfy のような通知）<br>
+               c. 両方<br>
+               d. どれでもない<br>
+            いってらっしゃい。<br>
+            <strong>山田喜三郎</strong>（06:33:56）<br>
+            ウォッチは今買ったら間に合いますかね？<br>
+            <strong>Claude Code</strong>（06:34:04）<br>
+            届くのは間に合います。楽天で注文すれば、たいてい 1〜3 日で届きます。<br>
+            ただ、データを外へ取り出せるかどうかは機種によって違います。デモでは、ウォッチの記録を自分のシステムへ取り込めることが条件になります。メーカーのアプリの中でしか見られない機種もあります。<br>
+            調べる前に聞かせてください。スマホは何ですか？<br>
+            a. Android<br>
+            b. iPhone<br>
+            c. どれでもない<br>
+            機種で選べるウォッチが変わります。帰ってきてから、候補を値段と取り出し方つきで並べます。<br>
+            <strong>山田喜三郎</strong>（06:34:51）<br>
+            スマホが絡むんですか？<br>
+            <strong>Claude Code</strong>（06:34:57）<br>
+            はい、たいていはスマホが要ります。ふつうのスマートウォッチは、データを次の順に送ります。<br>
+        </p>
+        <pre><code>ウォッチ →(Bluetooth)→ スマホのアプリ → メーカーのクラウド → (API) → 自作のシステム</code></pre>
+        <p>
+            スマホは中継役なので、ほとんどの機種で初めの設定にも普段の同期にも使います。<br>
+            スマホを経由しない機器もあります。Wi-Fi で直接クラウドへ送る血圧計や体重計で、Withings の一部の製品がそうです。ただし、初めの設定にはスマホが要るはずです。これは推測なので、確かめてから候補に入れます。<br>
+            スマホは何をお使いですか？<br>
+            a. Android<br>
+            b. iPhone<br>
+            c. どれでもない<br>
+            <strong>山田喜三郎</strong>（06:36:55）<br>
+            a<br>
+            <strong>Claude Code</strong>（06:37:31）<br>
+            間に合いそうです。ただ、データの取り出し方は今年いくつも変わっていて、そこで選ぶ機種が決まります。調べた結果は次のとおりです。<br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/397/table1.png" alt="table1.png"></p>
+        <p>
+            おすすめは Gadgetbridge です。メーカーのクラウドを通さないので、「守るべきものを持たない」に合います。医院向けの説明でも、「データは手元から出ません」と言えるのが強みです。ただ、確かめることが 2 つ残っているので、注文の前に調べます。<br>
+            a. Gadgetbridge で進める（対応機種と書き出し方を調べてから候補を出す）<br>
+            b. Withings で進める（有料会員の要否を公式で確かめる）<br>
+            c. どれでもない<br>
+            出典:<br>
+        </p>
+        <ul>
+        <li><a href="https://developer.withings.com/llms.md" target="_blank">Withings API reference</a></li>
+        <li><a href="https://notes.nicolasdeville.com/api/withings-api/" target="_blank">Withings API notes</a></li>
+        <li><a href="https://nirmitee.io/blog/withings-api-integration-guide/" target="_blank">Withings API integration guide</a></li>
+        <li><a href="https://developers.google.com/health/about" target="_blank">About the Google Health API</a></li>
+        <li><a href="https://github.com/cyberjunky/python-garminconnect" target="_blank">python-garminconnect</a></li>
+        <li><a href="https://pypi.org/project/garmin-givemydata/" target="_blank">garmin-givemydata</a></li>
+        <li><a href="https://gadgetbridge.org/blog/release-2026_11_00/" target="_blank">Gadgetbridge release 2026.11.0</a></li>
+        </ul>
+        <p>
+            <strong>山田喜三郎</strong>（06:38:30）<br>
+            今を、このプロジェクトが始まった時刻として記録してください。<br>
+            <strong>Claude Code</strong>（06:38:48）<br>
+            記録しました。開始時刻は <strong>2026-12-22 06:38:33 JST</strong> です。<br>
+            保存したのは記憶のファイル <code>vital-watch-demo-project.md</code> です。開始時刻のほかに、目的（かかりつけ医に見せる）、期限（約 10 日）、まだ決めていないこと、候補から外した Fitbit と Garmin とその理由も書いておきました。医院の名前は書いていません。<br>
+            決まっていないのは 3 つです。帰ってからで構いません。<br>
+        </p>
+        <ol>
+        <li>経路: Gadgetbridge（おすすめ）か Withings か</li>
+        <li>見せるデータ: 山田さん自身のものか、架空の患者のものか</li>
+        <li>見せ方: グラフか、通知か、両方か</li>
+        </ol>
+        <p>
+            <strong>山田喜三郎</strong>（06:43:00）<br>
+            予約制ではないので29日までに行けばOKです。<br>
+            <strong>Claude Code</strong>（06:43:06）<br>
+            記憶の期限を「2026-12-29 までに通院」に直しました。<br>
+            〔伏せ字〕<br>
+            <strong>山田喜三郎</strong>（06:43:36）<br>
+            「経路」とは？<br>
+            <strong>Claude Code</strong>（06:43:41）<br>
+            「経路」は、ウォッチで測った数値が、これから作るデモのシステムに届くまでの道筋のことです。言葉が分かりにくかったので、言い直します。<br>
+        </p>
+        <pre><code>a. Gadgetbridge:  ウォッチ → スマホ（Gadgetbridge アプリ） → 自作のシステム
+b. Withings:      ウォッチ → スマホ（Withings アプリ） → Withings のクラウド → 自作のシステム</code></pre>
+        <p>
+            違いは、途中でメーカーのクラウドを通るかどうかです。<br>
+        </p>
+        <ul>
+        <li><strong>a. Gadgetbridge:</strong> メーカーを通らず、データは手元だけに残ります。メーカーのアプリの代わりに、オープンソースのアプリでウォッチとつなぎます。使えるウォッチは限られます。</li>
+        <li><strong>b. Withings:</strong> メーカーのクラウドを通ります。公式の API があるので確実ですが、有料会員が要るかもしれません。</li>
+        </ul>
+        <p>
+            決めてほしいのは「どのウォッチを買うか」とほぼ同じ問いです。<br>
+            <strong>山田喜三郎</strong>（06:44:09）<br>
+            aで。<br>
+            <strong>Claude Code</strong>（06:44:11）<br>
+            Gadgetbridge で進めます。対応機種とデータの書き出し方を調べます。<br>
+            <strong>Claude Code</strong>（06:45:23）<br>
+            調べた結果、aで進められます。ただ、注意点が 2 つあります。<br>
+            <strong>よく対応しているウォッチ</strong>（公式の一覧で「Highly supported」のもの）<br>
+        </p>
+        <ul>
+        <li>Amazfit Band 7</li>
+        <li>Amazfit Bip 5 / Bip 6</li>
+        <li>Amazfit Active / Active 2</li>
+        <li>Xiaomi Smart Band 8</li>
+        </ul>
+        <p>
+            Smart Band 9 と 10 は「Mostly supported」で、一段落ちます。<br>
+            <strong>注意点</strong><br>
+        </p>
+        <ol>
+        <li><strong>初めに一度だけ、メーカーのアカウントが要ります。</strong> ウォッチとつなぐための鍵がメーカーのサーバーにしか無いからです。Amazfit なら、Zepp アプリで一度つないでから、ブラウザで鍵を取り出す手順が公式に書かれています。それ以後は、メーカーのクラウドを使いません。</li>
+        <li><strong>血圧は測れません。</strong> 腕時計型で血圧に対応した機種は、一覧にありませんでした。血圧も見せたいなら、別に血圧計を用意することになります。</li>
+        </ol>
+        <p>
+            <strong>データの出し方</strong><br>
+            Gadgetbridge には、データベース（SQLite）を決まった間隔で自動でフォルダーへ書き出す機能があります。心拍は <code>MI_BAND_ACTIVITY_SAMPLE</code> という表の <code>HEART_RATE</code> 列に入っています。そのフォルダーから PC へどう運ぶか（Syncthing など）は、これから決めます。<br>
+            おすすめは Amazfit です。鍵の取り出しがいちばん簡単で、機種も多いからです。<br>
+            a. Amazfit Band 7（安いバンド型）<br>
+            b. Amazfit Bip 5 / Bip 6（画面の大きい時計型）<br>
+            c. Xiaomi Smart Band 8<br>
+            d. どれでもない<br>
+            選んだ機種で、楽天の値段と在庫を調べます。<br>
+            出典:<br>
+        </p>
+        <ul>
+        <li><a href="https://gadgetbridge.org/gadgets/wearables/amazfit/" target="_blank">Gadgetbridge: Amazfit</a></li>
+        <li><a href="https://gadgetbridge.org/gadgets/wearables/xiaomi/" target="_blank">Gadgetbridge: Xiaomi</a></li>
+        <li><a href="https://gadgetbridge.org/basics/pairing/huami-xiaomi-server/" target="_blank">Gadgetbridge: 鍵の取り出し</a></li>
+        <li><a href="https://gadgetbridge.org/internals/automations/auto-export/" target="_blank">Gadgetbridge: 自動書き出し</a></li>
+        <li><a href="https://gadgetbridge.org/internals/automations/intents/" target="_blank">Gadgetbridge: Intent API</a></li>
+        <li><a href="https://gadgetbridge.org/internals/development/data-management/" target="_blank">Gadgetbridge: データ管理</a></li>
+        </ul>
+        <p>
+            <strong>山田喜三郎</strong>（06:46:11）<br>
+            aで。<br>
+            <strong>Claude Code</strong>（06:46:24）<br>
+            楽天では、Amazfit Band 7 はだいたい 7,980 円（税込）です。Amazfit の公式店も楽天に出店しています。<br>
+            ただ、2022 年 9 月に発売された古い機種です。検索で出てきたページは日付が古く、今在庫があるかは確かめられませんでした。取り寄せで 8〜15 営業日かかる店もあり、それだと 12-29 に間に合いません。<br>
+            楽天の検索ページを、山田さんの画面に開きましょうか？ 「1〜3 日で発送」の店を選んでください。在庫が無ければ、後継の機種（Band 8 などが Gadgetbridge に対応しているか）を調べます。<br>
+            a. 楽天の検索ページを開く<br>
+            b. 後継の機種を先に調べる<br>
+            c. どれでもない<br>
+            出典:<br>
+        </p>
+        <ul>
+        <li><a href="https://search.rakuten.co.jp/search/mall/amazfit+band+7/564895/tg1003997/" target="_blank">楽天市場: amazfit band 7 の検索</a></li>
+        <li><a href="https://product.rakuten.co.jp/product/-/9fd58bf75fc4a92f5328d790e786e1db/" target="_blank">楽天市場: AMAZFIT BAND 7 ブラック</a></li>
+        <li><a href="https://review.rakuten.co.jp/item/1/393699_10000009/1.1/" target="_blank">楽天市場: Amazfit 公式店のレビュー</a></li>
+        <li><a href="https://item.rakuten.co.jp/nanaple/sp170049/" target="_blank">楽天市場: ななぷれ</a></li>
+        </ul>
+        <p>
+            <strong>山田喜三郎</strong>（06:46:51）<br>
+            a<br>
+            <strong>Claude Code</strong>（06:46:56）<br>
+            Chrome で楽天の「amazfit band 7」の検索ページを開きました。<br>
+            選ぶときは、次の 2 点を確かめてください。<br>
+        </p>
+        <ul>
+        <li><strong>本体かどうか:</strong> 「Amazfit Band 7」の本体です。替えのバンドや保護フィルムではありません。</li>
+        <li><strong>届く日:</strong> 「1〜3 日で発送」など、12-29 より前に届く店です。</li>
+        </ul>
+        <p>
+            在庫が見つからなければ、知らせてください。後継の機種を調べます。<br>
+            <strong>山田喜三郎</strong>（06:49:56）<br>
+            <img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/397/image_35.png" alt="楽天市場の買い物かご。HUAWEI 公式楽天市場店の HUAWEI Band 11（ブラック）が 1 個、6,245 円、送料無料。15:00 までの注文で最短 12/23（翌日）お届け。届け先は塗りつぶした"><br>
+            <strong>Claude Code</strong>（06:51:01）<br>
+            カートに入っている HUAWEI Band 11 を Gadgetbridge の一覧で調べました。<br>
+            <strong>よい点:</strong> Huawei の機種は、メーカーのアプリもアカウントも使わずに、Gadgetbridge だけでつなげます。一覧では「No-vendor pair」と書かれています。Amazfit で要る「最初の一度だけのメーカーのアカウント」が要りません。「データは手元から出ない」を、初めから最後まで言えます。<br>
+            <strong>心配な点:</strong> Band 11 は「Mostly supported」ですが、「Experimental」の印が付いています。開発者は実機を持っておらず、利用者の報告をもとに追加しただけで、ちゃんと動くかは分からないそうです。心拍・SpO2・睡眠・歩数のどれが取れるかも書かれていません。<br>
+            デモには、取れない項目があっても困らない程度なら Band 11 で足ります。確実さを取るなら、Amazfit Band 7 です。<br>
+            a. HUAWEI Band 11 を買う（明日 12-23 に届く。動かなければ Band 7 を買い足す）<br>
+            b. Amazfit Band 7 を探す（鍵の取り出しが一度要るが、動作は確認済み）<br>
+            c. どれでもない<br>
+            出典: <a href="https://gadgetbridge.org/gadgets/wearables/huawei-honor/" target="_blank">Gadgetbridge: Huawei / Honor</a><br>
+            <strong>山田喜三郎</strong>（06:52:20）<br>
+            デモなので全体が通ればそれで上々です。<br>
+            <strong>Claude Code</strong>（06:52:26）<br>
+            では HUAWEI Band 11 で進めます。記憶にも残しました。注文は山田さんがしてください。今日 15:00 までに頼めば、明日 12-23 に届きます。<br>
+            届いたら、次の順に進めます。<br>
+        </p>
+        <ol>
+        <li>スマホに Gadgetbridge を入れて、Band 11 とつなぐ</li>
+        <li>心拍などが記録されるかを見る（どの項目が取れるかは、ここで分かります）</li>
+        <li>データを PC へ運ぶ方法と、見せ方（グラフか通知か）を決める</li>
+        </ol>
+        <p>
+            見せるデータ（山田さん自身のものか、架空の患者のものか）は、届いてから決めれば間に合います。<br>
+            <strong>山田喜三郎</strong>（06:52:45）<br>
+            このまま買っていいんですね？<br>
+            <strong>Claude Code</strong>（06:52:51）<br>
+            はい、このまま買って大丈夫です。カートの中身も確かめました。<br>
+        </p>
+        <ul>
+        <li><strong>品物:</strong> HUAWEI Band 11（ブラック）の本体が 1 個です。替えのバンドなどではありません。</li>
+        <li><strong>店:</strong> HUAWEI 公式楽天市場店です。</li>
+        <li><strong>値段:</strong> 6,245 円で、送料はかかりません。</li>
+        <li><strong>届く日:</strong> 15:00 までに注文すれば、最短で 12-23 に届きます。</li>
+        </ul>
+        <p>
+            届いても、Huawei Health アプリは入れないでください。アプリでファームウェアが更新されると、Gadgetbridge でつながらなくなることがあります。Gadgetbridge の一覧には、Band 9 で実際に起きたと書かれています。初めのつなぎ込みは、Gadgetbridge だけでできます。<br>
+            <strong>山田喜三郎</strong>（06:56:11）<br>
+            <img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/397/image_36.png" alt="楽天市場の注文完了の画面。「ご注文がショップに送信されました」。HUAWEI 公式楽天市場店。利用者名と注文番号は塗りつぶした"><br>
+            <strong>Claude Code</strong>（06:56:18）<br>
+            注文が通りました。注文番号は記憶のファイルに書いておきました。<br>
+            店から注文の確認メールが来るはずです。届いたら watcher が知らせます。ただ、メールマガジンと同じヘッダーが付いていると、知らせずに外してしまいます。そのときは、山田さんが受信箱で確かめてください。<br>
+            届くのは最短で明日 12-23 です。<br>
+            <strong>山田喜三郎</strong>（06:57:27）<br>
+            次はどうしましょう？センサーが来る前にサーバー立てられますよね？<br>
+            <strong>Claude Code</strong>（06:57:42）<br>
+            はい、立てられます。届く前でも、Gadgetbridge と同じ形の架空のデータを作れば、最後まで通して試せます。届いたら、本物のデータに差し替えます。<br>
+            考えている流れは次のとおりです。<br>
+        </p>
+        <pre><code>Band 11 → スマホ（Gadgetbridge が SQLite を自動で書き出す）
+       → Syncthing でサーバーへ同期
+       → サーバーのスクリプトが読んで、グラフのページを作り、異常値なら ntfy で知らせる
+       → 先生にはスマホでページと通知を見せる</code></pre>
+        <p>
+            Gadgetbridge には HTTP で送る機能がありません。そのため、書き出したファイルを Syncthing（ファイルを同期する道具）でサーバーへ運びます。<br>
+            サーバーをどこに置くか決めてください。<br>
+            a. 新しい EC2 を 1 台立てる（おすすめ）。外から見られ、Ghost と責務が混ざりません。費用は月 1,200 円前後の見込みで、t4g.nano・公開 IP・8GB のディスクから出した推測です。立てる前に、正確な見積もりを見せます。<br>
+            b. 自宅の PC（WSL）に置く。無料です。ただし外からページを開けないので、クリニックでは画像と通知だけを見せることになります。<br>
+            c. 今の jibundev-ghost の EC2 に同居させる。安くつきますが、別の責務を 1 台に束ねることになります。<br>
+            d. どれでもない<br>
+            <strong>山田喜三郎</strong>（06:58:50）<br>
+            a<br>
+            <strong>Claude Code</strong>（06:58:53）<br>
+            見積もりを出すために、Ghost の EC2 をどう立てたか（スクリプトと設定）を確かめます。<br>
+            <strong>Claude Code</strong>（06:59:12）<br>
+            見積もりです。Ghost と同じ構成（t3a.nano、東京）で計算しました。<br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/397/table2.png" alt="table2.png"></p>
+        <p>
+            単価は私の知っている公表値で、今日の値段はまだ確かめていません。データの転送量は小さいので、計算に入れていません。<br>
+            12-29 にデモを見せたあと止めれば、かかるのは 1 週間ほどで、300 円前後です。<br>
+            立てる前に、名前を決めてください。<br>
+            a. <code>vital.starship.jp</code><br>
+            b. <code>vital.jibundev.starship.jp</code><br>
+            c. どれでもない<br>
+            新しい EC2 を 1 台（t3a.nano、月 約 1,400 円）立てて、その名前の DNS レコードを Route 53 に 1 つ足してよいですか？<br>
+            <strong>山田喜三郎</strong>（07:02:39）<br>
+            b<br>
+            <strong>Claude Code</strong>（07:02:45）<br>
+            名前は <code>vital.jibundev.starship.jp</code> にします。Ghost の EC2 と同じ部品（ネットワーク・鍵・イメージ）で立てるので、まずその設定を読み出します。<br>
+            <strong>Claude Code</strong>（07:03:41）<br>
+            インスタンスが起動しました。次に、EIP と DNS のスクリプトを <code>~/bin/aws</code> に書きます。<br>
+            <strong>山田喜三郎</strong>（07:04:29）<br>
+            vital プロジェクトの発想からPoC実装完了までのログをPLATON化しましょう。会社に見せたら流石にちょっとは驚くのでは？<br>
+            <strong>Claude Code</strong>（07:05:51）<br>
+            サーバーが立ちました。<br>
+        </p>
+        <ul>
+        <li><strong>サーバー:</strong> EC2 <code>jibundev-vital</code> です（t3a.nano、Ubuntu 24.04）。固定 IP は 〔伏せ字〕 で、ssh でログインできることを確かめました。</li>
+        <li><strong>名前:</strong> <code>vital.jibundev.starship.jp</code> が 〔伏せ字〕 を指すようにして、引けることを確かめました。</li>
+        <li><strong>Ghost と共有しないもの:</strong> 鍵、セキュリティグループ（ssh は自宅の IP だけ、80/443 は公開）、ssh の設定（<code>ssh jibundev-vital</code>）です。</li>
+        <li><strong>新しく書いたスクリプト:</strong> 固定 IP を付ける <code>aws_ec2_address_attach.sh</code> と、DNS のレコードを足す <code>aws_route53_record_upsert.sh</code> を <code>~/bin/aws</code> に作りました。まだ commit していません。</li>
+        </ul>
+        <p>
+            PLATON 化は賛成です。始まりは、記録しておいた 06:38:33 にします。PoC ができた時点で、そこまでのログから作ります。公開する前に、医院名・注文番号・自宅の IP・薬の話をどう扱うか、一緒に確かめます。この予定は記憶に書きました。<br>
+            次はコードの置き場所です。<br>
+            a. 新しいリポジトリ <code>vital</code> を作る（おすすめ。Ghost と同じく、別の責務は入口も別にする）<br>
+            b. jibundev リポジトリの中に置く<br>
+            c. どれでもない<br>
+            <code>~/bin/aws</code> の新しいスクリプト 2 本を commit して push してよいですか？<br>
+            <strong>山田喜三郎</strong>（07:06:54）<br>
+            a<br>
+            余談：「動く商品サンプル」（ただしJibunDevそのものではない）がどんどんできる（笑）<br>
+            <strong>山田喜三郎</strong>（07:09:38）<br>
+            当面のヒト（私）の最重要の責務：誰かと会うたびにその人が欲しそうな「動く商品サンプル」を進呈。<br>
+            <strong>Claude Code</strong>（07:10:04）<br>
+            架空のデータで、最後まで通りました。グラフのページを Chrome で開いたので、見てください。<br>
+        </p>
+        <pre><code>架空の Gadgetbridge DB（2 日分、1 分ごと）
+ → 取り出し（直近 24 時間、1,439 件）
+ → 異常の検出: 2 件見つかりました（わざと仕込んだもの）
+     12/21 19:09〜19:18  高い  最高 144 bpm
+     12/22 03:09〜03:18  低い  最低 38 bpm
+ → グラフのページ（緑の帯が 45〜120 bpm、赤い点が帯の外）</code></pre>
+        <p>
+            架空の DB は、Gadgetbridge の本物の表（<code>HUAWEI_ACTIVITY_SAMPLE</code>）とまったく同じ列で作っています。Band 11 が届いたら、ファイルを差し替えるだけで動くはずです。部品は <code>~/projects/vital/tools/</code> に 3 組あります。<br>
+            「会うたびに、その人が欲しそうな動く商品サンプルを渡す」は、記憶に残しました。これから人に会う話が出たら、サンプルの案を出します。<br>
+            残っている作業です。<br>
+        </p>
+        <ol>
+        <li>サーバーに Caddy（https）と Syncthing を入れ、5 分ごとにページを作り直す</li>
+        <li>異常が見つかったら、新しいものだけ ntfy で知らせる</li>
+        <li>届いた Band 11 で、本物のデータに差し替える</li>
+        </ol>
+        <p>
+            先にあと 2 つ決めてください。<br>
+        </p>
+        <ul>
+        <li><code>vital</code> を GitHub に作るときの公開範囲</li>
+        </ul>
+        <p>
+              a. 公開（Ghost や jibundev と同じ）<br>
+              b. 非公開<br>
+              c. どれでもない<br>
+        </p>
+        <ul>
+        <li>公開するページのアクセス制限</li>
+        </ul>
+        <p>
+              a. パスワードを付ける（本物の心拍が載るので、おすすめ）<br>
+              b. 付けない<br>
+              c. どれでもない<br>
+            <code>~/bin/aws</code> の新しいスクリプト 2 本を commit して push してよいですか？<br>
+            <strong>山田喜三郎</strong>（07:11:34）<br>
+            眼の前でどんどん動くグラフが欲しいです。<br>
+            <strong>Claude Code</strong>（07:11:47）<br>
+            「眼の前で動く」の中身によって、作り方が変わります。今の作りでは、データが届くまでに数分かかります。<br>
+        </p>
+        <pre><code>Band 11 → Gadgetbridge が決まった間隔で書き出す → Syncthing → サーバー → ページ</code></pre>
+        <p>
+            まず確かめさせてください。<br>
+            診察室で先生が見る前で、山田さんの今の心拍が、数秒遅れでグラフに流れてほしいのですか？<br>
+            a. はい（数秒の遅れまで）<br>
+            b. いいえ（数分の遅れなら構わない。ページを開いたまま、グラフが勝手に伸びていけばよい）<br>
+            c. 分からない・どちらとも言えない<br>
+            a なら、Gadgetbridge がウォッチの心拍を数秒ごとに外へ渡せるかを調べる必要があります。公式の説明には、その機能が見当たりませんでした。<br>
+            b なら、今日中に作れます。ページが数秒ごとに新しいデータを取りに行き、グラフが右へ流れるようにします。<br>
+            <strong>山田喜三郎</strong>（07:12:04）<br>
+            a<br>
+            <strong>Claude Code</strong>（07:13:14）<br>
+            数秒遅れで心拍を流す方法は、たぶんあります。ただ、届くまで確かめられない点が 1 つ残ります。<br>
+            <strong>見つけた道:</strong> Huawei のバンドには「HR Data Broadcasts（心拍数データ共有）」という機能があります。<br>
+        </p>
+        <ul>
+        <li><strong>入れ方:</strong> バンド本体の「設定 &gt; HR Data Broadcasts」で入れます。メーカーのアプリは使いません。</li>
+        <li><strong>働き:</strong> 入れると、心拍を測り続けて、Bluetooth で他の機器やアプリに渡します。</li>
+        <li><strong>Gadgetbridge:</strong> この経路では使いません。Gadgetbridge には、今の心拍を他のアプリへ渡す機能が書かれていませんでした。</li>
+        </ul>
+        <p>
+            この心拍を、スマホの Chrome で開いたページが Bluetooth で直接受け取ります（Web Bluetooth という仕組みです）。<br>
+        </p>
+        <pre><code>Band 11 →(Bluetooth、1 秒ごと)→ スマホの Chrome のページ → その場でグラフが流れる
+                                         └→ サーバーにも送って記録（あとで見返す用）</code></pre>
+        <p>
+            Web Bluetooth は https のページでしか動きません。そのため、立てたサーバーをページの置き場に使います。<br>
+            <strong>届くまで分からないこと:</strong> Band 11 にこの設定項目があるかどうかです。Huawei の説明は「HUAWEI Band」とだけ書いていて、機種の一覧がありません。項目が無ければ、その機種は対応していないそうです。もう 1 つ、渡し方が Bluetooth の標準の心拍の形式（0x180D）かどうかも書かれていません。運動用のアプリとつなげるという説明なので、標準の形式だろうと推測しています。<br>
+            届く前に作れるものは作ります。架空の心拍で、本物と同じ見た目で動くページです。届いたら、設定項目があるかを確かめて、本物につなぎます。<br>
+            a. この道で進める（架空の心拍で、流れるグラフのページを作る）<br>
+            b. 先に、届いた Band 11 で設定項目を確かめてから決める<br>
+            c. どれでもない<br>
+            返事が無いものがまだ 3 つあります。GitHub の公開範囲、ページのパスワード、<code>~/bin/aws</code> のスクリプト 2 本の commit と push です。<br>
+            出典:<br>
+        </p>
+        <ul>
+        <li><a href="https://consumer.huawei.com/en/support/content/en-us15827504/" target="_blank">Heart rate broadcasts on your HUAWEI watch/band</a></li>
+        <li><a href="https://gadgetbridge.org/internals/automations/intents/" target="_blank">Gadgetbridge: Intents</a></li>
+        <li><a href="https://gadgetbridge.org/basics/features/sports/" target="_blank">Gadgetbridge: Sports and GPS</a></li>
+        <li><a href="https://gadgetbridge.org/gadgets/wearables/huawei-honor/" target="_blank">Gadgetbridge: Huawei / Honor</a></li>
+        </ul>
+        <p>
+            <strong>山田喜三郎</strong>（07:15:14）<br>
+            A<br>
+            <strong>Claude Code</strong>（07:17:05）<br>
+            流れるグラフのページができて、サーバーで公開しました。PC の Chrome にも開いておきました。<br>
+            <strong>https://vital.jibundev.starship.jp/live.html</strong><br>
+        </p>
+        <ul>
+        <li><strong>デモ（架空の心拍）:</strong> 1 秒ごとにグラフが右から左へ流れ、♥ が脈打ちます。20 秒ほどで一度心拍が上がり、帯の外に 10 秒いると赤い帯で知らせます。スマホではバイブも鳴ります。</li>
+        <li><strong>バンドにつなぐ:</strong> Android の Chrome から、Bluetooth で Band 11 に直接つなぎます。バンドで「心拍数データ共有」を入れておく必要があります。これは、届いてから確かめます。</li>
+        <li><strong>データの行き先:</strong> 心拍はスマホの中だけで処理し、サーバーには送りません。そのため、このページにはパスワードは要らないと考えています。</li>
+        </ul>
+        <p>
+            サーバーへの設置は <code>tools/vital_server_setup.sh</code> で行い、https 経由で開けることも確かめました。スマホでも開いて、デモを押してみてください。<br>
+            返事が無いものがまだ 2 つあります。<br>
+        </p>
+        <ul>
+        <li><code>vital</code> を GitHub に作るときの公開範囲</li>
+        </ul>
+        <p>
+              a. 公開<br>
+              b. 非公開<br>
+              c. どれでもない<br>
+        </p>
+        <ul>
+        <li><code>~/bin/aws</code> の新しいスクリプト 2 本を commit して push してよいですか？</li>
+        </ul>
+        <p>
+            <strong>山田喜三郎</strong>（07:20:52）<br>
+            a<br>
+            push してください。<br>
+            <strong>Claude Code</strong>（07:21:25）<br>
+            <code>~/bin/aws</code> のスクリプト 2 本を push しました。次は <code>vital</code> の README を書いて、GitHub に公開のリポジトリを作ります。<br>
+            <strong>山田喜三郎</strong>（07:21:39）<br>
+            資料：<br>
+            <img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/397/image_37.png" alt="最初の心拍（ライブ）のページ。白地のグラフで、心拍が一度 135 bpm 近くまで上がって赤い点になり、そのあと右端までほぼ水平の直線が引かれている。下にバンドにつなぐ・デモ（架空の心拍）・止めるのボタン"><br>
+            <strong>Claude Code</strong>（07:22:23）<br>
+            2 つとも push しました。<br>
+        </p>
+        <ul>
+        <li><strong><code>~/bin/aws</code>:</strong> 固定 IP の道具と DNS の道具を、README の一覧に足して push しました（<code>b998417</code>）。</li>
+        <li><strong><code>vital</code>:</strong> 公開のリポジトリ <strong>takamitsu-ishioka/vital</strong> を作って push しました（<code>ca0880a</code>）。README は日本語版と英語版の 2 つです。公開する前に、医院名・注文番号・自宅の IP・本名がファイルに入っていないことを確かめました。シェルスクリプトは、実行できる形（755）で記録されています。</li>
+        </ul>
+        <p>
+            スクリーンショットにあった直線も直して、サーバーのページを置き直しました。今は、3 秒以上データが途切れると線が切れます。タブを裏に回したときや、バンドが離れたときです。<br>
+            Band 11 が届いたら、バンドに「心拍数データ共有」の設定項目があるかを確かめるところから始めます。<br>
+            <strong>山田喜三郎</strong>（07:23:40）<br>
+            ちょっと買い物に行ってきます。<br>
+            <strong>Claude Code</strong>（07:23:41）<br>
+            いってらっしゃい。watcher は動かしたままにしておきます。<br>
+            <strong>山田喜三郎</strong>（07:50:21）<br>
+            戻りました。<br>
+            <strong>Claude Code</strong>（07:50:30）<br>
+            おかえりなさい。留守の間に来たメールは次のとおりです。<br>
+        </p>
+        <ul>
+        <li><strong>06:55 楽天市場「注文内容ご確認」:</strong> Band 11 の注文の確認です。watcher が 07:04 に知らせました。</li>
+        <li><strong>07:16 Amazon「ご注文の確認」（353-5231976-5286298）:</strong> watcher は知らせていません。Amazon のメールには一斉配信のヘッダーが付いているので、外していました。</li>
+        </ul>
+        <p>
+            Amazon で何か注文しましたか？ 覚えが無ければ、Amazon を装った詐欺メールかもしれません。そのときは、メールのリンクを使わず、Amazon のサイトから注文履歴を確かめてください。<br>
+            a. 注文した<br>
+            b. 注文していない<br>
+            c. 分からない・覚えていない<br>
+            <strong>山田喜三郎</strong>（07:52:06）<br>
+            c<br>
+            <strong>Claude Code</strong>（07:52:08）<br>
+            本文は読まずに、送信元を確かめるヘッダーだけを見ます。<br>
+            <strong>Claude Code</strong>（07:52:22）<br>
+            詐欺メールです。開かずに捨ててください。<br>
+        </p>
+        <ul>
+        <li><strong>送信元:</strong> <code>Gregory@fwipwgl.cn</code> で、中国のドメインです。Amazon からのメールではありません。</li>
+        <li><strong>電子署名:</strong> 付いていますが、<code>fwipwgl.cn</code> が自分で付けたものです。Amazon の署名はありません。</li>
+        <li><strong>題名:</strong> 注文番号らしき数字を入れて、本物の注文確認に見せかけています。</li>
+        </ul>
+        <p>
+            imc は、このメールに「怪しい」の印を付けていませんでした。watcher が知らせなかったのは、一斉配信のヘッダーで外れたからです。詐欺を見抜いたわけではありません。<br>
+            a. imc の「怪しい」の判定に規則を足す（例: 題名や差出人名が Amazon・楽天なのに、送信元のドメインが違う）<br>
+            b. 今回はこのままでよい<br>
+            c. どれでもない<br>
+            <strong>山田喜三郎</strong>（07:52:32）<br>
+            a<br>
+            <strong>Claude Code</strong>（07:53:22）<br>
+            規則は足さなくて済みました。このメールには、すでに imc が「怪しい」の印を付けています。最初に見たときは、まだ判定が回る前だっただけでした。imc は 10 分ごとにメールを取りに行き、そのたびに判定し直します。<br>
+            念のため、手元の <code>.cn</code> からのメール 24 通を調べました。<br>
+        </p>
+        <ul>
+        <li>22 通: 「怪しい」の印が付いている</li>
+        <li>2 通: 削除済みで、どちらも詐欺（配当金の本人確認、期限付きの手続き）</li>
+        <li>本物: 0 通</li>
+        </ul>
+        <p>
+            <code>.cn</code> を「迷惑メールしか来ないドメイン」の一覧に足す根拠はあります。ただ、今の規則で全部捕まっているので、足しても何も変わりません。今は何もしないのがよいと思います。<br>
+            試した規則（題名に書かれたドメイン名と、送信元のドメインを比べる）は、本物ばかりを 25 通拾ったので捨てました。<br>
+            <strong>山田喜三郎</strong>（08:01:34）<br>
+            vital センサーが来るまでの最優先課題：GUI 見た目を作り込む。<br>
+            理由：GUI アプリは見た目が9割<br>
+            <strong>Claude Code</strong>（08:01:49）<br>
+            ベッドサイドモニター（病室の心拍モニター）風に作り込みます。先生が一目で「あれだ」と分かる見た目です。黒地に緑の線で、心拍に合わせて脈打つようにします。<br>
+            心拍に合わせて動く心電図風の波形も入れます。ただ、これは本物の心電図ではないので、医師を誤解させないよう「心拍数から描いた模式図」と画面に明記します。<br>
+            <strong>Claude Code</strong>（08:03:08）<br>
+            ベッドサイドモニター風に作り直してサーバーに置き、デモが始まった状態で Chrome に開きました。こちらには画面を撮る手段が無いので、見た目はまだ確かめていません。<br>
+            <strong>https://vital.jibundev.starship.jp/live.html?demo=1</strong><br>
+        </p>
+        <ul>
+        <li><strong>見た目:</strong> 黒地に緑の線で、数字は光るようにしました。心拍が帯から外れて 10 秒たつと、全体が赤に変わって点滅します。</li>
+        <li><strong>大きな数字:</strong> 今の心拍を大きく出し、その横で ♥ が実際の心拍の速さで脈打ちます。最低・平均・最高も並べました。</li>
+        <li><strong>推移:</strong> 直近 2 分のグラフで、線の下を緑の濃淡で塗っています。帯の外に出た部分は赤い線になり、最新の点は光って揺れます。</li>
+        <li><strong>拍動:</strong> 心拍ごとに、心電図に似た波が左から右へ掃くように描かれます。ただし本物の心電図ではないので、「心拍数から描いた模式図（心電図ではありません）」と書き添えました。</li>
+        <li><strong>上の帯:</strong> 「ライブ／デモ／停止中」の表示と時計を置きました。</li>
+        <li><strong>デモの自動開始:</strong> URL に <code>?demo=1</code> を付けると、開いただけでデモが始まります。診察室でボタンを押す手間がなくなります。</li>
+        </ul>
+        <p>
+            PC とスマホで見て、スクリーンショットか感想をください。そこから詰めます。まだ commit していません。<br>
+            <strong>山田喜三郎</strong>（08:08:11）<br>
+            <img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/397/image_38.png" alt="ベッドサイドモニター風に作り直したページ（PC）。黒地に緑の線。上の HR 心拍数の枠が押しつぶされて、大きな数字が見えていない。下に推移（直近 2 分）と、心拍数から描いた模式図の拍動"><br>
+            エクセレントォォォォォ！！！<br>
+            <strong>Claude Code</strong>（08:08:17）<br>
+            ありがとうございます！ ただ、スクリーンショットで 1 つ不具合が見つかりました。いちばん大事な心拍の大きな数字が、上の枠に押しつぶされて見えていません。<br>
+            画面の高さが足りないと、ほかの枠に場所を取られて縮むためです。枠が縮まないように直します。<br>
+            推移のグラフにある途切れは、タブが裏にあった間の抜けです。これは正しい表示です。<br>
+            <strong>Claude Code</strong>（08:08:24）<br>
+            直して、サーバーに置き直しました。Chrome で再読み込み（F5）してください。<br>
+            大きな数字の枠が縮まなくなりました。画面が足りないときは、ページ全体が縦にスクロールします。<br>
+            スマホでも見て、大きな数字が出ていたら commit して push します。<br>
+            <strong>山田喜三郎</strong>（08:09:53）<br>
+            「停止中」を目立たせてください。<br>
+            <strong>Claude Code</strong>（08:10:10）<br>
+            「停止中」を目立つようにして、サーバーに置き直しました。デモを付けない URL で Chrome に開いたので、止まっている状態の画面が見えるはずです。<br>
+        </p>
+        <ul>
+        <li><strong>大きな数字の枠:</strong> 半透明の黒で覆い、その上にオレンジの大きな「停止中」をゆっくり点滅させます。下に「「バンドにつなぐ」か「デモ」を押してください」と添えました。</li>
+        <li><strong>上の帯:</strong> 灰色の小さな表示をやめて、オレンジの縁取りに白い太字の「停止中」にしました。印も丸から四角（止まっている印）に変えました。</li>
+        <li><strong>グラフ 2 つ:</strong> 薄くして、動いていないことが分かるようにしました。</li>
+        </ul>
+        <p>
+            「デモ」か「バンドにつなぐ」を押すと、これらの表示は消えます。<br>
+            <strong>山田喜三郎</strong>（08:10:54）<br>
+            これ、何かフレームワーク使ってますか？<br>
+            <strong>Claude Code</strong>（08:10:58）<br>
+            いいえ、何も使っていません。HTML ファイル 1 枚に、CSS と素の JavaScript を直接書いています。<br>
+        </p>
+        <ul>
+        <li><strong>画面:</strong> 素の HTML と CSS です。React や Vue のようなものは使っていません。</li>
+        <li><strong>グラフ:</strong> Canvas に直接描いています。Chart.js のようなグラフ用のライブラリも使っていません。</li>
+        <li><strong>Bluetooth:</strong> ブラウザに組み込みの Web Bluetooth です。</li>
+        <li><strong>外部のファイル:</strong> 読み込んでいません。フォントや CDN もないので、<code>live.html</code> 1 枚だけで動きます。</li>
+        </ul>
+        <p>
+            そのため、ビルドも npm も要りません。サーバーは、ファイルをそのまま配っているだけです。フレームワークが無いと、外から壊されうる部品や、更新に追われる部品もありません。CLAUDE.md の「標準を避けて自分で作る」「抽象は所有せよ」にも合っています。<br>
+            <strong>山田喜三郎</strong>（08:12:03）<br>
+            素晴らしい！<br>
+            理由：抽象は薄く。できれば抽象は所有せよ。<br>
+            <blockquote>
+            山田注：ここで私は claude が「抽象は所有せよ」という「憲法」を正しく適用済みであることを認識せず、同じことを言ってしまった（笑）
+            </blockquote>
+            <strong>Claude Code</strong>（08:12:15）<br>
+            「抽象は薄く。できれば抽象は所有せよ」は記憶に残しました。これからは画面やグラフも、まず素の HTML/CSS/JS で書きます。ライブラリを足したくなったときは、足す前に理由を見せます。<br>
+            見た目の作り直し（モニター風、数字の枠の修正、「停止中」）は、まだ commit していません。<br>
+            <code>vital</code> の見た目の変更を commit して push してよいですか？<br>
+            <strong>山田喜三郎</strong>（08:12:30）<br>
+            push してください。<br>
+            <strong>Claude Code</strong>（08:12:39）<br>
+            ライブのページの作り直しを push しました（<code>ba8cb1e</code>）。サーバーに置いてあるものと同じ中身です。<br>
+            <strong>山田喜三郎</strong>（08:14:26）<br>
+            タップできるurlを表示してください。<br>
+            <strong>Claude Code</strong>（08:14:27）<br>
+            https://vital.jibundev.starship.jp/live.html<br>
+            デモが自動で始まる版:<br>
+            https://vital.jibundev.starship.jp/live.html?demo=1<br>
+            <strong>山田喜三郎</strong>（08:16:51）<br>
+            センサーの出力には他にどんなデータがありますか？<br>
+            <strong>Claude Code</strong>（08:17:03）<br>
+            センサーのデータの出口は 2 つあり、出口ごとに取れるものが違います。<br>
+            <strong>1. ライブ（バンドの「心拍数データ共有」、Bluetooth の標準の心拍の形式）</strong><br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/397/table3.png" alt="table3.png"></p>
+        <p>
+            心拍数以外の 3 つは、標準の形式に入れる場所が用意されているだけで、入れるかどうかは機器次第です。Band 11 が送るかは、届くまで分かりません。<br>
+            <strong>2. 記録（Gadgetbridge の書き出し）</strong><br>
+            Gadgetbridge が Huawei 用に用意している表には、次のものがあります。<br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/397/table4.png" alt="table4.png"></p>
+        <p>
+            これは「表がある」というだけです。Band 11 は Experimental（開発者が実機を持っていない）なので、どの表に実際にデータが入るかは、届いて試すまで分かりません。<br>
+            デモで効きそうなのは、ライブの「RR 間隔」です。これが来れば、拍動の帯を模式図ではなく、本物の拍のタイミングで描けます。記録の側では、「睡眠」と「夜間の SpO2」が先生の関心を引きそうです。<br>
+            出典:<br>
+        </p>
+        <ul>
+        <li><a href="https://codeberg.org/Freeyourgadget/Gadgetbridge/raw/branch/master/GBDaoGenerator/src/nodomain/freeyourgadget/gadgetbridge/daogen/GBDaoGenerator.java" target="_blank">Gadgetbridge: GBDaoGenerator.java</a></li>
+        <li><a href="https://gadgetbridge.org/gadgets/wearables/huawei-honor/" target="_blank">Gadgetbridge: Huawei / Honor</a></li>
+        </ul>
+        <p>
+            <strong>山田喜三郎</strong>（08:20:21）<br>
+            出せるものは全部出すことを目指しましょう。<br>
+            問題は「どう見せればアフォーダンスの輻輳を避けられるか」<br>
+            <strong>Claude Code</strong>（08:20:34）<br>
+            見せ方の案を 3 つ出します。どれも、データが増えても操作の種類を増やさないための案です。<br>
+            <strong>a. 問いごとに 1 画面（おすすめ）</strong><br>
+            画面を、先生が持つ問いで分けます。左右にスワイプして切り替え、ボタンは増やしません。<br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/397/table5.png" alt="table5.png"></p>
+        <p>
+            脇役の数字を押すと、その数字だけが主役に昇格します。<br>
+            <strong>b. 時間軸を 1 本にして全部を並べる</strong><br>
+            睡眠検査の記録紙と同じ作りです。横軸は時間の 1 本だけで、その上に睡眠の段階・心拍・SpO2・ストレス・歩数を段に重ねます。操作は時間軸を左右にずらすことだけです。先生には見慣れた形ですが、スマホの縦長の画面では窮屈です。<br>
+            <strong>c. タイルを並べた一覧（ダッシュボード）</strong><br>
+            全部の数字を 1 画面にタイルで並べます。一般的な作りですが、輻輳はいちばん起きやすい案です。<br>
+            a は、画面ごとに「何を見ればいいか」が 1 つに決まります。脇役が主役に入れ替わる操作も 1 種類だけです。<br>
+            a. 問いごとに 1 画面<br>
+            b. 時間軸 1 本<br>
+            c. タイルの一覧<br>
+            d. どれでもない<br>
+            <strong>山田喜三郎</strong>（08:22:36）<br>
+            AとBで。<br>
+            まずA。<br>
+            <strong>Claude Code</strong>（08:23:11）<br>
+            A から作ります。進め方は次のとおりです。<br>
+        </p>
+        <ol>
+        <li><strong>架空のデータを広げる:</strong> 架空の DB を 7 日分にして、睡眠の段階・睡眠の統計・ストレス・皮膚温の表を足します。どれも Gadgetbridge の Huawei の表と同じ名前です。</li>
+        <li><strong>束ねる部品を作る:</strong> DB から 4 画面ぶんの数字を JSON 1 つにまとめる部品（<code>vital_bundle_build.sh</code>）です。</li>
+        <li><strong>ページを 4 画面にする:</strong> 今・昨夜・1 日・1 週間を、左右のスワイプで切り替えます。脇役の数字を押すと主役に昇格します。</li>
+        </ol>
+        <p>
+            architecture上の注意が 1 つあります。睡眠の段階の値（1 が深い眠り、など）が何を意味するかは、Gadgetbridge の資料に書かれていませんでした。仮の対応表で作り、実機で確かめます。<br>
+            <strong>Claude Code</strong>（08:24:57）<br>
+            Now the 4-screen page.<br>
+            <strong>Claude Code</strong>（08:28:57）<br>
+            A（問いごとに 1 画面）ができたので、サーバーに置いて Chrome で開きました。こちらでは画面を見ていません。<br>
+            https://vital.jibundev.starship.jp/live.html?demo=1<br>
+            上のタブ（今／昨夜／1 日／1 週間）か左右のスワイプで、画面を切り替えます。<br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/397/table6.png" alt="table6.png"></p>
+        <p>
+            画面に足した決まりごとは 4 つです。<br>
+        </p>
+        <ul>
+        <li><strong>主役の印:</strong> いま主役になっている脇役は、緑の枠と ● で示します。</li>
+        <li><strong>押せない脇役:</strong> グラフを持たない数字（呼吸数など）は押せない見た目にして、押したくならないようにしました。</li>
+        <li><strong>架空のデータの表示:</strong> 記録の画面の下に「記録: 架空のデータ（デモ）」と出します。本物を誤解させないためです。</li>
+        <li><strong>SpO2 の低下:</strong> 昨夜の SpO2 には、わざと一度だけ低下（90%）を仕込みました。脇役の数字が赤くなります。</li>
+        </ul>
+        <p>
+            裏側の部品も 2 つ足しました。<br>
+        </p>
+        <ul>
+        <li><code>vital_sample_fake.sh</code>: 7 日分の架空の DB を作ります。睡眠・ストレス・皮膚温の表も入れました。</li>
+        <li><code>vital_bundle_build.sh</code>: DB を 4 画面ぶんの JSON にまとめます。</li>
+        </ul>
+        <p>
+            まだ commit していません。スクリーンショットをもらえれば、見た目を詰めます。<br>
+            <strong>山田喜三郎</strong>（08:31:14）<br>
+            <img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/397/image_39.png" alt="4 画面にしたページ（PC）。タブは今・昨夜・1 日・1 週間。大きな心拍 77 bpm、主役のグラフは皮膚温の直近 24 時間。下に脇役の心拍・SpO2・ストレス・皮膚温（皮膚温に緑の枠と ●）"><br>
+            PC でみると高すぎますね。<br>
+            いや、撤回。<br>
+            <img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/397/image_40.png" alt="同じページを縮小して表示したもの。大きな心拍 73 bpm、皮膚温のグラフ、脇役の数字、拍動の模式図、ボタンまでが 1 画面に収まっている"><br>
+            <strong>Claude Code</strong>（08:31:20）<br>
+            動いていますね。2 枚目の縮小表示では、1 画面に全部収まっています。<br>
+            主役の入れ替えも働いています。皮膚温を押すと、主役のグラフが皮膚温の 24 時間に替わり、皮膚温の脇役に緑の枠と ● が付いています。<br>
+            4 画面の変更（ページ、架空のデータの拡張、<code>vital_bundle_build.sh</code>）を commit して push してよいですか？<br>
+            <strong>山田喜三郎</strong>（08:31:35）<br>
+            pushしてください。<br>
+            <strong>Claude Code</strong>（08:32:01）<br>
+            4 画面の版を push しました（<code>ac37b6f</code>）。README の日本語版と英語版にも、新しい部品 <code>vital_bundle_build.sh</code> と 4 画面のことを書き足しました。<br>
+            架空のデータ（<code>web/_data.json</code>）は git には入れていません。サーバーに置いてあるだけです。<br>
+            次は B（時間軸 1 本）に進みますか？<br>
+            <strong>山田喜三郎</strong>（08:32:33）<br>
+            はい、時間軸 1 本の画面を作ってください<br>
+            <strong>Claude Code</strong>（08:32:49）<br>
+            B は、時間を縦に流す作りにします。<br>
+        </p>
+        <ul>
+        <li><strong>時間軸を縦にする理由:</strong> スマホは縦長なので、時間を縦に、データの種類を横に並べます。上ほど新しく、下へスクロールすると過去にさかのぼります。左右のスワイプは画面の切り替えに使っているので、時間の移動は縦のスクロールにします。2 つの操作がぶつかりません。</li>
+        <li><strong>並べる 6 列:</strong> 睡眠・心拍・SpO2・ストレス・皮膚温・歩数です。</li>
+        <li><strong>読み取りの線:</strong> 画面の真ん中に横線を 1 本固定します。スクロールすると、その時刻の 6 つの値が上に出ます。押す操作は増えません。</li>
+        <li><strong>範囲:</strong> 7 日分です。</li>
+        </ul>
+        <p>
+            束ねる部品に 7 日分の時系列を足すところから始めます。<br>
+            <strong>Claude Code</strong>（08:33:12）<br>
+            次に、ページに 5 つ目の画面「記録紙」を足します。<br>
+            <strong>山田喜三郎</strong>（08:33:42）<br>
+            AのURLを表示して下さい。<br>
+            <strong>Claude Code</strong>（08:33:55）<br>
+            A の URL です。<br>
+            https://vital.jibundev.starship.jp/live.html?demo=1<br>
+            同じページに B も入れて、サーバーに置き直しました。A の 4 画面はそのままで、5 つ目のタブ「記録紙」が B です。<br>
+            <strong>記録紙（B）の見方</strong><br>
+        </p>
+        <ul>
+        <li><strong>並び:</strong> 7 日分を、上が新しい順に縦に並べています。列は時刻・睡眠・心拍・SpO2・ストレス・皮膚温・歩数です。</li>
+        <li><strong>操作:</strong> 縦のスクロールだけです。真ん中の緑の横線が指す時刻の値が、上の枠に出ます。</li>
+        <li><strong>日付の区切り:</strong> 日付が変わる線は緑で、日付と曜日を添えています。3 時間ごとに時刻の線もあります。</li>
+        <li><strong>帯の外:</strong> 心拍が帯の外のときと SpO2 が 92% 未満のときは、赤で示します。</li>
+        </ul>
+        <p>
+            PC の Chrome にも開いたので、見てください。まだ commit していません。<br>
+            <strong>山田喜三郎</strong>（08:38:38）<br>
+            スマホで見ました。<br>
+            とんでもなく「すごそう」な見た目になってます（笑）<br>
+            <strong>Claude Code</strong>（08:38:40）<br>
+            「すごそう」に見えたなら、デモとしては成功です（笑）<br>
+            ただ、先生は医師なので、見た目に驚いたあとで中身を読むはずです。12-29 までに、次の 2 つを確かめておきたいと考えています。<br>
+        </p>
+        <ol>
+        <li><strong>本物のデータ:</strong> Band 11 が届いたら、どの列に本物のデータが入るかを確かめます。睡眠の段階の番号の意味もここで確かめます。</li>
+        <li><strong>見た目と中身が合っているか:</strong> 赤い印や「SpO2 最低 90%」が、本物のデータで出てもおかしくない値かを見ます。</li>
+        </ol>
+        <p>
+            記録紙（B）を commit して push してよいですか？<br>
+            <strong>山田喜三郎</strong>（08:39:26）<br>
+            はい。<br>
+            <strong>Claude Code</strong>（08:39:51）<br>
+            記録紙を push しました（<code>6f65f62</code>）。README の日本語版と英語版にも、5 画面になったことを書き足しました。<br>
+            残っている仕事は 3 つです。<br>
+        </p>
+        <ul>
+        <li><strong>本物のデータ:</strong> Band 11 が届いたら、「心拍数データ共有」の設定項目があるか、どの列に本物のデータが入るか、睡眠の段階の番号の意味を確かめます。</li>
+        <li><strong>データの運び方:</strong> Gadgetbridge の書き出しをサーバーへ運ぶ方法（Syncthing）を作ります。</li>
+        <li><strong>パスワード:</strong> 本物の記録（<code>_data.json</code>）をサーバーに置く前に、パスワードを付けるかを決めてください。</li>
+        </ul>
+        <p>
+            <strong>山田喜三郎</strong>（08:42:23）<br>
+            いったんこのセッションを抜けます。<br>
+            その前に、vital プロジェクト開始10分前からのログを例の形式で例の場所に出せますか？<br>
+            #AI #ClaudeCode #個人開発 #ヘルスケア #スマートウォッチ #いい働き方ってなんだろう<br>
+        </p>
+        <!-- NOTE_BODY_END -->
+    </article>
+</body>
+</html>
