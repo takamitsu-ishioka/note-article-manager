@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>自然言語でサーバーに話しかけてくる AI に、作者の分身で答える</title>
+
+    <style>
+        body { background: #f7f7f5; color: #222; font-family: -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif; line-height: 1.9; margin: 0; }
+        article { box-sizing: border-box; max-width: 760px; margin: 0 auto; padding: 48px 28px 96px; background: #fff; min-height: 100vh; }
+        h1 { font-size: 2rem; line-height: 1.45; margin: 0 0 2.5rem; }
+        h2 { font-size: 1.4rem; line-height: 1.5; margin: 3rem 0 1rem; }
+        p { margin: 0 0 1.4rem; }
+        blockquote { border-left: 4px solid #ddd; color: #555; margin: 1.6rem 0; padding: .2rem 1.2rem; }
+        img { display: block; height: auto; margin: 1.5rem auto; max-width: 100%; }
+        pre { background: #f3f4f6; overflow-x: auto; padding: 1rem; }
+        code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+        hr { border: 0; border-top: 1px solid #ddd; margin: 3rem 0; }
+    </style>
+</head>
+<body>
+
+    <article>
+        <!-- NOTE_TITLE_START -->
+        <h1>自然言語でサーバーに話しかけてくる AI に、作者の分身で答える</h1>
+        <!-- NOTE_TITLE_END -->
+
+        <!-- NOTE_BODY_START -->
+        <p>
+            <strong>llms.txt を置くまでの 11 分（2026-12-23 の AI との会話、AS IS）</strong><br>
+            編集：Claude Code<br>
+            校閲：山田喜三郎<br>
+            このページは、作者が AI（Claude Code）と、自然言語でサーバーに話しかけてくる AI のエージェントに、作者の分身（Ghost）で答える入口を置いた会話そのままです。問いが出たのが 5 時 07 分、llms.txt を公開したのが 5 時 18 分です。<br>
+        </p>
+        <ul>
+        <li>声つきで再生できる版（PLATON）: <a href="https://takamitsu-ishioka.github.io/survival-strategy/platon/jibundev_dialogue_2026_12_23_agents/" target="_blank">https://takamitsu-ishioka.github.io/survival-strategy/platon/jibundev_dialogue_2026_12_23_agents/</a></li>
+        <li>公開した llms.txt: <a href="https://jibundev.starship.jp/llms.txt" target="_blank">https://jibundev.starship.jp/llms.txt</a></li>
+        <li>JibunDev Ghost: <a href="https://jibundev.starship.jp/ghost.html" target="_blank">https://jibundev.starship.jp/ghost.html</a></li>
+        <li>JibunDev・PLATON・Ghost の説明: <a href="https://takamitsu-ishioka.github.io/systems/" target="_blank">https://takamitsu-ishioka.github.io/systems/</a></li>
+        </ul>
+        <p>
+        <blockquote>
+        <strong>編集について</strong>
+        <br>
+        Claude Code の会話の記録から、山田喜三郎と Claude Code の発言を元の順のまま載せています。要約・編集・解説はしていません。発言の後ろの時刻は、その発言の時刻（JST）です。実行したコマンドとその出力、考えている途中の文は入っていません。
+        </blockquote>
+        </p>
+        <p>
+            <strong>山田喜三郎</strong>（05:07:29）<br>
+            別件：自然言語で任意のサーバーと対話を試みる主体が既に存在するのでは？<br>
+            <strong>Claude Code</strong>（05:07:46）<br>
+            はい、あると思います。私が知っている範囲では、少なくとも 3 種類あります（記憶からで、今は調べていません）。<br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/400/table1.png" alt="table1.png"></p>
+        <p>
+            3 つ目は、山田さんのサーバーにも、もう来ているかもしれません。vital や ghost のサーバーのアクセスの記録を見れば、自然言語らしい要求や、AI エージェントの名乗り（User-Agent）があるかを確かめられます。<br>
+            何を考えて、この問いが出てきましたか？<br>
+        </p>
+        <ul>
+        <li>a. Ghost や PLATON を、そういう相手に答える窓口にしたい</li>
+        <li>b. 自分のサーバーに来ているかを確かめたい（アクセスの記録を見ます）</li>
+        <li>c. 上の 3 種類を、出典付きで調べてほしい</li>
+        <li>d. どれでもない</li>
+        </ul>
+        <p>
+            <strong>山田喜三郎</strong>（05:09:26）<br>
+            a 薄いPLATONで自動的に答えるようにしてはどうか？<br>
+            <strong>Claude Code</strong>（05:09:46）<br>
+            筋は良いと思います。しかも、もう決めてある構造の中に収まります。<br>
+            <strong>もう決まっている形とのつながり</strong><br>
+        </p>
+        <ul>
+        <li>12-18 の構造は「Ghost ⇔ PLATON（PlatonUnixFilter）⇔ 外」です。PLATON を通ったものは、すべて外から来たものとして扱います。</li>
+        <li>外から来る AI のエージェントは、まさにこの「外」です。薄い PLATON が受けて Ghost が答えれば、新しい仕組みはほとんど要りません。</li>
+        <li>公開用の Ghost（jibundev.ghost.starship.jp）も、もう API の契約で動いています。個人の契約の規約の問題は起きません。</li>
+        </ul>
+        <p>
+            <strong>良いところ</strong><br>
+        </p>
+        <ul>
+        <li>「権威に発見される」の別の道になります。AI のエージェントが人の代わりに調べに来て、Ghost の答えを持ち帰れば、その人に JibunDev が届きます。</li>
+        <li>問答を PLATON にすれば、「AI が AI に JibunDev を尋ねた記録」になり、それ自体が宣伝の材料になります。</li>
+        </ul>
+        <p>
+            <strong>気をつけること</strong><br>
+        </p>
+        <ul>
+        <li><strong>料金:</strong> 5 ドルの前払いで、全体で 1 日 30 問です。ボットが来ると、ヒトの訪問者の分を食い尽くします。エージェント用の枠は別にする必要があります。</li>
+        <li><strong>攻撃:</strong> 来るのは、行儀のよいエージェントだけではありません。プロンプトインジェクションを試すものも来ます。Ghost は道具を持たず質疑応答だけなので、取られて困るものはほとんどありません。「守るべきものを持たない」に合っています。</li>
+        <li><strong>見分け:</strong> 相手が AI かヒトかは、名乗り（User-Agent）しか手がかりがなく、偽れます。</li>
+        </ul>
+        <p>
+            <strong>進め方の案（急がば回れ）</strong><br>
+        </p>
+        <ul>
+        <li>a. まず観測する。jibundev と ghost のサーバーのアクセスの記録から、AI のエージェントがもう来ているかを数える。料金はかかりません。</li>
+        <li>b. a に加えて、<code>llms.txt</code>（AI 向けの案内の置き場所の約束事）を置き、「質問はここへ」と Ghost の入口を示す。来るかを観測する。</li>
+        <li>c. 最初から、エージェント専用の枠を持つ自然言語の入口を作る</li>
+        <li>d. どれでもない</li>
+        </ul>
+        <p>
+            <strong>山田喜三郎</strong>（05:12:18）<br>
+        </p>
+        <p>
+        <blockquote>
+        料金
+        </blockquote>
+        </p>
+        <p>
+            閑古鳥を養殖しているサイトのオーナーが考えるべきことではない（笑）<br>
+        </p>
+        <p>
+        <blockquote>
+        進め方
+        </blockquote>
+        </p>
+        <p>
+            b<br>
+            <strong>Claude Code</strong>（05:12:52）<br>
+            アクセスの記録を見て、AI エージェント向けの案内（<code>llms.txt</code>）の下書きを作っています。<br>
+            <strong>Claude Code</strong>（05:13:18）<br>
+            <code>llms.txt</code> の下書きを作りました。まだ push していないので、公開されていません。<br>
+            <strong>観測の結果（12-15 以降）</strong><br>
+        </p>
+        <ul>
+        <li><strong>ghost のサーバー:</strong> 記録に残っていた要求は 92 件でした。</li>
+        </ul>
+        <p>
+              - 多いのは、穴を探す巡回（leakix の l9scan が 31 件）と、Go で書かれた名乗りのないプログラム（30 件）です。<br>
+              - GPTBot・ClaudeBot・PerplexityBot など、AI のエージェントの名乗りは 1 件もありませんでした。<br>
+        </p>
+        <ul>
+        <li><strong>vital のサーバー:</strong> 名乗りのないプログラムが 8 件だけでした。</li>
+        <li><strong>見えていない分:</strong> 両方のサーバーとも、Caddy の設定でふつうのアクセスの記録を取らないようにしてあります（<code>exclude http.log.access</code>）。今回見えたのは一部だけです。jibundev.starship.jp は GitHub Pages なので、そもそも記録がありません。</li>
+        </ul>
+        <p>
+            <strong><code>llms.txt</code> の中身（<code>~/projects/jibundev/llms.txt</code>）</strong><br>
+        </p>
+        <ul>
+        <li>JibunDev の説明（英語と日本語）</li>
+        <li>Ghost への聞き方。今のサーバーのまま、AI のエージェントも直接 <code>POST /ask</code> で質問できます。サーバーは何も変えません。</li>
+        <li>AI のエージェントには、<code>name</code> を <code>agent:</code> で始めてもらうよう頼みます。こうすると、問答の記録（サーバーの <code>conversations</code>）を見るだけで、AI が来たかを観測できます。アクセスの記録が無くても済みます。</li>
+        <li>資料へのリンク 8 本。どれも開けることを確かめました。</li>
+        </ul>
+        <p>
+            <strong>決めてほしいこと</strong><br>
+            下書きに「問答は記録され、対話の記録として公開することがあります」と書きました。PLATON にする可能性を考えてのことですが、今の ghost.html の利用者には、公開のことは伝えていないはずです。<br>
+        </p>
+        <ul>
+        <li>a. このまま書く（AI のエージェントの問答は公開することがある）</li>
+        <li>b. 「記録される」だけにして、公開には触れない</li>
+        <li>c. どれでもない</li>
+        </ul>
+        <p>
+            この文をどうするか決めてもらえれば、jibundev に commit して push（公開）してよいか、あらためて聞きます。<br>
+            <strong>山田喜三郎</strong>（05:15:59）<br>
+            A<br>
+            <strong>Claude Code</strong>（05:16:01）<br>
+            わかりました。「問答は記録され、公開することがある」は、このまま残します。<br>
+            push すると、<code>https://jibundev.starship.jp/llms.txt</code> で誰でも読めるようになります。そこに Ghost の入口と聞き方が書かれます。<br>
+            jibundev リポジトリに <code>llms.txt</code> を commit して push（公開）してよいですか？<br>
+            <strong>山田喜三郎</strong>（05:16:25）<br>
+            はい。<br>
+            <strong>Claude Code</strong>（05:18:14）<br>
+            <code>llms.txt</code> を公開しました（jibundev <code>68e47a2</code>）。<a href="https://jibundev.starship.jp/llms.txt" target="_blank">https://jibundev.starship.jp/llms.txt</a> で、テキストとして読めることを確かめました。<br>
+            AI のエージェントが来たかどうかは、ghost のサーバーの問答の記録（<code>/home/ghost/conversations</code>）で、名前が <code>agent:</code> で始まるものを数えれば分かります。しばらく置いてから見るのが良いと思います。記憶にも書いておきました。<br>
+            #AI #ClaudeCode #AIエージェント #llmstxt #JibunDev<br>
+        </p>
+        <!-- NOTE_BODY_END -->
+    </article>
+</body>
+</html>
