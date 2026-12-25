@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+  <title>note-article-manager</title>
+  <link>https://note.com/</link>
+  <description>note import package</description>
+  <language>ja</language>
+  <wp:wxr_version>1.2</wp:wxr_version>
+  <wp:base_site_url>https://note.com/</wp:base_site_url>
+  <wp:base_blog_url>https://note.com/</wp:base_blog_url>
+  <item>
+    <title>「suspended って何？」 ― 素朴な疑問が、22 分で製品の機能になるまで</title>
+    <dc:creator><![CDATA[note-article-manager]]></dc:creator>
+    <content:encoded><![CDATA[<p>
+    <strong>Ctrl+Z の段差に、説明を付ける（2026-12-25 の AI との会話、AS IS）</strong><br>
+    編集：Claude Code<br>
+    校閲：山田喜三郎<br>
+    Claude Code を使っていて Ctrl+Z を押すと、「Claude Code is suspended.」と出て、画面から AI が消えます。このページは、作者の「UNIX を使い慣れていない人は "suspended って何？" となるのでは？」という一言から、その答えが JibunDev の機能になって作者の手元で動くまでの、22 分の会話そのままです。作者は、コードを 1 行も書いていません。<br>
+    登場する AI は 2 人です。<strong>Claude Code</strong> は JibunDev を作る側、<strong>JibunDev の Claude Code</strong> は、作者の PC に入った JibunDev の中で、使う人を手伝う側です。<br>
+    読むときの目印に、流れが変わった所を挙げます。<br>
+</p>
+<ul>
+<li><strong>09:14:43</strong> 「Ctrl+ZはUNIX理解のきっかけになるので残しましょう」 段差を無くすという AI の推奨を採らず、段差に説明を付ける</li>
+<li><strong>09:20:56</strong> AI が場所を書かずに「<code>make build</code> を流して」と案内し、作者が言われたとおりに打って止まる</li>
+<li><strong>09:21:50</strong> 「JibunDev のログを読んでください」 何が起きたかを説明する代わりに、記録を読ませる</li>
+<li><strong>09:29:05</strong> 「説明が昔のままです」 AI がまた、案内を 1 つ落としていた</li>
+<li><strong>09:33:43</strong> JibunDev が、自分の何が新しくなったかを、自分で説明する</li>
+</ul>
+<p>
+    AI の間違いも、そのまま残しています。作る側の AI が案内で落としたことは 2 つとも、JibunDev の側の直しになりました。<br>
+</p>
+<ul>
+<li>前の回（同じ朝の、この会話の前半）: https://note.com/kisaburo_y/n/n1da899d898fc</li>
+<li>JibunDev: https://jibundev.starship.jp/</li>
+<li>コード: https://github.com/takamitsu-ishioka/jibundev</li>
+<li>JibunDev・PLATON・Ghost の説明: https://takamitsu-ishioka.github.io/systems/</li>
+</ul>
+<p>
+<blockquote>
+<strong>編集について</strong>
+<br>
+2 つの会話の記録（JibunDev を作る側と、JibunDev の中）を、時刻の順に 1 本に並べています。発言は元のままで、上の説明と目印のほかに、要約・編集・解説はしていません。発言の後ろの時刻は、その発言の時刻（JST）です。AI が実行したコマンドとその出力、考えている途中の文は入っていません。「!」で始まる行は、作者が Claude Code の中から打ったコマンドです。伏せた所はありません。
+</blockquote>
+</p>
+<p>
+    <strong>山田喜三郎</strong>（09:12:55）<br>
+    Claude Code is suspended.<br>
+    UNIX (Linux) を使い慣れていない人は "suspended って何？" となるのでは？<br>
+    <strong>Claude Code</strong>（09:13:04）<br>
+    なると思います。しかも、段差は 3 つ重なっています。<br>
+</p>
+<ol>
+<li><strong>言葉</strong>: 「suspended」は英語で、「停止処分」のようにも読めます。壊れたか、怒られたと思う人もいそうです。</li>
+<li><strong>きっかけ</strong>: たいていは Ctrl+Z です。Windows では「元に戻す」なので、書き間違いを直そうとしただけで、画面から Claude が消えます。</li>
+<li><strong>戻り方</strong>: <code>fg</code> と打てば戻りますが、UNIX を知らなければ思いつきません。会話は消えていないのに、消えたと思って窓を閉じてしまいそうです。</li>
+</ol>
+<p>
+    今日の言葉で言えば、「次にすることが見えないと、そこで止まる」の実例です。初めての人には、こう出るべきです。<br>
+</p>
+<p>
+<blockquote>
+Claude は休んでいます。会話は残っています。
+<br>
+戻るには、<code>fg</code> と打って Enter を押してください。
+</blockquote>
+</p>
+<p>
+    この文は Claude Code のものなので、私たちには直せません。でも、<strong>JibunDev の利用者には、JibunDev の側で手当てできるかもしれません。</strong> 考えられるのは次の 3 つです（どれも、できるかはまだ調べていません）。<br>
+    a. Ctrl+Z を押しても休まないようにする（段差そのものを無くす。おすすめ）<br>
+    b. 休んだら、上のような日本語の案内を出す<br>
+    c. 最初の案内に「消えたら <code>fg</code>」と書いておく（読まれない気がします）<br>
+    d. どれでもない<br>
+    a ができるか、調べてみましょうか？　いま書き留めるだけにして、後日でも構いません。<br>
+    <strong>山田喜三郎</strong>（09:14:43）<br>
+    Ctrl+ZはUNIX理解のきっかけになるので残しましょう。<br>
+    で、その場で「今何が起きたのか」を説明する。英語でいいです。<br>
+    <strong>Claude Code</strong>（09:14:47）<br>
+    いいですね。段差を消さずに、段差に説明を付ける。では、JibunDev で Claude Code がどう起動されるかを見ます。<br>
+    <strong>Claude Code</strong>（09:16:28）<br>
+    できました。本物の Claude Code を起動して Ctrl+Z を押すと、こう出ます。<br>
+</p>
+<pre><code>Claude Code is suspended. Run `fg` to bring it back · ctrl+_ to undo typing
+[1]+  Stopped                 claude
+
+What just happened?
+  You pressed Ctrl+Z. On Linux it does not mean &quot;undo&quot;. It means &quot;pause this program and give me the terminal&quot;.
+  Claude Code is paused, not closed and not broken. Your conversation is still there.
+Next: type  fg  and press Enter to go back to it. (fg = foreground)</code></pre>
+<p>
+    上の 2 行は Claude Code と Linux の文、その下が JibunDev の説明です。<br>
+</p>
+<ul>
+<li><strong>Ctrl+Z の働きは変えていません。</strong> Claude Code に限らず、どのプログラムを止めても出ます。UNIX を知るきっかけになります。</li>
+<li>出るのは止めた直後の 1 回だけです。空の Enter では繰り返しません。</li>
+<li>本物の端末の動きで確かめる検査を 7 つ作り、全部通りました。JibunDev を組み立て直す <code>make build</code> そのものは、まだ流していません。</li>
+<li>今日の決定と捨てた案は、<code>docs/decisions.md</code> に残しました。</li>
+</ul>
+<p>
+    すでに JibunDev を入れている人には、<code>make build</code> をもう一度流すと効きます。<br>
+    この変更（6 ファイル）を jibundev リポジトリ（公開）に commit・push してよいですか？<br>
+    <strong>山田喜三郎</strong>（09:16:54）<br>
+    はい、commit・push してください。<br>
+    <strong>Claude Code</strong>（09:17:08）<br>
+    jibundev に push しました（<code>b69937a</code>、6 ファイル）。<br>
+    次にすることは 1 つです。急ぎません。<strong>JibunDev の端末で <code>make build</code> を流してください。</strong> そのあと新しいタブを開き、Claude Code で Ctrl+Z を押すと、説明が出るはずです。<code>make build</code> だけは、まだ誰も流していないので、これが最後の確認になります。<br>
+    考えごとの続きも、いつでもどうぞ。<br>
+    <strong>山田喜三郎 → JibunDev</strong>（09:20:56）<br>
+</p>
+<pre><code>! make build
+make: *** No rule to make target &#x27;build&#x27;.  Stop.</code></pre>
+<p>
+    <strong>JibunDev の Claude Code</strong>（09:21:11）<br>
+    <code>make build</code> isn't needed. The tools it would build are already there.<br>
+</p>
+<ul>
+<li>The error came from running <code>make build</code> in your home folder (<code>/home/jibun</code>), which has no build instructions. That's all it means.</li>
+<li>The tools for showing the constitution on screen are already in <code>~/llint/bin</code> (114 files, including the review and view tools). The setup only says to run <code>make build</code> when that folder is missing, so you can skip it.</li>
+</ul>
+<p>
+    What do you want to do with the constitution: just look at it, change a line, or approve changes?<br>
+    <strong>山田喜三郎</strong>（09:21:50）<br>
+    JibunDev のログを読んでください。<br>
+    <strong>Claude Code</strong>（09:21:54）<br>
+    JibunDev は別の環境（WSL）なので、そちらに残っている記録を探します。読むだけです。<br>
+    <strong>Claude Code</strong>（09:21:59）<br>
+    9:19〜9:21 の会話が 2 つあります。両方を読みます。<br>
+    <strong>Claude Code</strong>（09:22:14）<br>
+    原因が分かりました。あと 1 つ、JibunDev を更新する正しい入口を確かめます。<br>
+    <strong>Claude Code</strong>（09:22:21）<br>
+    読みました。<strong>私の案内が悪かったです。すみません。</strong><br>
+    <strong>起きたこと</strong>（JibunDev、9:20）<br>
+</p>
+<ol>
+<li><code>make build</code> をホームで打ち、「No rule to make target 'build'」で止まりました。</li>
+<li>私が、<strong>どこで打つかを書かなかった</strong>からです。しかも JibunDev の中身はまだ古い版なので、場所が合っていても今日の変更は入りませんでした。</li>
+<li>JibunDev の Claude は「<code>make build</code> は不要です。道具はもうあります」と答えました。今日の変更を知らないので、もっともらしく間違えています。</li>
+</ol>
+<p>
+    昨日のあなたの言葉どおりです。「ステートマシンの操作法は、ステートを確認してから指示すべし」。私は JibunDev の状態を見ずに指示しました。<br>
+    <strong>次にすることは 1 つです。JibunDev の新しいタブを開いて、次の 1 行を打ってください。</strong> Claude の中ではなく、端末に直接です。<br>
+</p>
+<pre><code>jibundev_update.sh ~/jibundev</code></pre>
+<p>
+    どのフォルダーで打っても動き、最新版の取り込みから組み立てまでを続けて行います。終わったら「できた」と教えてください。<br>
+    同じ落とし穴は、JibunDev 自身の案内にもあります。検査に落ちたときの「Next: make build」も、場所を書いていません。どこで打っても通る <code>make -C ~/jibundev build</code> のような形に直したいので、更新が済んだら相談させてください。<br>
+    <strong>山田喜三郎 → JibunDev</strong>（09:24:41）<br>
+    おはようございます。今回のバージョンアップの内容を簡潔に説明してください。<br>
+    <strong>JibunDev の Claude Code</strong>（09:24:53）<br>
+    おはようございます。今回の更新で変わったのは主に次の 3 つです。どこからを「今回」とするかは確かめていないので、変更の履歴から 12/23〜12/25 の分をまとめました。<br>
+    <strong>1. 憲法に 2 行増えました（三「易しく伝えよ」）</strong><br>
+</p>
+<ul>
+<li>AI は、うまくいってもいかなくても、あなたが次にすることを 1 つだけ示します。することが無ければ「無い」と言います。</li>
+<li>AI は、オン／オフのように今の状態で操作の意味が変わるものの使い方を教える前に、いまどの状態かを先に確かめます。</li>
+</ul>
+<p>
+      - 例: バンドがもう心拍を送っているのに「送信を始めるには押す」と案内すると、言われたとおり押した人は送信を止めてしまいます。<br>
+    <strong>2. 会話の記録が自動で残るようになりました</strong><br>
+</p>
+<ul>
+<li>会話を閉じるときと、長い会話を要約して詰め直す直前に、記録が保存されます。閉じるときは、保存中であることと結果が画面に出ます。</li>
+<li>AI が自動で差し込んだ文は、あなたの発言として記録されなくなりました。</li>
+<li>会話を ID で探すときの保存が、約 30 秒から 1 秒未満に速くなりました。</li>
+</ul>
+<p>
+    <strong>3. 細かい改善</strong><br>
+</p>
+<ul>
+<li>Ctrl+Z でプログラムが止まったとき、何が起きたかと戻り方をその場で説明するようになりました。</li>
+<li>案内のページに「自分で作れる気がしない人は、どうしたいかを教えてください。見積もりは無料」が足されました。</li>
+</ul>
+<p>
+    あなたが次にすることは、特にありません。<br>
+    <strong>山田喜三郎</strong>（09:26:34）<br>
+    JibunDev のログを読んでください。<br>
+    エクセレントォォォォォ！！！！！（笑）<br>
+    <strong>Claude Code</strong>（09:26:36）<br>
+    うまくいったようですね（笑）。何が起きたか、読みます。<br>
+    <strong>Claude Code</strong>（09:26:50）<br>
+    念のため、増えた 2 行が、JibunDev にいる「あなたの憲法」（<code>_mine</code>）のほうにも入ったかを確かめます。<br>
+    <strong>Claude Code</strong>（09:26:57）<br>
+    エクセレントですね（笑）。JibunDev が、自分の新しくなった所を自分で説明しています。<br>
+    <strong>記録で確かめたこと</strong><br>
+</p>
+<ul>
+<li>9:23 に最新版（<code>b69937a</code>）になり、検査は全部 ok です。Ctrl+Z の説明も入っています。</li>
+<li>9:24 の「バージョンアップの内容を簡潔に説明してください」に、12 秒で 3 点にまとめて答えています。</li>
+<li>「ステートマシン」という言葉を使わず、「バンドがもう心拍を送っているのに『押す』と案内すると、止めてしまう」と、昨夜の実例で言い換えています。</li>
+<li>最後の一文は「<strong>あなたが次にすることは、特にありません。</strong>」です。昨夜足したばかりの規則を説明しながら、その規則どおりに終わっています。</li>
+<li>規則は、あなた用の憲法にも食い違いなく入っていました。あなたが直した憲法は残したまま、です。</li>
+</ul>
+<p>
+    今朝の「suspended って何？」という一言が、その日の朝のうちに、製品の機能になって手元に届いたことになります。<br>
+    一つだけ正直に言うと、「今回」がどこからかは、JibunDev には分かっていませんでした（本人もそう断っています）。実際の前の版は 12-19 で、答えは 12-23 以降だけです。更新したときに「前の版から変わった所」を渡せば直せます。<br>
+    さきほどの「Next: make build」に場所が無い件と合わせて、直す候補が 2 つです。<br>
+    a. 2 つとも直す（手元で直して検査し、公開の前に聞きます）<br>
+    b. 書き留めるだけにして、考えごとに戻る<br>
+    c. どれでもない<br>
+    <strong>山田喜三郎</strong>（09:28:04）<br>
+    2つとも直してください<br>
+    その後、これもnote化しましょう。<br>
+    <strong>Claude Code</strong>（09:28:12）<br>
+    了解です。2 つ目は、保存する物を増やさずに済むかも含めて、今の作りを見ます。<br>
+    <strong>山田喜三郎</strong>（09:29:05）<br>
+    JibunDev で Ctrl+Z をしても説明が昔のままです。<br>
+    <strong>Claude Code</strong>（09:29:23）<br>
+    状態を先に確かめます。端末がいつ開かれたものかと、JibunDev の本物の設定で説明が出るかの両方を見ます。<br>
+    <strong>Claude Code</strong>（09:30:31）<br>
+    <strong>Ctrl+Z は直っています。端末のほうが、更新の前のままでした。</strong> 端末は開いたときの設定を持ち続けます。あなたのタブは 9:18 に開いたもので、更新は 9:23 です。JibunDev で新しい端末を開いて試すと、説明が出ました。<br>
+    また私が、案内で「新しいタブを開く」を落としました。そこで、頼まれた 2 つと一緒に、3 つ直しました。<br>
+</p>
+<ol>
+<li><strong>「Next: make build」に場所を付けた</strong>: <code>make -C ~/jibundev build</code> のように、どこで打っても通る形にしました。</li>
+<li><strong>「今回」の範囲を Claude が知っている</strong>: 会話の始めに「前の版から今の版へ、変更 n 件」が Claude に伝わります。git がもう覚えている情報を読むだけで、保存する物は増やしていません。</li>
+<li><strong>更新の最後の案内</strong>: 「新しい JibunDev のタブを開いて、そこで始める」にしました。</li>
+</ol>
+<p>
+    検査は 7 種類、114 項目すべて通りました。<code>make build</code> での組み込みは、JibunDev ではまだ試していません。<br>
+    この変更（7 ファイル）を jibundev リポジトリ（公開）に commit・push してよいですか？<br>
+    a. commit・push する（そのあと更新を 1 回だけ流してもらい、note の記事に進みます）<br>
+    b. まだしない<br>
+    c. どれでもない<br>
+    <strong>山田喜三郎</strong>（09:31:18）<br>
+    A<br>
+    <strong>Claude Code</strong>（09:31:33）<br>
+    push しました（jibundev の <code>6a731ff</code>、7 ファイル）。<br>
+    次にすることは 1 つです。<strong>JibunDev の端末（Claude の中ではなく）で、次の 1 行を打ってください。</strong><br>
+</p>
+<pre><code>jibundev_update.sh ~/jibundev</code></pre>
+<p>
+    いま Claude Code が動いているタブなら、新しい JibunDev のタブを開いて、そこで打ってください。最後に「all ok. Next: open a new JibunDev tab …」と出れば成功です。<br>
+    出たら「できた」と教えてください。続けて、そこで Ctrl+Z と「今回のバージョンアップの内容は？」を試してもらいます。その結果までを、記事の結びにするのがよいと思います。<br>
+    <strong>山田喜三郎 → JibunDev</strong>（09:33:32）<br>
+    今回の更新の内容は？<br>
+    <strong>JibunDev の Claude Code</strong>（09:33:43）<br>
+    今回の更新は、<strong>次に何をすればいいかの案内を分かりやすくした</strong>ものです（2026-12-25、変更 1 件）。<br>
+</p>
+<p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/402/table1.png" alt="table1.png"></p>
+<p>
+    いま私が答えられたのも、3 つ目の変更のおかげです。<br>
+    次にすること：まだなら、新しい JibunDev のタブを開いて、そこで作業を始めてください。<br>
+    <strong>山田喜三郎</strong>（09:35:02）<br>
+    完璧！<br>
+</p>
+<pre><code>jibun@KISABURO:~/work$ claude_launch.sh today
+
+Claude Code is suspended. Run `fg` to bring it back · ctrl+_ to undo typing
+
+[1]+  Stopped                 claude_launch.sh today
+
+What just happened?
+  You pressed Ctrl+Z. On Linux it does not mean &quot;undo&quot;. It means &quot;pause this program and give me the terminal&quot;.
+  Claude Code is paused, not closed and not broken. Your conversation is still there.
+Next: type  fg  and press Enter to go back to it. (fg = foreground)</code></pre>
+<hr>
+<p>
+    「自分では作れる気がしない」という方も、どうしたいかを教えてください。見積もりは無料です。連絡先は https://jibundev.starship.jp/ にあります。<br>
+    #AI #ClaudeCode #Linux #UNIX #UIデザイン #個人開発 #JibunDev<br>
+</p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>402</wp:post_id>
+    <wp:post_date>2026-12-25 09:35:02</wp:post_date>
+    <wp:post_date_gmt>2026-12-25 09:35:02</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>article-402</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>post</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+  </item>
+</channel>
+</rss>
