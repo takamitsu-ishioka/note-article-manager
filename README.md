@@ -68,6 +68,17 @@ python3 tools/export_note_import.py \
 
 原稿の編集・取り込み・画像生成については[instructions_to_ai_agent.md](instructions_to_ai_agent.md)を参照してください。対応記事を特定できない旧ファイルは、誤って関連付けず`trash/`へ退避します。
 
+## ChatGPT が書いた記事案の取り込み
+
+会話の記録ではなく、ChatGPT が書き上げた記事案の HTML（`<article>` の中が本文）は、次の 1 行で次の番号の記事になる。
+文は変えない。元の HTML と文字単位で比べ、違えば何も作らない。
+
+```bash
+tools/chatgpt_draft_html_import.sh /mnt/c/Temp/chatgpt_static_htmls/2026-12-27_1/draft.html
+```
+
+変換だけが要るときは `tools/chatgpt_draft_html_convert.sh`（stdin → stdout）を使う。
+
 ## 用語集候補の抽出
 
 想定読者を「専門知識を前提としない高校生以上」とし、記事から説明候補を抽出できます。
