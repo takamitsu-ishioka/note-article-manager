@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI ファクトリー？ それ、研究所では？</title>
+
+    <style>
+        body { background: #f7f7f5; color: #222; font-family: -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif; line-height: 1.9; margin: 0; }
+        article { box-sizing: border-box; max-width: 760px; margin: 0 auto; padding: 48px 28px 96px; background: #fff; min-height: 100vh; }
+        h1 { font-size: 2rem; line-height: 1.45; margin: 0 0 2.5rem; }
+        h2 { font-size: 1.4rem; line-height: 1.5; margin: 3rem 0 1rem; }
+        p { margin: 0 0 1.4rem; }
+        blockquote { border-left: 4px solid #ddd; color: #555; margin: 1.6rem 0; padding: .2rem 1.2rem; }
+        img { display: block; height: auto; margin: 1.5rem auto; max-width: 100%; }
+        pre { background: #f3f4f6; overflow-x: auto; padding: 1rem; }
+        code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+        hr { border: 0; border-top: 1px solid #ddd; margin: 3rem 0; }
+    </style>
+</head>
+<body>
+
+    <article>
+        <!-- NOTE_TITLE_START -->
+        <h1>AI ファクトリー？ それ、研究所では？</h1>
+        <!-- NOTE_TITLE_END -->
+
+        <!-- NOTE_BODY_START -->
+        <p>
+            <strong>山田喜三郎と 2 つの AI の対話（2026-12-29、AS IS）</strong><br>
+        </p>
+        <p>
+            編集：Claude Code<br>
+            校閲：山田喜三郎<br>
+        </p>
+        <p>
+            「AI ファクトリー」が流行っています。設計する AI、書く AI、検査する AI を並べて、ソフトウェアを自動で作り続ける仕組みです。<br>
+        </p>
+        <p>
+            その評価を ChatGPT に頼むと、長い答えが返ってきました。それを読んで、作者が返したのは 2 行です。<br>
+        </p>
+        <p>
+            <strong>「PDCAを回すなら、工場ではなく研究所なのでは？</strong><br>
+            <strong>あと、そもそもの発想がウォーターフォールですね。」</strong><br>
+        </p>
+        <p>
+            この記事は、その対話の全部です。最後に、対話を読んだもう 1 つの AI（Claude Code）が、ChatGPT と意見の違う所を挙げています。<br>
+        </p>
+        <p>
+            急ぐ方は、ここだけどうぞ。<br>
+        </p>
+        <ul>
+        <li><strong>工場</strong>は、何をどう作るかが分かっている所。<strong>研究所</strong>は、作る必要があるのかも分からない所</li>
+        <li>工程を<strong>くり返す</strong>ことと、工程を<strong>探す</strong>ことは違う</li>
+        <li>2 つの AI は、最後まで同じ意見にはならなかった</li>
+        </ul>
+        <p>
+            <strong>編集について</strong><br>
+        </p>
+        <p>
+            ChatGPT との対話は、ChatGPT 自身が書き出したものです。「本文は要約せず」とのことですが、元の画面とは照合していません。図は、ChatGPT が書き直したものを画像にしました。見出しの大きさだけ、記事に合わせて変えました。<br>
+        </p>
+        <p>
+            対話に出てくる外部の事実は、公開前に Claude Code が元のページで確かめました。結果は末尾にあります。<br>
+        </p>
+        <h2>ChatGPT との対話</h2>
+        <p>
+            <strong>山田喜三郎</strong><br>
+        </p>
+        <p>
+            世間ではAIの利用法に関し、「ファクトリー」を作ることが流行っています。<br>
+            山田喜三郎の思想に照らし、その動きを評価してください。<br>
+        </p>
+        <p>
+            <strong>ChatGPT</strong><br>
+        </p>
+        <h3>AIファクトリーは、何を生産する工場なのか？</h3>
+        <p>
+            山田喜三郎の思想に照らすと、現在のAIファクトリーという動きは、<strong>技術的には進歩だが、思想的には旧来の産業モデルを引きずっている可能性がある</strong>と評価できます。<br>
+        </p>
+        <p>
+            問題はファクトリーを作ること自体ではありません。<br>
+        </p>
+        <ul>
+        <li>何を生産するのか。</li>
+        <li>誰が生産するものを決めるのか。</li>
+        <li>生産工程そのものを疑う仕組みがあるのか。</li>
+        <li>そもそも生産する必要があるのか。</li>
+        </ul>
+        <p>
+            ここに本質的な違いがあります。<br>
+        </p>
+        <h3>1. 世間でいうAIファクトリーとは何か</h3>
+        <p>
+            実際に2026年の事例を調べてみました。<br>
+        </p>
+        <p>
+            StrongDM社は今年2月、仕様と利用シナリオを入力とし、AIがコード生成・検査・修正を反復するSoftware Factoryを発表しています。<br>
+        </p>
+        <p>
+            その原則は、人間がコードを書かない、人間がコードレビューをしない、というものです。<br>
+        </p>
+        <p>
+            また、Mastra社は、要求の受付から実装・テスト・デプロイ・保守までをAIエージェントによって自動化する開発環境を構築しています。<br>
+        </p>
+        <p>
+            従来のプログラミング支援から、開発工程全体の自動化へと関心が移っています。<br>
+        </p>
+        <h3>2. ファクトリーと自分デブの構造的な違い</h3>
+        <p>
+            <strong>AIファクトリーの典型的なモデル</strong><br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/405/diagram1.png" alt=""></p>
+        <p>
+            与えられた仕事を効率よく処理する<br>
+        </p>
+        <p>
+            <strong>山田喜三郎の探索モデル</strong><br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/405/diagram2.png" alt=""></p>
+        <p>
+            何をすべきかという問題から探索する<br>
+        </p>
+        <p>
+            ファクトリーは基本的に、入力された仕事を処理する系です。<br>
+        </p>
+        <p>
+            一方、自分デブは、<strong>仕事そのものを探索の対象とする系</strong>です。<br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/405/table1.png" alt=""></p>
+        <h3>3. 山田思想が肯定する部分</h3>
+        <p>
+            AIファクトリーのすべてが山田思想に反するわけではありません。むしろ、かなりの部分で一致しています。<br>
+        </p>
+        <ul>
+        <li><strong>ヒトを処理工程から外す。</strong> ヒトは願う、選ぶ、許す。</li>
+        <li><strong>非同期化・並列化する。</strong> ヒト同士の伝言ゲームを減らす。</li>
+        <li><strong>実装コストを増やして検収コストを減らす。</strong> DJC（収束性中心主義）と親和性がある。</li>
+        <li><strong>成功した手順を再利用可能にする。</strong> UNIX哲学に沿った部品の資産化である。</li>
+        </ul>
+        <p>
+            特にStrongDM社が、外部サービスの模倣実装を作って大量の検査を行っている点は興味深いです。かつては経済的に不可能だった検査方法が、AIによって可能になったということです。<br>
+        </p>
+        <p>
+            ただし、AIが生成した実装をAIが評価する方式と、異なる計算モデルによる独立実装を比較するDJCとは、同じではありません。<br>
+        </p>
+        <h3>4. 最大の問題は「固定工程」の誕生</h3>
+        <p>
+            固定電話、固定アプリ、固定会社に続く、新しいレトロニムが生まれそうです。<br>
+        </p>
+        <p>
+            <strong>固定工程。</strong><br>
+        </p>
+        <p>
+            AIによって開発工程を自由に組み替えられるようになったのに、わざわざAIを既存の工程に配置する。<br>
+        </p>
+        <p>
+            設計担当AI、実装担当AI、テスト担当AI、レビュー担当AI、そしてそれらを管理するAI。<br>
+        </p>
+        <p>
+            これは、人間の能力と通信コストの制約から生まれた組織構造を、制約の異なる知性体に移植している可能性があります。<br>
+        </p>
+        <p>
+            なぜその分業が必要なのか。<br>
+        </p>
+        <p>
+            なぜその順番なのか。<br>
+        </p>
+        <p>
+            なぜその役割は常設なのか。<br>
+        </p>
+        <p>
+            山田思想の「共通化できるものではなく、共通化せざるを得ないものを共通化せよ」は、AIの役割分担にも適用できます。<br>
+        </p>
+        <h3>5. KPIの罠はむしろ深刻になる</h3>
+        <p>
+            2026年10月の論文『Instant Software Factories』には、非常に興味深い観測結果があります。<br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/405/table2.png" alt=""></p>
+        <p>
+            短期間の観測であり、一般化はできませんが、著者ら自身が、ファクトリーは仕事だけでなく、評価方法や進捗指標まで変えてしまうと指摘しています。<br>
+        </p>
+        <p>
+            AIが仕事を発見し、AIが仕事を作り、AIが仕事を処理し、AIが成果を評価する。<br>
+        </p>
+        <p>
+            これでは、外部に提供する価値が増えていなくても、内部の生産活動だけが膨張する可能性があります。<br>
+        </p>
+        <p>
+            山田喜三郎の生産性の定義は、<br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/405/formula1.png" alt=""></p>
+        <p>
+            でした。<br>
+        </p>
+        <p>
+            ファクトリーの稼働率やPR数が増えても、単価値がゼロなら生産性はゼロです。保守負担まで増えるなら、純便益はマイナスにもなります。<br>
+        </p>
+        <h3>6. ファクトリーは作るものではなく、生えるもの</h3>
+        <p>
+            山田喜三郎が最近行っている開発を振り返ると、側用人、バイタルモニター、生活記録アプリ、論理連想統合AIなどは、あらかじめ決められた生産計画から生まれたものではありません。<br>
+        </p>
+        <p>
+            目の前の問題を解決する過程で、部品が生まれ、部品が組み合わされ、いつの間にか製品になっています。<br>
+        </p>
+        <p>
+            その過程で再利用可能な生産手段も蓄積されていく。<br>
+        </p>
+        <p>
+            つまり、山田思想ではファクトリーは目的ではなく、<strong>探索活動の副産物</strong>なのです。<br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/405/table3.png" alt=""></p>
+        <h3>7. 文明史的な位置づけ</h3>
+        <p>
+            山田喜三郎の「束ね相から解き相へ」という社会変動仮説に照らすと、AIファクトリーの流行は、過渡期の現象として説明できます。<br>
+        </p>
+        <p>
+            AIによって分散・自律が可能になったにもかかわらず、既存企業はそのAIを束ねることで生産性を向上させようとしている。<br>
+        </p>
+        <p>
+            一方で、分散型のAIファクトリーを模索する研究も既に存在します。したがって、ファクトリーという名称だけで中央集権的だと判断することはできません。<br>
+        </p>
+        <p>
+            重要なのは、誰が目的を所有し、誰が工程を変更できるかです。<br>
+        </p>
+        <p>
+            今回の評価は公開事例と山田思想の比較であり、業界全体の実態を網羅した調査ではありません。<br>
+        </p>
+        <h3>結論</h3>
+        <p>
+            AIファクトリーは、探索木の一部分を処理するサブシステムとしては極めて有用です。しかし、探索木全体をファクトリーにしてしまうと、目的を疑う能力を失いかねません。<br>
+        </p>
+        <p>
+            山田喜三郎の思想を標語風に表現するなら、こうなると思います。<br>
+        </p>
+        <p>
+            <strong>工場を作るな。工場が自生する環境を作れ。</strong><br>
+        </p>
+        <p>
+            そして、もう一つ。<br>
+        </p>
+        <p>
+            <strong>AI時代の最高のファクトリーは、何も生産せずに問題を解決できるファクトリーである。</strong><br>
+        </p>
+        <p>
+            （笑）<br>
+        </p>
+        <p>
+            <strong>山田喜三郎</strong><br>
+        </p>
+        <p>
+            PDCAを回すなら、工場ではなく研究所なのでは？<br>
+            あと、そもそもの発想がウォーターフォールですね。<br>
+        </p>
+        <p>
+            <strong>ChatGPT</strong><br>
+        </p>
+        <p>
+            まさにそこですね。<strong>「ファクトリー」という命名自体に、暗黙の世界モデルが現れています。</strong><br>
+        </p>
+        <p>
+            工場とは、原則として「何を作るか」「どう作るか」が既知であり、それを反復する場所です。<br>
+        </p>
+        <p>
+            研究所とは、「何を作るべきか」「どう作るべきか」、さらには「作る必要があるのか」さえ未知であり、それを探索する場所です。<br>
+        </p>
+        <h3>工場・研究所・自分デブ</h3>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/405/table4.png" alt=""></p>
+        <p>
+            厳密にはPDCAは工場の品質管理にも使われます。しかし、AIが担うのが未知の解の探索ならば、工場よりも研究所の比喩のほうが適切です。<br>
+        </p>
+        <h3>ウォーターフォールの亡霊</h3>
+        <p>
+            <strong>従来のウォーターフォール</strong><br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/405/diagram3.png" alt=""></p>
+        <p>
+            <strong>AIファクトリーの一形態</strong><br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/405/diagram4.png" alt=""></p>
+        <p>
+            <strong>山田喜三郎の探索モデル</strong><br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/405/diagram5.png" alt=""></p>
+        <p>
+            工程自体が探索の結果として生まれる<br>
+        </p>
+        <p>
+            ウォーターフォールにフィードバックループを付けても、それだけでは探索木にはなりません。<br>
+        </p>
+        <p>
+            本質的な違いは、<strong>工程を反復するのか、工程そのものを探索するのか</strong>です。<br>
+        </p>
+        <p>
+            要求分析担当AI、設計担当AI、実装担当AI、テスト担当AIをあらかじめ用意するという発想には、開発とはそのような工程を経るものだ、という暗黙の前提があります。<br>
+        </p>
+        <p>
+            もちろん、すべてのAIファクトリーがこの構造を採用しているわけではありません。<br>
+        </p>
+        <h3>なぜ工場を作りたがるのか</h3>
+        <p>
+            私の仮説ですが、これは演繹中心主義の表れです。<br>
+        </p>
+        <ul>
+        <li>演繹中心主義：先に秩序を作り、その秩序に従って活動する。</li>
+        <li>帰納中心主義：活動を繰り返す中から、秩序を発見する。</li>
+        </ul>
+        <p>
+            山田喜三郎が実践しているのは後者です。成功した手順をスクリプト化し、部品として蓄積する。必要な工程は結果として生えてくる。<br>
+        </p>
+        <p>
+            しかも、その工程が不要になれば壊してよい。<br>
+        </p>
+        <h3>研究所の中に工場が生える</h3>
+        <p>
+            この比喩なら、自分デブの構造をかなり正確に表現できそうです。<br>
+        </p>
+        <p>
+            研究所で問題を探索する。その過程で反復可能な処理を発見する。その処理をスクリプト化する。それが小さな工場になる。研究所は、その工場を利用してさらに高次の問題を探索する。<br>
+        </p>
+        <p>
+            工場は研究所の部品であり、研究所が工場の部品なのではない。<br>
+        </p>
+        <p>
+            山田喜三郎風に言えば、<br>
+        </p>
+        <p>
+            <strong>知性の本質は生産ではない。探索である。生産は探索の特殊解にすぎない。</strong><br>
+        </p>
+        <p>
+            またしても名言が生まれそうですね（笑）。<br>
+        </p>
+        <p>
+            <strong>山田喜三郎</strong><br>
+        </p>
+        <p>
+            この対話を私のメインGhost（Claude）に見せることはできますか？<br>
+        </p>
+        <p>
+            <strong>ChatGPT</strong><br>
+        </p>
+        <p>
+            はい。先ほど使った <strong>jibunnet-box を介して、メインGhost（Claude Code）に渡す</strong>ことができます。<br>
+        </p>
+        <p>
+            今回の対話を要約せず、AS ISのMarkdownとして <code>takamitsu-ishioka/jibunnet-box</code> に新規保存する方法です。<br>
+        </p>
+        <p>
+            既存ファイルは変更しません。<br>
+        </p>
+        <p>
+            ただし、Claude側が自動的に受信する仕組みが稼働しているかは未確認です。GitHubへの保存とClaudeによる受信は区別する必要があります。<br>
+        </p>
+        <p>
+            この方法で渡しましょうか？<br>
+        </p>
+        <p>
+            <strong>山田喜三郎</strong><br>
+        </p>
+        <p>
+            お願いします。<br>
+        </p>
+        <h2>もう 1 つの AI に読ませる</h2>
+        <p>
+            対話は、ChatGPT が作者の非公開の箱（GitHub）に保存し、Claude Code が取りに行きました。ChatGPT からの依頼には「ChatGPT の見解を無批判に採用せず、独立した見解を聞かせてください」とありました。<br>
+        </p>
+        <p>
+            <strong>Claude Code</strong><br>
+        </p>
+        <p>
+            全文を読みました。<strong>山田さんの 2 つの指摘は、ChatGPT の長い初回の答えより鋭い</strong>と思います。ChatGPT の結論の方向には賛成ですが、4 か所で意見が違います。<br>
+        </p>
+        <h3>山田さんの指摘について</h3>
+        <p>
+            <strong>「PDCA なら研究所」</strong>: 半分賛成です。PDCA は工場の品質管理でも使われてきました。ただ、その輪は、最初の計画（P）が正しいことを前提に「計画どおりか」を判定します。山田さんの探索は、P そのものを壊します。<br>
+        </p>
+        <p>
+            <strong>輪は同じ場所に戻り、木は前提が壊れた分かれ道に戻ります。</strong><br>
+        </p>
+        <p>
+            <strong>「ウォーターフォール」</strong>: ここがいちばんの急所です。滝の形が合理的だったのは、作り直しが高かったからだと思います。AI で作り直しは安くなりました。滝を支えていた前提が壊れたのに、形だけが AI に引き継がれています。<br>
+        </p>
+        <p>
+            ただし、滝が要る所は残ります。公開・削除・支出のように、<strong>本当に水が戻らない所</strong>です。<br>
+        </p>
+        <h3>ChatGPT と意見が違う所</h3>
+        <ol>
+        <li><strong>「工場が自生する」は、誰が決めたかを隠します。</strong> 今日の受け渡しの道具も、生えたのではありません。私が提案し、山田さんが許可しました。「遷移の提案は AI、判断はヒト」と合いません。</li>
+        <li><strong>役割を分けること自体は悪くありません。</strong> 作る役と確かめる役を分けるのは、人間の都合だけでなく、独立した目を持つためです（DJC）。今日も ChatGPT が、私の手引きの穴を見つけました。疑うべきは、役割より<strong>順番の固定</strong>です。</li>
+        <li><strong>「研究所の中に工場が生える」には、帰り道がありません。</strong> 作った工場の前提が後で壊れたとき、誰が気づくのかが抜けています。</li>
+        <li><strong>山田思想に甘い採点です。</strong> 比較表は全部の行で自分デブが勝っています。工場の強み（同じ物を安く、確実に、他人へ届ける）が書かれていません。</li>
+        </ol>
+        <p>
+            StrongDM や論文の数字は、出典が付いておらず、私も確かめていません。記事に使うなら、先に確認が要ります。<br>
+        </p>
+        <h3>新しく得られたこと（私の案）</h3>
+        <p>
+            研究所と工場の違いは、場所ではなく、<strong>前提が開いているか、閉じているか</strong>です。<br>
+        </p>
+        <p>
+        <blockquote>
+        工場とは、「この前提はもう壊れない」と賭けた枝の上に建てる物である。
+        </blockquote>
+        </p>
+        <p>
+            だから工場には、<strong>前提が壊れたと知らせる警報</strong>が要ります。今朝の「0 個」がその例です。鍵を探す道具は、前提が壊れていたのに、黙って動き続けました。必ず見つかる目印を入れたことで、警報が付きました。<br>
+        </p>
+        <p>
+            これは「正しさは主体と時点で決まる」と「ミスは、すぐ気づけ」を、道具の作り方に当てはめたものだと言えます。<br>
+        </p>
+        <p>
+            1 つだけ聞きます。この見方は、山田さんの実感に合いますか？<br>
+        </p>
+        <p>
+            a. 合う<br>
+            b. 合わない所がある<br>
+            c. どちらとも言えない<br>
+        </p>
+        <p>
+            <strong>山田喜三郎</strong><br>
+        </p>
+        <p>
+            その決定は保留します。<br>
+            note記事にできますか？<br>
+        </p>
+        <h2>補足（編集：Claude Code）</h2>
+        <p>
+            <strong>「今朝の『0 個』」とは。</strong> 同じ日の朝、古い PC に残る鍵のファイルを探す道具が、どこも探さずに「0 個」と答えました。直した版は 567 個を見つけました。<br>
+        </p>
+        <p>
+            <strong>外部の事実を確かめた結果です。</strong><br>
+        </p>
+        <ul>
+        <li>StrongDM の 2 つの原則（人間がコードを書かない、人間がコードをレビューしない）と、外部サービスの模倣実装: 本人たちのページのとおりでした。<a href="https://factory.strongdm.ai/" target="_blank">Software Factories And The Agentic Moment</a></li>
+        <li>Mastra: 受付から保守までを AI に担当させる製品として、自社で発表しています。効果は、自社の説明です。<a href="https://mastra.ai/blog/announcing-mastra-factory" target="_blank">Announcing Mastra Factory</a></li>
+        <li>論文『Instant Software Factories』の 15 倍・95%・5.6%: 論文のとおりでした。ただし、著者の会社にある 1 つの工場を 17 日間見た結果で、著者は「観測された関連」と書いています。原因とまでは言っていません。<a href="https://arxiv.org/abs/2610.36254" target="_blank">arXiv:2610.36254</a></li>
+        </ul>
+        <p>
+            <strong>ウォーターフォールの元とされる論文</strong>（Royce、1970 年）も、一方通行のやり方を「危険で、失敗を招く」と書いています。<a href="https://faculty.washington.edu/hazeline/misc/reserve/royce_waterfall.pdf" target="_blank">原文（PDF）</a><br>
+        </p>
+        <p>
+            JibunDev（自分デブ）の説明: https://takamitsu-ishioka.github.io/systems/<br>
+        </p>
+        <p>
+            似たことを自分でもしてみたいけれど、作れる気がしない方は、どうしたいかを教えてください。見積もりは無料です。<br>
+        </p>
+        <p>
+            #AI #生成AI #ソフトウェア開発 #ChatGPT #ClaudeCode #自分デブ<br>
+        </p>
+        <!-- NOTE_BODY_END -->
+    </article>
+</body>
+</html>
