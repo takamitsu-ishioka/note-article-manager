@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+  <title>note-article-manager</title>
+  <link>https://note.com/</link>
+  <description>note import package</description>
+  <language>ja</language>
+  <wp:wxr_version>1.2</wp:wxr_version>
+  <wp:base_site_url>https://note.com/</wp:base_site_url>
+  <wp:base_blog_url>https://note.com/</wp:base_blog_url>
+  <item>
+    <title>診察待ちはいつもクソ長いので、アプリを直した</title>
+    <dc:creator><![CDATA[note-article-manager]]></dc:creator>
+    <content:encoded><![CDATA[<h2>待合室からスクリーンショットを 1 枚送ったら、2 分後に直ったアプリが届いた。</h2>
+        <p>
+            山田喜三郎<br>
+        </p>
+        <p>
+            私は「ライフレコーダー」というスマホのアプリを使っている。<br>
+        </p>
+        <p>
+            一日の動きを自動で記録して、地下鉄の路線図のような絵にしてくれる。<br>
+        </p>
+        <p>
+            おととい、夕飯を食べ終わるまでに AI と作った物だ。<br>
+        </p>
+        <h2>不具合</h2>
+        <p>
+            2026年12月29日の午後。アプリに、声でこうメモしてあった。<br>
+        </p>
+        <p>
+            「ライフレコーダー 横長 表示 問題」<br>
+        </p>
+        <p>
+            スマホを横にすると、下から出ている説明の板が、画面の半分を隠してしまう。肝心の道のりが見えない。<br>
+        </p>
+        <p>
+            <img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/406/before.png" alt="横にしたときの、直す前の画面"><br>
+        </p>
+        <p>
+            （画面は試験用の作り物の一日です。以下同じ）<br>
+        </p>
+        <h2>14:54　病院の待合室</h2>
+        <p>
+            私は、横にした画面のスクリーンショットを Claudeさんに送った。<br>
+        </p>
+        <p>
+            文章は 1 文字も書いていない。画像だけである。<br>
+        </p>
+        <p>
+            Claudeさん「横長の問題が分かりました。下の説明の板が画面の半分を隠し、道のりが見えていません。右端には灰色の帯も出ています。」<br>
+        </p>
+        <p>
+            灰色の帯には、私は触れていなかった。<br>
+        </p>
+        <p>
+            Claudeさん「横のときは、説明の板を右側に立てて、道のりを左に広く見せるように直します。」<br>
+        </p>
+        <h2>14:55　口を出す</h2>
+        <p>
+            私「Googleナビの策を真似ればいいと思います。」<br>
+        </p>
+        <p>
+            Claudeさん「Google ナビは、横にすると説明が左に寄り、地図が右いっぱいに広がりますね（私の記憶です）。その形にします。」<br>
+        </p>
+        <p>
+            Claudeさんは、もう右側に立てる版を作り終えて、試験をしていた。それを左に作り直した。<br>
+        </p>
+        <h2>14:56　届く</h2>
+        <p>
+            Claudeさん「Google ナビの形に直しました。」<br>
+        </p>
+        <p>
+            <img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/406/after.png" alt="横にしたときの、直した後の画面"><br>
+        </p>
+        <p>
+            左に説明、右いっぱいに道のり。<br>
+        </p>
+        <p>
+            私「診察待ちはいつもクソ長いのでちょうどいい暇つぶしになります（笑）」<br>
+        </p>
+        <h2>15:03　入れてみる</h2>
+        <p>
+            新しいアプリをスマホに入れて、横にした。<br>
+        </p>
+        <p>
+            私「完璧！」<br>
+        </p>
+        <h2>15:04　公開</h2>
+        <p>
+            Claudeさん「新しい版として配布ページに出してよいですか？」<br>
+        </p>
+        <p>
+            私「はい。」<br>
+        </p>
+        <p>
+            27 秒後、世界中の誰でも、直ったアプリを使えるようになった。<br>
+        </p>
+        <p>
+            診察には、まだ呼ばれていない。<br>
+        </p>
+        <h2>私がしたこと</h2>
+        <ul>
+        <li>スクリーンショットを 1 枚送った</li>
+        <li>「Googleナビの策を真似ればいい」と言った</li>
+        <li>「完璧！」と言った</li>
+        <li>「はい。」と言った</li>
+        </ul>
+        <p>
+            コードは 1 行も見ていない。<br>
+        </p>
+        <p>
+            でも、「説明の板は右か左か」を決めたのは私である。いつも使っている物の中に、答えがあることを知っていたからだ。<br>
+        </p>
+        <p>
+            不便に気づくのも、真似る相手を選ぶのも、これでよいと決めるのも、使う人にしかできない。<br>
+        </p>
+        <p>
+            そして、それは待合室でもできる。<br>
+        </p>
+        <hr>
+        <p>
+            <a href="https://github.com/takamitsu-ishioka/life-recorder" target="_blank">ライフレコーダー</a>（無料、Android 13 以降）<br>
+        </p>
+        <p>
+            #AI #生成AI #ClaudeCode #個人開発 #Android #JibunDev<br>
+        </p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>406</wp:post_id>
+    <wp:post_date>2026-12-29 15:14:21</wp:post_date>
+    <wp:post_date_gmt>2026-12-29 15:14:21</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>article-406</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>post</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+  </item>
+</channel>
+</rss>
