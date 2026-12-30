@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>スマホの水ぜんぶ抜く 第1回 ―― 電池を守るアプリの正体</title>
+
+    <style>
+        body { background: #f7f7f5; color: #222; font-family: -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif; line-height: 1.9; margin: 0; }
+        article { box-sizing: border-box; max-width: 760px; margin: 0 auto; padding: 48px 28px 96px; background: #fff; min-height: 100vh; }
+        h1 { font-size: 2rem; line-height: 1.45; margin: 0 0 2.5rem; }
+        h2 { font-size: 1.4rem; line-height: 1.5; margin: 3rem 0 1rem; }
+        p { margin: 0 0 1.4rem; }
+        blockquote { border-left: 4px solid #ddd; color: #555; margin: 1.6rem 0; padding: .2rem 1.2rem; }
+        img { display: block; height: auto; margin: 1.5rem auto; max-width: 100%; }
+        pre { background: #f3f4f6; overflow-x: auto; padding: 1rem; }
+        code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+        hr { border: 0; border-top: 1px solid #ddd; margin: 3rem 0; }
+    </style>
+</head>
+<body>
+
+    <article>
+        <!-- NOTE_TITLE_START -->
+        <h1>スマホの水ぜんぶ抜く 第1回 ―― 電池を守るアプリの正体</h1>
+        <!-- NOTE_TITLE_END -->
+
+        <!-- NOTE_BODY_START -->
+        <p>
+            私のスマホには、知らないやつが住んでいる。<br>
+        </p>
+        <p>
+            今日、その1匹目を捕まえた。<br>
+        </p>
+        <h2>自作アプリが、勝手に止まる</h2>
+        <p>
+            ライフレコーダーという自作アプリを使っている。どこへ行ったかを、1分ごとに自動で記録するアプリだ。3日前にAI（Claude）と作った。<br>
+        </p>
+        <p>
+            これが、ときどき勝手に止まる。<br>
+        </p>
+        <p>
+            最初に気づいたのは12月28日だった。昼に3時間、記録がすっぽり抜けていた。<br>
+        </p>
+        <p>
+            止められたら自分で起き上がる仕組みを、その日のうちに足した。おかげで、その後は10分か20分で戻ってくる。だが、止められること自体は続いた。<br>
+        </p>
+        <p>
+            そして今朝、スマホがこう言ってきた。<br>
+        </p>
+        <p>
+        <blockquote>
+        バッテリーの消耗を検出しました
+        </blockquote>
+        </p>
+        <p>
+            名指しされていたのは、ライフレコーダーである。電池を食う悪いアプリだから、動きを制限するという。<br>
+        </p>
+        <h2>食っていたのは1%</h2>
+        <p>
+            本当に大食いなのか。設定画面を開いてみた。<br>
+        </p>
+        <p>
+        <blockquote>
+        前回のフル充電以降のバッテリー使用: 1%
+        </blockquote>
+        </p>
+        <p>
+            1%である。<br>
+        </p>
+        <p>
+            しかも、電池の設定は、すでに「制限なし」になっていた。Androidの説明にはこうある。<br>
+        </p>
+        <p>
+        <blockquote>
+        バックグラウンドでのバッテリーの使用が制限されません。
+        </blockquote>
+        </p>
+        <p>
+            制限しないと書いてあるのに、止められている。<br>
+        </p>
+        <p>
+            では、誰が止めているのか。<br>
+        </p>
+        <h2>犯人は時計を見ている</h2>
+        <p>
+            ライフレコーダーは、自分がいつ止められたかも記録している。Claudeがそれを並べた。<br>
+        </p>
+        <ul>
+        <li>12月28日 14時00分05秒</li>
+        <li>12月28日 23時02分00秒</li>
+        <li>12月30日 5時00分19秒</li>
+        <li>12月30日 17時00分10秒</li>
+        </ul>
+        <p>
+            どれも、ほぼ正時だ。<br>
+        </p>
+        <p>
+            電池が減ったから止めに来るのではない。時計を見て、巡回に来ている。<br>
+        </p>
+        <p>
+            調べると、同じ目にあったアプリの開発者が、海外にもいた。症状も、止められたときに残る記録の文も、よく似ている。<br>
+        </p>
+        <p>
+            https://github.com/urbandroid-team/dont-kill-my-app/issues/1142<br>
+        </p>
+        <p>
+            報告によれば、犯人はスマホのメーカーが最初から入れているアプリだった。<br>
+        </p>
+        <p>
+            私のスマホにも、同じ名前のアプリがいた。<br>
+        </p>
+        <p>
+            名前は「バッテリーケア」。<br>
+        </p>
+        <p>
+            電池をいたわる、やさしい名前である（笑）。<br>
+        </p>
+        <h2>AIも間違える</h2>
+        <p>
+            実は、私は最初からこう頼んでいた。<br>
+        </p>
+        <p>
+        <blockquote>
+        スマホの「バッテリーケア」を停止させたい
+        </blockquote>
+        </p>
+        <p>
+            Claudeは、これを充電の設定の話だと思い込んだ。次に、Androidの「制限なし」を探しに行った。ぐるりと一周して、最初に私が言った名前に戻ってきた。<br>
+        </p>
+        <p>
+            ヒトの言葉は、最初に、そのまま受け取ったほうがいい。<br>
+        </p>
+        <h2>1匹目、捕獲</h2>
+        <p>
+            「バッテリーケア」の情報を開き、「無効にする」を押した。<br>
+        </p>
+        <p>
+            スマホは脅してくる。<br>
+        </p>
+        <p>
+        <blockquote>
+        このアプリを無効にすると、Androidや他のアプリが正しく動作しなくなる恐れがあります。
+        </blockquote>
+        </p>
+        <p>
+            無効にするだけなら、あとで「有効にする」を押せば戻せる。戻せるなら、試せる。<br>
+        </p>
+        <p>
+            押した。<br>
+        </p>
+        <p>
+            18時ごろのことである。この記事を書いている20時前の時点で、ライフレコーダーは一度も止まっていない。<br>
+        </p>
+        <p>
+            ただし、まだ勝ったとは言えない。巡回は毎時間来るわけではなく、3日で4回だったからだ。<br>
+        </p>
+        <p>
+            効いたかどうかは、次回。<br>
+        </p>
+        <p>
+            もし読んでいるあなたが同じことをするなら、自己責任で願いたい。充電の保護など、役に立つ機能まで一緒に止まるかもしれない。<br>
+        </p>
+        <h2>なぜ水を抜くのか</h2>
+        <p>
+            捕獲のあと、餃子を焼き、ワインを飲みながら、私はClaudeにこう書いた。<br>
+        </p>
+        <p>
+        <blockquote>
+        私の計算機（スマホ含む）から、既製アプリを駆逐し、全部自作に置換（笑）
+        </blockquote>
+        </p>
+        <p>
+            さらに調子に乗った。<br>
+        </p>
+        <p>
+        <blockquote>
+        プロジェクト名を考えてください。「池の水全部抜く」みたいなノリのやつ（笑）
+        </blockquote>
+        </p>
+        <p>
+            こうして「スマホの水ぜんぶ抜く」が始まった。<br>
+        </p>
+        <p>
+            半分は冗談である。暗号や決済のように、自作すべきでないものもある。<br>
+        </p>
+        <p>
+            だが、残りの半分は本気だ。<br>
+        </p>
+        <p>
+            私のスマホの中で、私の知らないアプリが、私の作ったアプリを、私に断りなく止めていた。<br>
+        </p>
+        <p>
+            このスマホの持ち主は、誰なのか。<br>
+        </p>
+        <p>
+            全部を自作に替えるのは無理かもしれない。それでも、何が住んでいて、何をしているのかは、持ち主が知っていていい。水を抜くとは、そういうことだ。<br>
+        </p>
+        <p>
+            AIのおかげで、調べることも、代わりを作ることも、一人でできる時代になった。ライフレコーダーも、頼んでからその日の夜には動いていた。<br>
+        </p>
+        <p>
+            次回は、バッテリーケアの捕獲が効いたかどうか。そして、このスマホにいったい何匹の外来種がいるのかを数える。<br>
+        </p>
+        <p>
+            ライフレコーダーが生まれた日の話は、こちら。<br>
+        </p>
+        <p>
+            https://note.com/kisaburo_y/n/n90d26217ceee<br>
+        </p>
+        <p>
+            ―― 山田喜三郎<br>
+        </p>
+        <!-- NOTE_BODY_END -->
+    </article>
+</body>
+</html>
