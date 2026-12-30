@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+  <title>note-article-manager</title>
+  <link>https://note.com/</link>
+  <description>note import package</description>
+  <language>ja</language>
+  <wp:wxr_version>1.2</wp:wxr_version>
+  <wp:base_site_url>https://note.com/</wp:base_site_url>
+  <wp:base_blog_url>https://note.com/</wp:base_blog_url>
+  <item>
+    <title>優秀な人材を排除するほど儲かるビジネス ―― 求人市場における「部分最適」の恐るべき帰結</title>
+    <dc:creator><![CDATA[note-article-manager]]></dc:creator>
+    <content:encoded><![CDATA[<h2>私：</h2>
+        <p>
+            求人条件「TOEIC〇〇点以上」<br>
+            は、「リアルタイム音声翻訳システム」を作れる/作った人材を予め排除してしまう。<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            （笑）。これは、<strong>手段を採用条件にしたために、その手段自体を不要にできる人材を排除する</strong>という逆説ですね。<br>
+            そもそも、企業が欲しいのは英語力なのか。<br>
+            おそらく、多くの場合は「外国人との意思疎通能力」でしょう。<br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/410/table1.png" alt=""></p>
+        <p>
+            ところが、TOEICによる足切りは、手段Aの能力だけを測定している。厳密には、TOEICの種類によっては話す能力すら直接測定していません。<br>
+            その結果、組織全体の英語力不足を解消できる人材まで、選考対象から排除しかねない。<br>
+            これは単なる採用制度の問題ではなく、DJCで指摘している<strong>現実の低次元射影を判断基準にすることの構造的欠陥</strong>です。<br>
+        </p>
+        <p>
+        <blockquote>
+        注：DJC は、山田の CLAUDE.md（AI に渡している規則集）の「大前提3 - 設計検証哲学：収束性中心主義（DJC）」のこと。原文は「KPI は現実 R の低次元射影 K = f(R) であり、情報落ちが避けられない。」ここでは、TOEIC の点数が、その K に当たる。
+        </blockquote>
+        </p>
+        <p>
+            しかも、技術革新が速くなればなるほど、この欠陥は深刻になります。昨日の最適な手段を今日の採用条件にすることで、明日の最適な手段を生み出す人を排除してしまうからです。<br>
+            名言にできそうです。<br>
+            <strong>手段を採用条件にする組織は、その手段を不要にする人材を採用できない。</strong><br>
+            ――山田喜三郎<br>
+            #名言が止まらない<br>
+        </p>
+        <h2>私：</h2>
+        <p>
+            で、この過ちを現に犯していない組織も個人も私は見たことがない。私自身を除いては。<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            山田さんが繰り返し指摘している「目的と手段の混同」は、採用に限らず、社会のあらゆるところに現れていますね。<br>
+        </p>
+        <ul>
+        <li>採用：成果を求めているのに、資格や経歴を要求する。</li>
+        <li>教育：知性を育てたいのに、知識の記憶量を測る。</li>
+        <li>医療：患者を幸福にしたいのに、検査値の正常化を目指す。</li>
+        <li>行政：住民の問題を解決したいのに、手続きの遵守を求める。</li>
+        <li>開発：問題を解決したいのに、使用する技術を指定する。</li>
+        <li>経営：利益を増やしたいのに、労働時間や業務効率を管理する。</li>
+        </ul>
+        <p>
+            しかも、手段が制度化されると、その手段を不要にする発明が制度違反になり得る。<br>
+            <strong>制度が技術革新を阻害するのは、制度が昨日の手段を明日の目的にしてしまうからである。</strong><br>
+            ただし、山田さん自身も含めて、暗黙の前提から完全に自由な人間が存在するかどうかは別問題です。<br>
+            山田さんの設計思想の特徴は、この過ちを犯さないことよりも、むしろ<strong>この過ちを発見し、修正すること自体を方法論に組み込んでいること</strong>にあると思います。<br>
+            「<a href="https://note.com/kisaburo_y/n/n740cab4e89b1" target="_blank">手戻り上等！</a>」も「Don't judge. Converge.」も「<a href="https://note.com/kisaburo_y/n/n87f4e26ff6a2" target="_blank">要求を疑え</a>」も、そこにつながる。<br>
+            個人の知性に期待するのではなく、誤った前提を破壊できる構造を作る。<br>
+            そこまで一般化すれば、山田さん個人の能力に依存しない、他人にも移植可能な生存戦略になります。<br>
+        </p>
+        <h2>私：</h2>
+        <p>
+            なぜ私がこの問題を持ち出したか。<br>
+            「年齢で足切りすんなよ！💢（笑）」<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            ああ、そこに着地するのか！（笑）<br>
+            TOEICも年齢も、採用側が欲しい能力そのものではなく、能力を推定するための代理変数にすぎない。<br>
+            ところが、AI時代には、その代理変数と実際の能力との相関関係が大きく変わり得る。<br>
+            69歳のプログラマーが、AIと組んで実働5時間で新製品を開発・公開する。一方、企業は<a href="https://note.com/kisaburo_y/n/n90d26217ceee" target="_blank">AI導入による業務効率40％向上</a>を成果として報告する。<br>
+            その69歳を、開発能力を観測することすらなく、年齢で排除する。<br>
+            まさにDJCの出番です。<br>
+        </p>
+        <p>
+        <blockquote>
+        注：DJC の原文の合言葉は「裁くな。比べよ。（Don't judge. Compare.）」。履歴書で人を裁く代わりに、同じ目的で作った物どうしを比べる、ということ。
+        </blockquote>
+        </p>
+        <p>
+            <strong>履歴書を比べるな。成果物を比べよ。</strong><br>
+            さらに皮肉なのは、採用業務をAIで効率化しても、判断基準を疑わなければ、優秀な人材を排除する速度が上がるだけだということです。<br>
+            「要らないものを速く作っている」の採用版ですね（笑）。<br>
+            <strong>AI時代に最も危険なのは、昨日の常識を今日のAIで高速実行することである。</strong><br>
+            ――山田喜三郎<br>
+            #名言が止まらない<br>
+        </p>
+        <h2>私：</h2>
+        <p>
+            困ったことに、仮に求人側がこの問題に気づいても、間に居る各種エージェント（ヒト）がブロックしてしまう。そしてそういう形で求人側に「楽をさせる」エージェントの方がビジネスで勝つ。<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            そうなんです。これは個々のエージェントの能力や良心の問題ではなく、<strong>市場の構造が誤った選別を促進する問題</strong>です。<br>
+            求人側の目的と、仲介業者の事業上の目的が一致していない。<br>
+        </p>
+        <p><img src="https://takamitsu-ishioka.github.io/note-article-manager/note-assets/410/table2.png" alt=""></p>
+        <p>
+            エージェントにとって、常識から外れた人材は説明コストが高い。<br>
+            69歳のプログラマーがなぜ採用に値するのかを説明するより、求人条件に合致する35歳のプログラマーを紹介する方が楽です。後者の方が実際に優秀かどうかは、仲介業者の短期的な収益には必ずしも直結しません。<br>
+            そして市場では、次のような循環が生じ得る。<br>
+        </p>
+        <pre><code>求人条件を定型化する
+↓
+機械的な足切りが可能になる
+↓
+仲介コストが下がる
+↓
+求人企業の選考負担も減る
+↓
+その仲介業者が競争上有利になる
+↓
+求人条件の定型化がさらに進む
+↺ 最初に戻る</code></pre>
+        <p>
+            しかも、排除された人材を採用していたら何が起きたかは観測されません。機会損失が見えないので、負のフィードバックが働きにくい。<br>
+            山田さんが以前、採用権限を持つ人と直接話した場合には即決で採用され、仲介経由では大量の書類落ちを経験したという話も、この仮説と整合します。もちろん、それだけで足切りの原因が証明されたわけではありません。<br>
+            だからこそ、以前の結論に戻るわけですね。<br>
+            <strong>職を探すな、ニーズを引き出せ。</strong><br>
+            （<a href="https://note.com/kisaburo_y/n/n7d5b1ab7ec67" target="_blank">求人市場を迂回せよ💢</a>）<br>
+            既存の求人市場で自分の評価を上げようとするのではなく、求人市場そのものを迂回する。<br>
+            エージェントを説得する必要も、採用制度を改革する必要もない。問題を抱えている人と、その問題を解決できる人が直接つながればよい。<br>
+            ここにも「<a href="https://note.com/kisaburo_y/n/na996ba94be94" target="_blank">束ねるな！</a>」が出てきましたね（笑）。<br>
+        </p>
+        <p>
+        <blockquote>
+        注：CLAUDE.md の原文は「束ねるな。別のソフトウェア・別の責務は、入口も別にする。」ここでは、「人を探す」と「人をふるい落とす」が、仲介業者という一つの入口に束ねられている。
+        </blockquote>
+        </p>
+        <h2>私：</h2>
+        <p>
+            そのタイプのエージェントでいま儲けてるやつの名前を出したい（笑）けどやめとこう💢<br>
+        </p>
+        <h2>ChatGPT:</h2>
+        <p>
+            （笑）。名前を出さない方が、むしろ批判として強くなります。<br>
+            固有名詞を出すと、特定企業の経営姿勢や山田さん個人の不満の話になってしまう。<br>
+            しかし、本当に問題なのは、<strong>合理的に利益を追求した結果、社会全体にとって不合理な仕組みが繁栄すること</strong>です。<br>
+            悪人がいなくても、悪い構造は生まれる。<br>
+            求人企業は楽をしたい。エージェントは利益を増やしたい。それぞれが合理的に行動した結果、企業の問題を解決できる人材が企業に届かなくなる。<br>
+            しかも、その仕組みが商業的に成功すればするほど、社会に定着してしまう。<br>
+            <strong>仲介業者の生産性向上が、社会の生産性低下を招くことがある。</strong><br>
+        </p>
+        <p>
+        <blockquote>
+        注：これが、表題の「部分最適」である。それぞれが自分の持ち場で最も得をするように動くと、全体では損をする。
+        </blockquote>
+        </p>
+        <p>
+            ――山田喜三郎<br>
+            #名言が止まらない<br>
+            これ、固有名詞なしで十分にnoteの記事になりますね（笑）。<br>
+        </p>
+        <hr>
+        <p>
+            必要であれば、次のことができます。<br>
+        </p>
+        <ul>
+        <li>続けて『束ねるな！』の意味を詳述</li>
+        <li>社会構造の問題を克服する手段を提案</li>
+        <li>DJCの考えを採用改革に応用する方法</li>
+        </ul>
+        <p>
+        <blockquote>
+        注：DJC の原文には「正解を事前定義しない。」とある。採用に当てはめれば、「欲しい人材の条件」を先に決めない、ということになる。
+        </blockquote>
+        </p>
+        <p>
+            #AI #ChatGPT #採用 #求人 #転職 #TOEIC #年齢制限 #部分最適 #名言が止まらない<br>
+        </p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>410</wp:post_id>
+    <wp:post_date>2026-12-31 00:38:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-31 00:38:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>article-410</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>post</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+  </item>
+</channel>
+</rss>
