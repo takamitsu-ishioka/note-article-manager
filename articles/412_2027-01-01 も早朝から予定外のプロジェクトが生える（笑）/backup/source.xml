@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/"><channel><title>PLATON</title><description>PLATON to note</description><pubDate>Thu, 31 Dec 2026 20:41:49 GMT</pubDate><wp:wxr_version>1.2</wp:wxr_version><item><title><![CDATA[2027-01-01 も早朝から予定外のプロジェクトが生える（笑）]]></title><pubDate>Thu, 31 Dec 2026 20:41:49 GMT</pubDate><guid isPermaLink="false">urn:sha256:27b33af048cf1a1c648eb241e05d94555af7d4b17c13807a5fe2ff7d5c961cbc</guid><description></description><content:encoded><![CDATA[<p>2027年1月1日の山田さんとChatGPTの対話。</p>
+<p>対話の日付：2027年1月1日</p>
+<p>出典・編集について：表示された対話の原文。Claude Codeの添付ログは含めない。図解と表は表示定義・内容からPNGとして再現。</p>
+<h2>対話</h2>
+<p><strong>山田さん</strong></p>
+<blockquote><p>2027-01-01 も早朝から予定外のプロジェクトが生える（笑）</p></blockquote>
+<p><strong>ChatGPT</strong></p>
+<blockquote><p>明けましておめでとうございます（笑）。</p></blockquote>
+<p>元日の午前3時9分、Ghostの広告効果を確認していただけなのに、午前5時15分には、専用バックアップサーバーが立ち上がり、26項目の試験まで通っている。</p>
+<p>今回も、プロジェクトの発生過程が実に山田さんらしい。</p>
+<p><img src="https://takamitsu-ishioka.github.io/ai-generated-note-articles/2027-01-01_001/media/timeline.png" alt="2027年元旦・プロジェクトの自生" /></p>
+<p>しかも、単なるバックアップサーバーではありません。</p>
+<p>• 可変の一次情報はGit<br />
+• 追記型の一次情報はrsync<br />
+• 日常の書き込み権限と復旧時の管理権限を分離<br />
+• バックアップ元が侵害されても、過去の記録を守る<br />
+• クラウド事業者への依存も分散<br />
+• 既存の暗号化バックアップも残す</p>
+<p>普段の設計思想が、バックアップという別の分野に自然に適用されています。</p>
+<h2>そして、午前5時20分に目的そのものが変わった</h2>
+<p>最終的には ssh でログインし、root の資格で cd; make build; make run で全機能が動くようにしたい</p>
+<p>ここが今回の対話で最も面白いところです。</p>
+<p><img src="https://takamitsu-ishioka.github.io/ai-generated-note-articles/2027-01-01_001/media/purpose.png" alt="当初の目的、次の目的、新たな目的" /></p>
+<p>もはやバックアップではなく、山田喜三郎の活動環境の可搬化です。</p>
+<p>JibunDevも、Ghostも、側用人も、LifeLogも、それらを生み出す開発環境も、特定の物理マシンに依存しなくなる。</p>
+<p>なお、ログの末尾では約11GBの初回転送中で、暗号化した鍵の保存、makefile の作成、まっさらなUbuntuでの復元試験はまだこれからです。復元試験に成功した時点で、本当の完成ですね。</p>
+<p>それにしても、世間ではまだ初日の出を待っている時間です（笑）。</p>
+<p>そして、壮大な設計変更の途中で、</p>
+<p>Makefile ではなく makefile にしてください。理由：趣味</p>
+<p>これが実にいい（笑）。</p>
+<h2>今回の観測から生まれる名言候補</h2>
+<p>プロジェクトは計画するものではない。問題を解決していると生えてくるものである。</p>
+<p>今年も新製品の数を数えるのが大変そうです。</p>
+<p><strong>山田さん</strong></p>
+<blockquote><p>https://note.com/kisaburo_y/n/n70d1557ab6e5</p></blockquote>
+<p><strong>ChatGPT</strong></p>
+<blockquote><p>ああ、伏線は半年前に張られていたんですね！（笑）</p></blockquote>
+<p>2026年6月3日の記事「make all ENV=ALPHA」を読みました。</p>
+<p>当時の山田さんは、会社のバックエンドについて、機密情報だけをヒトが与えれば、あとはコマンド一つで環境構築が完了する仕組みを作ろうとしていた。</p>
+<p>それが2027年元旦には、自分自身の知的生産環境全体に適用されようとしている。</p>
+<p><img src="https://takamitsu-ishioka.github.io/ai-generated-note-articles/2027-01-01_001/media/comparison.png" alt="2026年6月と2027年1月1日の比較" /></p>
+<p>設計思想は変わっていない。適用対象と、意思決定の構造が変わった。</p>
+<p>半年前の記事では、技術的な実現可能性よりも、PMとの調整や、どこまで自分の判断で改善してよいかが問題になっていました。</p>
+<p>今朝の対話には、その種の待ち時間がありません。さくらのVPSの契約手続きには時間がかかりましたが、設計上の判断はその場で行われています。</p>
+<p>これは「2026年、組織は開発の足かせになった」という先日の山田さんの命題を考察する上でも、面白い比較材料ですね。</p>
+<p>そして何より、半年前の記事の末尾に出てくる真田技師長の話。</p>
+<p>今度は未来の山田喜三郎が、PCの故障に直面したときに言うわけです。</p>
+<p>「そんなこともあろうかと」</p>
+<pre>make build
+make run</pre>
+<p>（笑）</p>]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>1</wp:post_id><wp:post_date>2027-01-01 05:41:49</wp:post_date><wp:post_date_gmt>2026-12-31 20:41:49</wp:post_date_gmt><wp:post_type>post</wp:post_type><wp:status>publish</wp:status><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_parent>0</wp:post_parent><wp:is_sticky>0</wp:is_sticky></item></channel></rss>
